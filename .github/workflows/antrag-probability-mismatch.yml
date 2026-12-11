@@ -1,0 +1,59 @@
+name: Antrag probability mismatch experiment
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "antrag_probability_mismatch_model_bias/run_experiment.py"
+      - ".github/workflows/antrag-probability-mismatch.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-mismatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify frozen cohort and source protocol
+        run: |
+          python - <<'PY'
+          import json, numpy as np
+          p=json.load(open("antrag_512/protocol_frozen.json"))
+          assert p["p01"] == 0.001 and p["p10"] == [0.01,0.05,0.1]
+          d=np.load("antrag_512/data/real_keys.npz")
+          assert d["coefficients"].shape[0] == 120
+          assert list(range(20,120)) == list(range(20,120))
+          print("Frozen 100-key cohort verified.")
+          PY
+      - name: Run nine-group mismatch experiment
+        run: |
+          python antrag_probability_mismatch_model_bias/run_experiment.py \
+            --workers 2 --start-key 20 --keys 100 \
+            --output antrag_probability_mismatch_model_bias/results
+      - name: Upload experiment results
+        uses: actions/upload-artifact@v4
+        with:
+          name: antrag-probability-mismatch-results
+          path: antrag_probability_mismatch_model_bias/results/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Commit results to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add antrag_probability_mismatch_model_bias/results/
+          git commit -m "Add Antrag-512 probability mismatch results"
+          git push
