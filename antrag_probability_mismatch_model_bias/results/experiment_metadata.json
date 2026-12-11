@@ -1,0 +1,88 @@
+{
+  "experiment": "Antrag-512 probability-model mismatch",
+  "true_channel": {
+    "p01": 0.001,
+    "p10": 0.05,
+    "model": "independent bit flips"
+  },
+  "cohort": {
+    "source": "antrag_512/data/real_keys.npz",
+    "key_indices": [
+      20,
+      119
+    ],
+    "count": 100
+  },
+  "groups": [
+    {
+      "group": "E0",
+      "p01_model": 0.001,
+      "p10_model": 0.05,
+      "description": "matched"
+    },
+    {
+      "group": "E1",
+      "p01_model": 0.0008,
+      "p10_model": 0.05,
+      "description": "p01 low"
+    },
+    {
+      "group": "E2",
+      "p01_model": 0.0012,
+      "p10_model": 0.05,
+      "description": "p01 high"
+    },
+    {
+      "group": "E3",
+      "p01_model": 0.001,
+      "p10_model": 0.04,
+      "description": "p10 low"
+    },
+    {
+      "group": "E4",
+      "p01_model": 0.001,
+      "p10_model": 0.06,
+      "description": "p10 high"
+    },
+    {
+      "group": "E5",
+      "p01_model": 0.0008,
+      "p10_model": 0.04,
+      "description": "both low"
+    },
+    {
+      "group": "E6",
+      "p01_model": 0.0008,
+      "p10_model": 0.06,
+      "description": "p01 low, p10 high"
+    },
+    {
+      "group": "E7",
+      "p01_model": 0.0012,
+      "p10_model": 0.04,
+      "description": "p01 high, p10 low"
+    },
+    {
+      "group": "E8",
+      "p01_model": 0.0012,
+      "p10_model": 0.06,
+      "description": "both high"
+    }
+  ],
+  "noise_seed_rule": "[51214003, 0xB1A5, group_index, key_index]",
+  "decoder_inputs": "noisy integer observations, noisy cache observations, public hint, model p01/p10 only",
+  "primary_endpoint": "all 512 coefficients of f and g exactly equal the original key",
+  "primary_method": "public completion (published main Antrag branch); structure/all-cache branch is secondary",
+  "decoder_source_sha256": {
+    "run_structure.py": "5d97e29409c843bb7ae3a683e1e9454506d5eb9620af7bd05e531a4a24781dca",
+    "structured_decoder.py": "c6d9a42c280b3b60d9746d8ac0a85a50552c10bee399167ff894d1724a7ac16c",
+    "iterative.py": "db4b5315754ed813a3023f3b11b6c114f085210a67535eddf207563a2376042e",
+    "float_posterior.py": "e4fd2f4c6e4fa06a0a6970ac0ae291fbfb45ce6ec50bc3abd0342df65b54d489",
+    "algebraic_completion.py": "31f5606055f27344baa9138b51a1454120e9252a01bc324286c7b62f56cc24e3",
+    "channel_models.py": "29378ae62550e69f89f776a5c5f58c0ca67e7cd9d45c84fe6f38ccd2793b01ea",
+    "full_key.py": "96d4c4f6dedddca57335998dd68b59428b20c8f4b69411fa248ebb2a95e0bf31",
+    "experiment.py": "e0dc8ab0edd54b8265201b90fbce98bf5a2882f512cbb23298952bc65f76f93e"
+  },
+  "elapsed_seconds": 2101.144832492,
+  "cases": 900
+}
