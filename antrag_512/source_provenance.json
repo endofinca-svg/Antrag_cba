@@ -1,6 +1,9 @@
 {
   "repository": "https://github.com/mti/antrag",
   "ref": "main",
+  "commit": "aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8",
+  "snapshot_directory": "key_generation/source",
+  "upstream_tracked_file_count": 34,
   "verified_via": "GitHub connector fetch_file in this turn",
   "files": [
     {

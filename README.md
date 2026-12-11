@@ -4,6 +4,22 @@
 
 本次新增 Falcon 的 100 把独立密钥、300 次恢复。Antrag 与 Mitaka 主表来自此前已完成的 100 把实验，保留原始逐例输出；本次重新汇总并独立核对四个多项式及公钥关系。此前消融、压力测试、演示、旧算法失败记录和源码审计保存在 `historical/` 与 `storage_audit/`。
 
+## 上游源码与签名验签
+
+| 方案 | 完整源码快照 | 上游版本 |
+|---|---|---|
+| Antrag-512 | `antrag_512/key_generation/source/` | [mti/antrag @ aeab8d4](https://github.com/mti/antrag/tree/aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8) |
+| Mitaka-512 | `mitaka_512/vendor/mitaka/` | [espitau/Mitaka-EC22 @ 7429ff9](https://github.com/espitau/Mitaka-EC22/tree/7429ff97fe8054fc2289acbe497104f82c1790ab) |
+| Falcon-512 | `falcon_512/vendor/falcon/` | [官方参考实现 20211101](https://falcon-sign.info/Falcon-impl-20211101.zip) |
+
+在仓库根目录执行以下命令。三种方案各生成一把新测试密钥，签名一次，检查原消息验签通过以及改动一个字节后验签拒绝。每个方案通过时打印 `PASS`。
+
+```bash
+python3 smoke_sign_verify.py
+```
+
+需要 Python 3 和 C 编译器 `cc`。Mitaka 还需要 SageMath，可使用 PATH 中的 `sage`、第 4 节的 Sage 环境，或通过 `--sage-python /path/to/bin/python` 指定已安装 SageMath 的 Python。脚本在临时目录中生成密钥和编译产物，并在 Mitaka 的临时构建中启用 512 参数。使用 `--scheme antrag`、`--scheme mitaka` 或 `--scheme falcon` 可单独运行。
+
 ## 1. 主结果
 
 方向定义为 p01 = P(读回1 | 原始0)，p10 = P(读回0 | 原始1)。固定 p01=0.001，三档 p10=0.01、0.05、0.10。每把密钥每档一个噪声实例，同一密钥跨档复用底层均匀随机数。
