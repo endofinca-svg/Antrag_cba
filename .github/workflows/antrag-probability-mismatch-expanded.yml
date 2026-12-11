@@ -1,0 +1,64 @@
+name: Antrag expanded probability mismatch (single run)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "antrag_probability_mismatch_expanded/run_expanded.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: antrag-probability-mismatch-expanded-main
+  cancel-in-progress: false
+
+jobs:
+  run-expanded-mismatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify frozen key cohort
+        run: |
+          python - <<'PY'
+          import numpy as np, json
+          d=np.load("antrag_512/data/real_keys.npz")
+          assert d["coefficients"].shape == (120,4,512)
+          p=json.load(open("antrag_512/protocol_frozen.json"))
+          assert p["holdout_main_keys"] == [20,119]
+          print("Frozen cohort verified: keys 20..119.")
+          PY
+      - name: Run exactly one 3x3 expanded experiment
+        run: |
+          test ! -e antrag_probability_mismatch_expanded/results
+          python antrag_probability_mismatch_expanded/run_expanded.py \
+            --workers 2 --start-key 20 --keys 100 \
+            --output antrag_probability_mismatch_expanded/results
+      - name: Upload results artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: antrag-probability-mismatch-expanded-results
+          path: antrag_probability_mismatch_expanded/results/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Commit results once
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          git add antrag_probability_mismatch_expanded/results/
+          if git diff --cached --quiet; then
+            echo "No result changes."
+          else
+            git commit -m "Add expanded Antrag probability mismatch results"
+            git push origin HEAD:main
+          fi
