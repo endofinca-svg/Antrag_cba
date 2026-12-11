@@ -1,0 +1,98 @@
+{
+  "generation": {
+    "generated": 100,
+    "sage_versions": [
+      "10.10"
+    ],
+    "nonintegral_or_noninvertible_rejections": {
+      "nonintegral_basis": 42,
+      "f_not_invertible_mod_q": 7
+    },
+    "outer_attempts": 149,
+    "generation_seconds_sum": 1280.7110536700056,
+    "quality_range": [
+      1.9438939379054863,
+      2.039781894569352
+    ]
+  },
+  "summary": [
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "completed": 100,
+      "distinct_keys": 100,
+      "accepted": 100,
+      "exact_fg": 100,
+      "exact_four": 100,
+      "exact_expanded": 100,
+      "functional_verified": 100,
+      "false_accept": 0,
+      "unresolved": 0,
+      "integer_map_exact_fg": 0,
+      "integer_map_mean_errors": 14.98,
+      "mean_round": 1.01,
+      "median_round": 1.0,
+      "max_round": 2,
+      "mean_seconds": 7.310628346179874,
+      "mean_completion_seconds": 6.725218352450138,
+      "mean_inference_and_checks_seconds": 0.585409993729736,
+      "exact_fg_95pct_CP": [
+        0.9637833073548235,
+        1.0
+      ],
+      "failures": []
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "completed": 100,
+      "distinct_keys": 100,
+      "accepted": 100,
+      "exact_fg": 100,
+      "exact_four": 100,
+      "exact_expanded": 100,
+      "functional_verified": 100,
+      "false_accept": 0,
+      "unresolved": 0,
+      "integer_map_exact_fg": 0,
+      "integer_map_mean_errors": 63.47,
+      "mean_round": 2.0,
+      "median_round": 2.0,
+      "max_round": 2,
+      "mean_seconds": 7.3115412801697675,
+      "mean_completion_seconds": 6.430316762029979,
+      "mean_inference_and_checks_seconds": 0.8812245181397884,
+      "exact_fg_95pct_CP": [
+        0.9637833073548235,
+        1.0
+      ],
+      "failures": []
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "completed": 100,
+      "distinct_keys": 100,
+      "accepted": 100,
+      "exact_fg": 100,
+      "exact_four": 100,
+      "exact_expanded": 100,
+      "functional_verified": 100,
+      "false_accept": 0,
+      "unresolved": 0,
+      "integer_map_exact_fg": 0,
+      "integer_map_mean_errors": 121.75,
+      "mean_round": 3.01,
+      "median_round": 3.0,
+      "max_round": 4,
+      "mean_seconds": 7.649400711239869,
+      "mean_completion_seconds": 6.379551366179912,
+      "mean_inference_and_checks_seconds": 1.2698493450599562,
+      "exact_fg_95pct_CP": [
+        0.9637833073548235,
+        1.0
+      ],
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "keys": 120,
+  "h_invertible": 117,
+  "forward_completion_exact": 120,
+  "inverse_completion_exact": 117,
+  "inputs_for_computation": "public h; verified against clean generated data only in this audit"
+}

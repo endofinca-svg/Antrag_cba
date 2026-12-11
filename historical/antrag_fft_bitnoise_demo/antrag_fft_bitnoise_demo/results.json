@@ -1,0 +1,1339 @@
+{
+  "candidate_count": 2882400,
+  "candidate_prior": "uniform on [-3,3]^8 with odd sum",
+  "assumptions": "Independent bits. Fixed illustrative polynomials, not valid Antrag-512 keys. Same compiled FFT for generation and inference. Truth only used for scoring.",
+  "rows": [
+    {
+      "label": "f",
+      "seed": 20261207,
+      "kind": "asymmetric",
+      "p01": 0.001,
+      "p10": 0.01,
+      "runs": 100,
+      "raw_integer_vector_intact": 91,
+      "intact_integer_words": 791,
+      "intact_float_words": 559,
+      "intact_float_prefix20": 720,
+      "runs_without_any_intact_double": 0,
+      "inverse_fft_round_success": 83,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 138.05669388681008,
+      "expected_integer_intact_fraction": 0.9853351169576305,
+      "expected_float_intact_fraction": 0.705134820621127,
+      "source_integer_ones": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        27,
+        39,
+        36,
+        28,
+        34,
+        35,
+        28,
+        26
+      ],
+      "constant_sum_detection": {
+        "true_positive": 62,
+        "false_positive": 0,
+        "false_negative": 14
+      }
+    },
+    {
+      "label": "f",
+      "seed": 20261207,
+      "kind": "asymmetric",
+      "p01": 0.001,
+      "p10": 0.05,
+      "runs": 100,
+      "raw_integer_vector_intact": 75,
+      "intact_integer_words": 772,
+      "intact_float_words": 159,
+      "intact_float_prefix20": 501,
+      "runs_without_any_intact_double": 18,
+      "inverse_fft_round_success": 66,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 89.05448027909392,
+      "expected_integer_intact_fraction": 0.9558327523507855,
+      "expected_float_intact_fraction": 0.1962632417599951,
+      "source_integer_ones": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        27,
+        39,
+        36,
+        28,
+        34,
+        35,
+        28,
+        26
+      ],
+      "constant_sum_detection": {
+        "true_positive": 96,
+        "false_positive": 0,
+        "false_negative": 4
+      }
+    },
+    {
+      "label": "f",
+      "seed": 20261207,
+      "kind": "asymmetric",
+      "p01": 0.001,
+      "p10": 0.1,
+      "runs": 100,
+      "raw_integer_vector_intact": 47,
+      "intact_integer_words": 731,
+      "intact_float_words": 32,
+      "intact_float_prefix20": 300,
+      "runs_without_any_intact_double": 71,
+      "inverse_fft_round_success": 40,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 59.43176335054409,
+      "expected_integer_intact_fraction": 0.9195139300184877,
+      "expected_float_intact_fraction": 0.03855416262076096,
+      "source_integer_ones": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        27,
+        39,
+        36,
+        28,
+        34,
+        35,
+        28,
+        26
+      ],
+      "constant_sum_detection": {
+        "true_positive": 99,
+        "false_positive": 0,
+        "false_negative": 1
+      }
+    },
+    {
+      "label": "f",
+      "seed": 20261207,
+      "kind": "symmetric",
+      "p01": 0.001,
+      "p10": 0.001,
+      "runs": 100,
+      "raw_integer_vector_intact": 94,
+      "intact_integer_words": 794,
+      "intact_float_words": 739,
+      "intact_float_prefix20": 785,
+      "runs_without_any_intact_double": 0,
+      "inverse_fft_round_success": 92,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 179.5756242448624,
+      "expected_integer_intact_fraction": 0.992027944069944,
+      "expected_float_intact_fraction": 0.9379749638258454,
+      "source_integer_ones": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        27,
+        39,
+        36,
+        28,
+        34,
+        35,
+        28,
+        26
+      ],
+      "constant_sum_detection": {
+        "true_positive": 15,
+        "false_positive": 0,
+        "false_negative": 12
+      }
+    },
+    {
+      "label": "f",
+      "seed": 20261207,
+      "kind": "symmetric",
+      "p01": 0.01,
+      "p10": 0.01,
+      "runs": 100,
+      "raw_integer_vector_intact": 57,
+      "intact_integer_words": 741,
+      "intact_float_words": 411,
+      "intact_float_prefix20": 648,
+      "runs_without_any_intact_double": 0,
+      "inverse_fft_round_success": 51,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 101.09263670296082,
+      "expected_integer_intact_fraction": 0.9227446944279201,
+      "expected_float_intact_fraction": 0.5255964875255621,
+      "source_integer_ones": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        27,
+        39,
+        36,
+        28,
+        34,
+        35,
+        28,
+        26
+      ],
+      "constant_sum_detection": {
+        "true_positive": 78,
+        "false_positive": 0,
+        "false_negative": 16
+      }
+    },
+    {
+      "label": "f",
+      "seed": 20261207,
+      "kind": "symmetric",
+      "p01": 0.05,
+      "p10": 0.05,
+      "runs": 100,
+      "raw_integer_vector_intact": 3,
+      "intact_integer_words": 533,
+      "intact_float_words": 29,
+      "intact_float_prefix20": 288,
+      "runs_without_any_intact_double": 72,
+      "inverse_fft_round_success": 1,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 47.111023666662845,
+      "expected_integer_intact_fraction": 0.6634204312890623,
+      "expected_float_intact_fraction": 0.037524139211116025,
+      "source_integer_ones": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        27,
+        39,
+        36,
+        28,
+        34,
+        35,
+        28,
+        26
+      ],
+      "constant_sum_detection": {
+        "true_positive": 67,
+        "false_positive": 0,
+        "false_negative": 33
+      }
+    },
+    {
+      "label": "f",
+      "seed": 20261207,
+      "kind": "symmetric",
+      "p01": 0.1,
+      "p10": 0.1,
+      "runs": 100,
+      "raw_integer_vector_intact": 0,
+      "intact_integer_words": 341,
+      "intact_float_words": 1,
+      "intact_float_prefix20": 96,
+      "runs_without_any_intact_double": 99,
+      "inverse_fft_round_success": 0,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 26.36669492803469,
+      "expected_integer_intact_fraction": 0.4304672100000001,
+      "expected_float_intact_fraction": 0.00117901845777386,
+      "source_integer_ones": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        27,
+        39,
+        36,
+        28,
+        34,
+        35,
+        28,
+        26
+      ],
+      "constant_sum_detection": {
+        "true_positive": 55,
+        "false_positive": 0,
+        "false_negative": 45
+      }
+    },
+    {
+      "label": "g",
+      "seed": 20261208,
+      "kind": "asymmetric",
+      "p01": 0.001,
+      "p10": 0.01,
+      "runs": 100,
+      "raw_integer_vector_intact": 84,
+      "intact_integer_words": 782,
+      "intact_float_words": 572,
+      "intact_float_prefix20": 705,
+      "runs_without_any_intact_double": 0,
+      "inverse_fft_round_success": 87,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 181.73645880305617,
+      "expected_integer_intact_fraction": 0.9724042594188402,
+      "expected_float_intact_fraction": 0.7070799845284829,
+      "source_integer_ones": [
+        8,
+        1,
+        7,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        31,
+        22,
+        35,
+        41,
+        37,
+        28,
+        26,
+        31
+      ],
+      "constant_sum_detection": {
+        "true_positive": 67,
+        "false_positive": 0,
+        "false_negative": 11
+      }
+    },
+    {
+      "label": "g",
+      "seed": 20261208,
+      "kind": "asymmetric",
+      "p01": 0.001,
+      "p10": 0.05,
+      "runs": 100,
+      "raw_integer_vector_intact": 34,
+      "intact_integer_words": 708,
+      "intact_float_words": 164,
+      "intact_float_prefix20": 478,
+      "runs_without_any_intact_double": 19,
+      "inverse_fft_round_success": 56,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 124.20378864022064,
+      "expected_integer_intact_fraction": 0.89590662158078,
+      "expected_float_intact_fraction": 0.20180375010297452,
+      "source_integer_ones": [
+        8,
+        1,
+        7,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        31,
+        22,
+        35,
+        41,
+        37,
+        28,
+        26,
+        31
+      ],
+      "constant_sum_detection": {
+        "true_positive": 97,
+        "false_positive": 0,
+        "false_negative": 3
+      }
+    },
+    {
+      "label": "g",
+      "seed": 20261208,
+      "kind": "asymmetric",
+      "p01": 0.001,
+      "p10": 0.1,
+      "runs": 100,
+      "raw_integer_vector_intact": 13,
+      "intact_integer_words": 643,
+      "intact_float_words": 32,
+      "intact_float_prefix20": 328,
+      "runs_without_any_intact_double": 73,
+      "inverse_fft_round_success": 32,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 104.74694210115331,
+      "expected_integer_intact_fraction": 0.8206907813630344,
+      "expected_float_intact_fraction": 0.04224818871520731,
+      "source_integer_ones": [
+        8,
+        1,
+        7,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        31,
+        22,
+        35,
+        41,
+        37,
+        28,
+        26,
+        31
+      ],
+      "constant_sum_detection": {
+        "true_positive": 100,
+        "false_positive": 0,
+        "false_negative": 0
+      }
+    },
+    {
+      "label": "g",
+      "seed": 20261208,
+      "kind": "symmetric",
+      "p01": 0.001,
+      "p10": 0.001,
+      "runs": 100,
+      "raw_integer_vector_intact": 91,
+      "intact_integer_words": 791,
+      "intact_float_words": 757,
+      "intact_float_prefix20": 784,
+      "runs_without_any_intact_double": 0,
+      "inverse_fft_round_success": 94,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 234.82966247405056,
+      "expected_integer_intact_fraction": 0.992027944069944,
+      "expected_float_intact_fraction": 0.9379749638258454,
+      "source_integer_ones": [
+        8,
+        1,
+        7,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        31,
+        22,
+        35,
+        41,
+        37,
+        28,
+        26,
+        31
+      ],
+      "constant_sum_detection": {
+        "true_positive": 12,
+        "false_positive": 0,
+        "false_negative": 7
+      }
+    },
+    {
+      "label": "g",
+      "seed": 20261208,
+      "kind": "symmetric",
+      "p01": 0.01,
+      "p10": 0.01,
+      "runs": 100,
+      "raw_integer_vector_intact": 60,
+      "intact_integer_words": 747,
+      "intact_float_words": 420,
+      "intact_float_prefix20": 642,
+      "runs_without_any_intact_double": 0,
+      "inverse_fft_round_success": 65,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 147.0438352043068,
+      "expected_integer_intact_fraction": 0.9227446944279201,
+      "expected_float_intact_fraction": 0.5255964875255621,
+      "source_integer_ones": [
+        8,
+        1,
+        7,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        31,
+        22,
+        35,
+        41,
+        37,
+        28,
+        26,
+        31
+      ],
+      "constant_sum_detection": {
+        "true_positive": 81,
+        "false_positive": 0,
+        "false_negative": 10
+      }
+    },
+    {
+      "label": "g",
+      "seed": 20261208,
+      "kind": "symmetric",
+      "p01": 0.05,
+      "p10": 0.05,
+      "runs": 100,
+      "raw_integer_vector_intact": 6,
+      "intact_integer_words": 536,
+      "intact_float_words": 29,
+      "intact_float_prefix20": 285,
+      "runs_without_any_intact_double": 74,
+      "inverse_fft_round_success": 5,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 64.7776575416616,
+      "expected_integer_intact_fraction": 0.6634204312890623,
+      "expected_float_intact_fraction": 0.037524139211116025,
+      "source_integer_ones": [
+        8,
+        1,
+        7,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        31,
+        22,
+        35,
+        41,
+        37,
+        28,
+        26,
+        31
+      ],
+      "constant_sum_detection": {
+        "true_positive": 79,
+        "false_positive": 0,
+        "false_negative": 21
+      }
+    },
+    {
+      "label": "g",
+      "seed": 20261208,
+      "kind": "symmetric",
+      "p01": 0.1,
+      "p10": 0.1,
+      "runs": 100,
+      "raw_integer_vector_intact": 0,
+      "intact_integer_words": 349,
+      "intact_float_words": 1,
+      "intact_float_prefix20": 111,
+      "runs_without_any_intact_double": 99,
+      "inverse_fft_round_success": 0,
+      "joint_map_success": 100,
+      "map_word_status_correct_out_of_1600": 1600,
+      "minimum_log_gap": 26.366694928034804,
+      "expected_integer_intact_fraction": 0.4304672100000001,
+      "expected_float_intact_fraction": 0.00117901845777386,
+      "source_integer_ones": [
+        8,
+        1,
+        7,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_float_ones": [
+        31,
+        22,
+        35,
+        41,
+        37,
+        28,
+        26,
+        31
+      ],
+      "constant_sum_detection": {
+        "true_positive": 60,
+        "false_positive": 0,
+        "false_negative": 40
+      }
+    }
+  ],
+  "examples": [
+    {
+      "trial_index": 1,
+      "p01": 0.001,
+      "p10": 0.01,
+      "truth": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "observed_integer": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_fft": [
+        4.8614288110854975,
+        -1.4472152487124021,
+        0.06872245422946988,
+        0.517063983397435,
+        3.7790366107931033,
+        -0.36482304842000834,
+        2.6818483839822234,
+        -2.0960619463553183
+      ],
+      "observed_fft": [
+        "4.8614288110854975",
+        "-1.4472152487124021",
+        "2.0195714180346265e-40",
+        "0.517063983396529",
+        "3.779032796095724",
+        "-0.36482304842000834",
+        "2.681848383982195",
+        "-2.0960619463553183"
+      ],
+      "source_hex": [
+        "0000000101010301",
+        "4013721a64edc70a",
+        "bff727cb2d37e05a",
+        "3fb197cb756a9b28",
+        "3fe08bc9c4543501",
+        "400e3b778bedf1c9",
+        "bfd75942c5729f18",
+        "4005746cecf045d6",
+        "c000c4bc202fe3bc"
+      ],
+      "observed_hex": [
+        "0000000101010301",
+        "4013721a64edc70a",
+        "bff727cb2d37e05a",
+        "37b197cb756a9b28",
+        "3fe08bc9c4541521",
+        "400e3b758bedf0c9",
+        "bfd75942c5729f18",
+        "4005746cecf04596",
+        "c000c4bc202fe3bc"
+      ],
+      "integer_flipped_bits": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "fft_flipped_bits": [
+        [],
+        [],
+        [
+          59
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          8,
+          33
+        ],
+        [],
+        [
+          6
+        ],
+        []
+      ],
+      "inverse_noisy_fft": [
+        "0.9828193864424061",
+        "3.0065743712108066",
+        "1.012147854001929",
+        "0.9841263016983662",
+        "0.9999990463256481",
+        "0.01587193614122323",
+        "-0.012149202701111639",
+        "-0.0065751011215628985"
+      ],
+      "map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "log_gap": 149.55856851559338,
+      "posterior_error_upper_bound": 3.215829914186024e-59,
+      "word_correct_posterior": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "posterior_rounded_double": 1.0,
+      "integer_only_map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "integer_only_gap": 4.6041696856545045,
+      "fft_only_map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "fft_only_gap": 43.713963257658406,
+      "candidate_likelihoods": [
+        {
+          "candidate": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "00": 316,
+            "01": 1,
+            "10": 5,
+            "11": 254
+          },
+          "log_likelihood": -32.802549621124356
+        },
+        {
+          "candidate": [
+            0,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "00": 201,
+            "01": 115,
+            "10": 120,
+            "11": 140
+          },
+          "log_likelihood": -1348.6204269880573
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "counts": {
+            "00": 255,
+            "01": 63,
+            "10": 66,
+            "11": 192
+          },
+          "log_likelihood": -741.3146069200247
+        }
+      ]
+    },
+    {
+      "trial_index": 1,
+      "p01": 0.001,
+      "p10": 0.05,
+      "truth": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "observed_integer": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_fft": [
+        4.8614288110854975,
+        -1.4472152487124021,
+        0.06872245422946988,
+        0.517063983397435,
+        3.7790366107931033,
+        -0.36482304842000834,
+        2.6818483839822234,
+        -2.0960619463553183
+      ],
+      "observed_fft": [
+        "4.7989288110854975",
+        "-1.3847152487124004",
+        "2.0123930476982375e-40",
+        "0.517063983396529",
+        "3.529032796095724",
+        "-0.02182487802625052",
+        "2.681848383982195",
+        "-2.0960619463407664"
+      ],
+      "source_hex": [
+        "0000000101010301",
+        "4013721a64edc70a",
+        "bff727cb2d37e05a",
+        "3fb197cb756a9b28",
+        "3fe08bc9c4543501",
+        "400e3b778bedf1c9",
+        "bfd75942c5729f18",
+        "4005746cecf045d6",
+        "c000c4bc202fe3bc"
+      ],
+      "observed_hex": [
+        "0000000101010301",
+        "4013321a64edc70a",
+        "bff627cb2d37e052",
+        "37b187c9556a9b28",
+        "3fe08bc9c4541521",
+        "400c3b758bedf0c9",
+        "bf965942c5729f18",
+        "4005746cecf04596",
+        "c000c4bc202f63bc"
+      ],
+      "integer_flipped_bits": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "fft_flipped_bits": [
+        [
+          46
+        ],
+        [
+          3,
+          48
+        ],
+        [
+          29,
+          33,
+          44,
+          59
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          8,
+          33,
+          49
+        ],
+        [
+          48,
+          54
+        ],
+        [
+          6
+        ],
+        [
+          15
+        ]
+      ],
+      "inverse_noisy_fft": [
+        "0.9828193864424065",
+        "2.9209704920083417",
+        "1.028587763230199",
+        "0.8352027263274907",
+        "1.0232485889277254",
+        "-0.10913392470683381",
+        "0.004290706527157684",
+        "-0.034436509542071225"
+      ],
+      "map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "log_gap": 118.60806155253908,
+      "posterior_error_upper_bound": 8.890526011471778e-46,
+      "word_correct_posterior": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posterior_rounded_double": 1.0,
+      "integer_only_map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "integer_only_gap": 2.9947317732204084,
+      "fft_only_map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "fft_only_gap": 35.54304481988538,
+      "candidate_likelihoods": [
+        {
+          "candidate": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "00": 316,
+            "01": 1,
+            "10": 15,
+            "11": 244
+          },
+          "log_likelihood": -64.67546131826673
+        },
+        {
+          "candidate": [
+            0,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "00": 207,
+            "01": 109,
+            "10": 124,
+            "11": 136
+          },
+          "log_likelihood": -1131.5991189355066
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "counts": {
+            "00": 258,
+            "01": 60,
+            "10": 73,
+            "11": 185
+          },
+          "log_likelihood": -642.901161256131
+        }
+      ]
+    },
+    {
+      "trial_index": 1,
+      "p01": 0.001,
+      "p10": 0.1,
+      "truth": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "observed_integer": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_fft": [
+        4.8614288110854975,
+        -1.4472152487124021,
+        0.06872245422946988,
+        0.517063983397435,
+        3.7790366107931033,
+        -0.36482304842000834,
+        2.6818483839822234,
+        -2.0960619463553183
+      ],
+      "observed_fft": [
+        "4.798928811070946",
+        "-0.07091970304452502",
+        "2.0123930186185575e-40",
+        "3.0819187682823146e-08",
+        "2.529032796095724",
+        "-1.1831286046178147e-21",
+        "2.134973383982188",
+        "-2.096061945409323"
+      ],
+      "source_hex": [
+        "0000000101010301",
+        "4013721a64edc70a",
+        "bff727cb2d37e05a",
+        "3fb197cb756a9b28",
+        "3fe08bc9c4543501",
+        "400e3b778bedf1c9",
+        "bfd75942c5729f18",
+        "4005746cecf045d6",
+        "c000c4bc202fe3bc"
+      ],
+      "observed_hex": [
+        "0000000101010201",
+        "4013321a64ed870a",
+        "bfb227cb2d37e052",
+        "37b187c9512a9b28",
+        "3e608bc1c4541521",
+        "40043b758bedf0c9",
+        "bb96594245729f18",
+        "4001146cecf04586",
+        "c000c4bc200f62ac"
+      ],
+      "integer_flipped_bits": [
+        [],
+        [
+          0
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "fft_flipped_bits": [
+        [
+          14,
+          46
+        ],
+        [
+          3,
+          48,
+          50,
+          54
+        ],
+        [
+          22,
+          26,
+          29,
+          33,
+          44,
+          59
+        ],
+        [
+          5,
+          13,
+          35,
+          55,
+          56
+        ],
+        [
+          8,
+          33,
+          49,
+          51
+        ],
+        [
+          31,
+          48,
+          54,
+          58
+        ],
+        [
+          4,
+          6,
+          45,
+          46,
+          50
+        ],
+        [
+          4,
+          8,
+          15,
+          21
+        ]
+      ],
+      "inverse_noisy_fft": [
+        "1.1820022847114022",
+        "2.343984818386634",
+        "1.2759972444716627",
+        "0.645246207764913",
+        "0.6419860586671472",
+        "-0.28655895023834893",
+        "-0.3956063955307301",
+        "0.09440812817874528"
+      ],
+      "map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "log_gap": 95.8476807744828,
+      "posterior_error_upper_bound": 6.817658365874696e-36,
+      "word_correct_posterior": [
+        1.0,
+        6.446282039827625e-173,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posterior_rounded_double": 1.0,
+      "integer_only_map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "integer_only_gap": 0.0,
+      "fft_only_map": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "fft_only_gap": 31.91510725327521,
+      "candidate_likelihoods": [
+        {
+          "candidate": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "00": 316,
+            "01": 1,
+            "10": 34,
+            "11": 225
+          },
+          "log_likelihood": -109.217922569203
+        },
+        {
+          "candidate": [
+            0,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "00": 215,
+            "01": 101,
+            "10": 135,
+            "11": 125
+          },
+          "log_likelihood": -1021.9174427603406
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "counts": {
+            "00": 261,
+            "01": 57,
+            "10": 89,
+            "11": 169
+          },
+          "log_likelihood": -616.7391819116897
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "config.h": "2d0a02fe1727b4cf36347b85cd06554c8418fa287ca6568a325cc5a173958c72",
+    "inner.h": "352c1a2009e566bd4f87d163056143d932369c42c058657b2619a682531cca1e",
+    "fips202.h": "582faee8ad798df66a5f2706b29a35f8b8762671b1a164e4f859804cc6b142ec",
+    "fpr.c": "1218dd7e1c1bd81ca23ee835df00ad4ea523962c1b474d703cba6103bacd9667",
+    "fpr.h": "4223ddfb5a6e58b9667d6be2adcecc5c0f6215b10b9b304e6182c98662d6e433",
+    "fft.c": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a"
+  },
+  "seconds": 63.876739156999975
+}

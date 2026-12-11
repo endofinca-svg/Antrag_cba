@@ -1,0 +1,167 @@
+{
+  "checks": [
+    {
+      "key": 12,
+      "changed_coefficients": 908,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "e31ab8c356742dcaa11c24b8d1fb328c430f9b913fb237624305fbc98f7f0cd8",
+      "signature_norm_squared": 26532490.00000015,
+      "object_sha256": "f014515cdc0d6480380f4ce662091d58d7c1b8768ad1c20fabd0043d6f215fac"
+    },
+    {
+      "key": 14,
+      "changed_coefficients": 900,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "96139af59e85a6d13a6ba35e33f70d5624366af527796211393748aa13e5b3b8",
+      "signature_norm_squared": 30216755.999999814,
+      "object_sha256": "707d94ba973c869ee0bf010ae254ce5ac00e9fd2f8318e4819320b53a750b43c"
+    },
+    {
+      "key": 20,
+      "changed_coefficients": 907,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "941ef4a96b1c650bb1a451f1dee7512fab11670f8fc7fbdbc94faf07e0022af8",
+      "signature_norm_squared": 30115356.999999873,
+      "object_sha256": "173ca4d51880f8033dae93b3880c9006446998e4a91862901b0302ef28891655"
+    },
+    {
+      "key": 25,
+      "changed_coefficients": 907,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "c978c0e23c7a9b74985840f439e5af69a8df606ee4c6f9fff2f8872b12bcd170",
+      "signature_norm_squared": 29146322.000000276,
+      "object_sha256": "cde8730c694e9cbd33d31a33a8d44078d6e44b78e62a46ef2a3572cf628fdf6c"
+    },
+    {
+      "key": 36,
+      "changed_coefficients": 914,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "2d5db687b5178ebf8bf3360438a5e6497584377fb83762dc34163f09ee0d7a02",
+      "signature_norm_squared": 27739733.00000009,
+      "object_sha256": "ca26a5adc7caa9bc625535ebf77b6617505485369dae85beb30c60bc0b500e09"
+    },
+    {
+      "key": 44,
+      "changed_coefficients": 940,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "bcdd19c47cb5691d979e7056fad6969f9868f88a19c6d751571b0dcfbb1e3e02",
+      "signature_norm_squared": 29294637.999999996,
+      "object_sha256": "090b52807f15b39015b2f716b212b9de630ff59bc362948893fdb9eca58b94eb"
+    },
+    {
+      "key": 55,
+      "changed_coefficients": 907,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "88660f7158782caadbeab1d86ab7983a03c9911351298586ba5e07c986be3d6d",
+      "signature_norm_squared": 28345210.99999996,
+      "object_sha256": "1173a7625d77cb4f69623a2f67dd1e71195b0c3ae5bb5608d817f0cef383d013"
+    },
+    {
+      "key": 58,
+      "changed_coefficients": 890,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "249eef4369f8f3e49602c4d2c9f9f337c46a96d70f2dd336b9f3b5a6805aaa1f",
+      "signature_norm_squared": 29178581.000000145,
+      "object_sha256": "70a6687be132d8f27b678f5c5b5919447857a4e7bbcd8c8972d4f533c33e2bf8"
+    },
+    {
+      "key": 59,
+      "changed_coefficients": 892,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "08f0ba9da9415755b199499b83fe5f8df8d7fe557f469c2db5d79dc7c254f784",
+      "signature_norm_squared": 28777202.999999866,
+      "object_sha256": "ef55c8f067f3c59cb41a34163fd394be2df351d0bca3217856ac371a771ff679"
+    },
+    {
+      "key": 65,
+      "changed_coefficients": 921,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "9789218d476c2f13fc0b258ca238389355eca950f609672a5bae4c17f45313a9",
+      "signature_norm_squared": 29086471.999999993,
+      "object_sha256": "5fadd8564bc344f058990da59a21e2eb9090d86c5ba6988b078674e1afc081bf"
+    },
+    {
+      "key": 76,
+      "changed_coefficients": 934,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "80d0ca89678aae9eb03172a9d513c3c385177de11db10ca124d379fd63ab0278",
+      "signature_norm_squared": 27609280.999999892,
+      "object_sha256": "64e5007d16f118b3faa07d2311ec12d12cc014e074c33ee0c2b9bce3067d3674"
+    },
+    {
+      "key": 79,
+      "changed_coefficients": 907,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "ccf88705991448b686fe1214ca16db22f1b801ec74820356a81b4cf6fb8a5a17",
+      "signature_norm_squared": 27764037.999999773,
+      "object_sha256": "2ed285eb8e227552f31304adfe5f0a85aac997354cd09922ae61b5974dbcf9da"
+    },
+    {
+      "key": 86,
+      "changed_coefficients": 915,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "290987c4fe1c835a3ae222f90ee6f649907c7ec643f7755840eb2a02ec58f4ea",
+      "signature_norm_squared": 30712474.00000007,
+      "object_sha256": "c96c0c76d62e34f3ce872db7e5e0cfa9948b386d80f13501d75ba7bd127e1e5e"
+    },
+    {
+      "key": 87,
+      "changed_coefficients": 912,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "eee3a80faa7f4f2143f3a842760a48669cd7bd1f68b5ea6ec959291a544afadd",
+      "signature_norm_squared": 29059451.999999836,
+      "object_sha256": "5916788f22d1593d0735f500d53239f5721e044bf1d819110f79d3a217356a9c"
+    },
+    {
+      "key": 91,
+      "changed_coefficients": 909,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "5b82ebf616cb07066a35c9917b35cf02a0cfbfa53938c346549f0ed166e51828",
+      "signature_norm_squared": 29099846.99999992,
+      "object_sha256": "fdb989d6074ea95cd3f2484c949872f0ecbd4e135192f95108746b59ad086020"
+    },
+    {
+      "key": 95,
+      "changed_coefficients": 919,
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "378589b7a5e013aeaa0613c884d9f2306521624a40d6891143ed30d7b1c2a5ca",
+      "signature_norm_squared": 30952297.999999963,
+      "object_sha256": "023060061f40e861c694a5cde5c38cae681a4597e1bd0a0f2b20c1209a79afa7"
+    }
+  ],
+  "different_bases": 16,
+  "verified": 16,
+  "note": "Noiseless implementation audit only. This is not a noisy-key recovery success measurement."
+}

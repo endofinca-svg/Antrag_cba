@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "dataset": "data/confirm_keys.npz",
+    "predictions": "results/confirm_spectral_predictions.npz",
+    "prior_dataset": "data/keys.npz",
+    "prior_training_indices": [
+      0,
+      99
+    ],
+    "fallback_alternatives": 16,
+    "note": "Spectral confidence is an uncalibrated conditional score. No truth selected positions/alternatives."
+  },
+  "summary": [
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "mode": "baseline",
+      "hint_count": 520,
+      "alternatives": 4,
+      "fallback_alternatives": 16,
+      "fallback_uses": 78,
+      "test_keys": 100,
+      "recovered": 22,
+      "recovery_wilson95": [
+        0.150012823846054,
+        0.31070353514985793
+      ],
+      "baseline_zero_error": 2,
+      "true_hint_error_histogram": {
+        "4": 20,
+        "6": 13,
+        "8": 4,
+        "3": 16,
+        "9": 2,
+        "5": 16,
+        "2": 14,
+        "7": 6,
+        "0": 2,
+        "1": 6,
+        "10": 1
+      },
+      "oracle_upper_bound_two_errors": 22,
+      "truth_in_list_two_errors": 22,
+      "wrong_valid_candidates": 0,
+      "mean_seconds": 0.41678819206008483,
+      "median_seconds": 0.4162963729995681,
+      "status_counts": {
+        "no_candidate": 78,
+        "valid_candidate": 22
+      }
+    },
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "mode": "center",
+      "hint_count": 520,
+      "alternatives": 4,
+      "fallback_alternatives": 16,
+      "fallback_uses": 11,
+      "test_keys": 100,
+      "recovered": 91,
+      "recovery_wilson95": [
+        0.837737871472837,
+        0.9519274599974348
+      ],
+      "baseline_zero_error": 29,
+      "true_hint_error_histogram": {
+        "1": 42,
+        "2": 20,
+        "5": 3,
+        "0": 29,
+        "4": 2,
+        "3": 4
+      },
+      "oracle_upper_bound_two_errors": 91,
+      "truth_in_list_two_errors": 91,
+      "wrong_valid_candidates": 0,
+      "mean_seconds": 0.3324343349098672,
+      "median_seconds": 0.29689037800017104,
+      "status_counts": {
+        "valid_candidate": 91,
+        "no_candidate": 9
+      }
+    },
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "mode": "hinge",
+      "hint_count": 520,
+      "alternatives": 4,
+      "fallback_alternatives": 16,
+      "fallback_uses": 46,
+      "test_keys": 100,
+      "recovered": 56,
+      "recovery_wilson95": [
+        0.4622810465167699,
+        0.6532797336983921
+      ],
+      "baseline_zero_error": 9,
+      "true_hint_error_histogram": {
+        "2": 31,
+        "5": 6,
+        "3": 23,
+        "1": 16,
+        "4": 12,
+        "0": 9,
+        "6": 3
+      },
+      "oracle_upper_bound_two_errors": 56,
+      "truth_in_list_two_errors": 56,
+      "wrong_valid_candidates": 0,
+      "mean_seconds": 0.4198835865300498,
+      "median_seconds": 0.36569311800030846,
+      "status_counts": {
+        "valid_candidate": 56,
+        "no_candidate": 44
+      }
+    }
+  ]
+}

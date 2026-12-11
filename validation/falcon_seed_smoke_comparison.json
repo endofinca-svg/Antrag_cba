@@ -1,0 +1,20 @@
+[
+  {
+    "case": "falcon_512_k000_r0_integer_fft",
+    "status_and_output_exact": true,
+    "old_round": 1,
+    "new_round": 1
+  },
+  {
+    "case": "falcon_512_k000_r1_integer_fft",
+    "status_and_output_exact": true,
+    "old_round": 2,
+    "new_round": 2
+  },
+  {
+    "case": "falcon_512_k000_r2_integer_fft",
+    "status_and_output_exact": true,
+    "old_round": 4,
+    "new_round": 4
+  }
+]

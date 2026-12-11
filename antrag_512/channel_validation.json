@@ -1,0 +1,281 @@
+{
+  "exact_masked_likelihood_checks": [
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "model": "independent",
+      "two_retained_bit_probabilities": [
+        0.009990000000000002,
+        1.0000000000000016e-05,
+        0.98901,
+        0.0009900000000000006
+      ],
+      "normalization": 1.0,
+      "all_masked_loglike": 0.0,
+      "partial_line_boundary_check": true
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "model": "cacheline",
+      "two_retained_bit_probabilities": [
+        0.009494999999999996,
+        0.000505,
+        0.989505,
+        0.0004950000000000002
+      ],
+      "normalization": 1.0,
+      "all_masked_loglike": 0.0,
+      "partial_line_boundary_check": true
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "model": "independent",
+      "two_retained_bit_probabilities": [
+        0.049950000000000015,
+        5.000000000000004e-05,
+        0.94905,
+        0.0009500000000000005
+      ],
+      "normalization": 1.0,
+      "all_masked_loglike": 0.0,
+      "partial_line_boundary_check": true
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "model": "cacheline",
+      "two_retained_bit_probabilities": [
+        0.049475,
+        0.0005250000000000002,
+        0.9495250000000001,
+        0.00047500000000000027
+      ],
+      "normalization": 1.0,
+      "all_masked_loglike": 0.0,
+      "partial_line_boundary_check": true
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "model": "independent",
+      "two_retained_bit_probabilities": [
+        0.09990000000000004,
+        0.00010000000000000009,
+        0.8991,
+        0.0009000000000000006
+      ],
+      "normalization": 1.0,
+      "all_masked_loglike": 0.0,
+      "partial_line_boundary_check": true
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "model": "cacheline",
+      "two_retained_bit_probabilities": [
+        0.09945000000000002,
+        0.00055,
+        0.8995500000000001,
+        0.00045000000000000026
+      ],
+      "normalization": 1.0,
+      "all_masked_loglike": 0.0,
+      "partial_line_boundary_check": true
+    }
+  ],
+  "marginal_and_correlation_checks": [
+    {
+      "model": "independent",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.001,
+      "observed_a": 0.00079345703125,
+      "observed_b": 0.000995635986328125,
+      "marginal_z_a": -3.345781935027559,
+      "marginal_z_b": -0.07069249655865,
+      "predicted_flip_correlation": 0.0,
+      "observed_flip_correlation": -0.0008896120807378738
+    },
+    {
+      "model": "independent",
+      "independent_lines": 262144,
+      "p_a": 0.01,
+      "p_b": 0.01,
+      "observed_a": 0.00997161865234375,
+      "observed_b": 0.00998687744140625,
+      "marginal_z_a": -0.14604455752985532,
+      "marginal_z_b": -0.06752597821272938,
+      "predicted_flip_correlation": 0.0,
+      "observed_flip_correlation": 0.0003453046844428324
+    },
+    {
+      "model": "independent",
+      "independent_lines": 262144,
+      "p_a": 0.05,
+      "p_b": 0.05,
+      "observed_a": 0.049243927001953125,
+      "observed_b": 0.049861907958984375,
+      "marginal_z_a": -1.7761796270759966,
+      "marginal_z_b": -0.3244081861763478,
+      "predicted_flip_correlation": 0.0,
+      "observed_flip_correlation": 0.001808886206483075
+    },
+    {
+      "model": "independent",
+      "independent_lines": 262144,
+      "p_a": 0.1,
+      "p_b": 0.1,
+      "observed_a": 0.0993194580078125,
+      "observed_b": 0.0999908447265625,
+      "marginal_z_a": -1.1614583333333426,
+      "marginal_z_b": -0.01562500000000947,
+      "predicted_flip_correlation": 0.0,
+      "observed_flip_correlation": -1.5375255817800477e-05
+    },
+    {
+      "model": "independent",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.01,
+      "observed_a": 0.00079345703125,
+      "observed_b": 0.00998687744140625,
+      "marginal_z_a": -3.345781935027559,
+      "marginal_z_b": -0.06752597821272938,
+      "predicted_flip_correlation": 0.0,
+      "observed_flip_correlation": 0.0012572157206003527
+    },
+    {
+      "model": "independent",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.05,
+      "observed_a": 0.00079345703125,
+      "observed_b": 0.049861907958984375,
+      "marginal_z_a": -3.345781935027559,
+      "marginal_z_b": -0.3244081861763478,
+      "predicted_flip_correlation": 0.0,
+      "observed_flip_correlation": 0.0010137717701769531
+    },
+    {
+      "model": "independent",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.1,
+      "observed_a": 0.00079345703125,
+      "observed_b": 0.0999908447265625,
+      "marginal_z_a": -3.345781935027559,
+      "marginal_z_b": -0.01562500000000947,
+      "predicted_flip_correlation": 0.0,
+      "observed_flip_correlation": 0.0009944102531799918
+    },
+    {
+      "model": "cacheline",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.001,
+      "observed_a": 0.000926971435546875,
+      "observed_b": 0.000980377197265625,
+      "marginal_z_a": -1.1829870228311097,
+      "marginal_z_b": -0.3178690579525299,
+      "predicted_flip_correlation": 0.5,
+      "observed_flip_correlation": 0.5157409396830648
+    },
+    {
+      "model": "cacheline",
+      "independent_lines": 262144,
+      "p_a": 0.01,
+      "p_b": 0.01,
+      "observed_a": 0.0099639892578125,
+      "observed_b": 0.0098876953125,
+      "marginal_z_a": -0.18530384718841827,
+      "marginal_z_b": -0.577896743774048,
+      "predicted_flip_correlation": 0.5,
+      "observed_flip_correlation": 0.5054718680060153
+    },
+    {
+      "model": "cacheline",
+      "independent_lines": 262144,
+      "p_a": 0.05,
+      "p_b": 0.05,
+      "observed_a": 0.049503326416015625,
+      "observed_b": 0.04930877685546875,
+      "marginal_z_a": -1.1667940839823168,
+      "marginal_z_b": -1.6238332413025767,
+      "predicted_flip_correlation": 0.49999999999999994,
+      "observed_flip_correlation": 0.5032752222583176
+    },
+    {
+      "model": "cacheline",
+      "independent_lines": 262144,
+      "p_a": 0.1,
+      "p_b": 0.1,
+      "observed_a": 0.0994415283203125,
+      "observed_b": 0.0995330810546875,
+      "marginal_z_a": -0.9531250000000093,
+      "marginal_z_b": -0.7968750000000093,
+      "predicted_flip_correlation": 0.49999999999999994,
+      "observed_flip_correlation": 0.501093759900672
+    },
+    {
+      "model": "cacheline",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.01,
+      "observed_a": 0.000926971435546875,
+      "observed_b": 0.0098876953125,
+      "marginal_z_a": -1.1829870228311097,
+      "marginal_z_b": -0.577896743774048,
+      "predicted_flip_correlation": 0.15740004693383916,
+      "observed_flip_correlation": 0.1629184745643791
+    },
+    {
+      "model": "cacheline",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.05,
+      "observed_a": 0.000926971435546875,
+      "observed_b": 0.04930877685546875,
+      "marginal_z_a": -1.1829870228311097,
+      "marginal_z_b": -1.6238332413025767,
+      "predicted_flip_correlation": 0.06895472974897918,
+      "observed_flip_correlation": 0.07238004701275766
+    },
+    {
+      "model": "cacheline",
+      "independent_lines": 262144,
+      "p_a": 0.001,
+      "p_b": 0.1,
+      "observed_a": 0.000926971435546875,
+      "observed_b": 0.0995330810546875,
+      "marginal_z_a": -1.1829870228311097,
+      "marginal_z_b": -0.7968750000000093,
+      "predicted_flip_correlation": 0.04745789978762495,
+      "observed_flip_correlation": 0.048910665537231966
+    }
+  ],
+  "layout_bytes": 59392,
+  "field_offsets": {
+    "f": 0,
+    "g": 512,
+    "F": 1024,
+    "G": 1536,
+    "b10": 2048,
+    "b11": 6144,
+    "b20": 10240,
+    "b21": 14336,
+    "GSO_b10": 18432,
+    "GSO_b11": 22528,
+    "GSO_b20": 26624,
+    "GSO_b21": 30720,
+    "beta10": 34816,
+    "beta11": 38912,
+    "beta20": 43008,
+    "beta21": 47104,
+    "sigma1": 51200,
+    "sigma2": 55296
+  },
+  "all_checks_passed": true,
+  "note": "Validation data are independent channel simulations, not decoder inputs."
+}

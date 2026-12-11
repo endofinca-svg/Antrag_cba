@@ -1,0 +1,537 @@
+{
+  "source_snapshot_sha256": "657bb48ce2a37af80fc7454dd66b3e1dc8f4bdac03004f51b7742d121fa383d9",
+  "source_snapshot_completed": 55,
+  "scope": {
+    "scenario": "native_lines",
+    "setting": 1,
+    "p01": 0.001,
+    "p10": 0.05,
+    "keys": 20,
+    "noise_seed": 51214003,
+    "rho": 0.5
+  },
+  "cases": [
+    {
+      "key": 20,
+      "method_errors": {
+        "joint64": [
+          0,
+          145
+        ],
+        "copies": [
+          0,
+          0
+        ],
+        "beta": [
+          0,
+          80
+        ]
+      },
+      "method_diagnostics": {
+        "base": [
+          {
+            "iterations": 5,
+            "seconds": 2.600093286997435,
+            "last_status": "updated",
+            "candidate_count": 3,
+            "candidate_min_errors_posthoc": 0
+          },
+          {
+            "iterations": 20,
+            "seconds": 11.035956932999397,
+            "last_status": "updated",
+            "candidate_count": 39,
+            "candidate_min_errors_posthoc": 130
+          }
+        ],
+        "copies": [
+          {
+            "iterations": 4,
+            "seconds": 2.323199858001317,
+            "last_status": "updated",
+            "candidate_count": 2,
+            "candidate_min_errors_posthoc": 0
+          },
+          {
+            "iterations": 8,
+            "seconds": 5.085619500001485,
+            "last_status": "updated",
+            "candidate_count": 8,
+            "candidate_min_errors_posthoc": 0
+          }
+        ],
+        "beta": [
+          {
+            "iterations": 4,
+            "seconds": 5.922118544000114,
+            "last_status": "updated",
+            "candidate_count": 2,
+            "candidate_min_errors_posthoc": 0
+          },
+          {
+            "iterations": 17,
+            "seconds": 27.570865863999643,
+            "last_status": "updated",
+            "candidate_count": 14,
+            "candidate_min_errors_posthoc": 64
+          }
+        ]
+      },
+      "fields": [
+        {
+          "field": "f",
+          "blocks": 8,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 0,
+          "zero_block_local_indices": [],
+          "zero_block_global_indices": [],
+          "shared_branch_zero_global_indices": [],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 2281,
+          "original_one_bits": 1815,
+          "flips_01": 0,
+          "flips_10": 46,
+          "p01_observed": 0.0,
+          "p10_observed": 0.02534435261707989
+        },
+        {
+          "field": "g",
+          "blocks": 8,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 2,
+          "zero_block_local_indices": [
+            0,
+            3
+          ],
+          "zero_block_global_indices": [
+            8,
+            11
+          ],
+          "shared_branch_zero_global_indices": [
+            8,
+            11
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 2120,
+          "original_one_bits": 1976,
+          "flips_01": 1,
+          "flips_10": 540,
+          "p01_observed": 0.0004716981132075472,
+          "p10_observed": 0.2732793522267207
+        },
+        {
+          "field": "b10",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 2,
+          "zero_block_local_indices": [
+            0,
+            32
+          ],
+          "zero_block_global_indices": [
+            32,
+            64
+          ],
+          "shared_branch_zero_global_indices": [
+            32,
+            64
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18141,
+          "original_one_bits": 14627,
+          "flips_01": 4,
+          "flips_10": 820,
+          "p01_observed": 0.00022049501130036933,
+          "p10_observed": 0.05606070964654406
+        },
+        {
+          "field": "b11",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 4,
+          "zero_block_local_indices": [
+            3,
+            6,
+            53,
+            63
+          ],
+          "zero_block_global_indices": [
+            99,
+            102,
+            149,
+            159
+          ],
+          "shared_branch_zero_global_indices": [
+            99,
+            102,
+            149,
+            159
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18130,
+          "original_one_bits": 14638,
+          "flips_01": 10,
+          "flips_10": 1205,
+          "p01_observed": 0.0005515719801434088,
+          "p10_observed": 0.08231998906954502
+        },
+        {
+          "field": "GSO_b10",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 0,
+          "zero_block_local_indices": [],
+          "zero_block_global_indices": [],
+          "shared_branch_zero_global_indices": [],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18141,
+          "original_one_bits": 14627,
+          "flips_01": 6,
+          "flips_10": 313,
+          "p01_observed": 0.000330742516950554,
+          "p10_observed": 0.021398783072400354
+        },
+        {
+          "field": "GSO_b11",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 2,
+          "zero_block_local_indices": [
+            43,
+            51
+          ],
+          "zero_block_global_indices": [
+            395,
+            403
+          ],
+          "shared_branch_zero_global_indices": [
+            395,
+            403
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18130,
+          "original_one_bits": 14638,
+          "flips_01": 9,
+          "flips_10": 801,
+          "p01_observed": 0.0004964147821290678,
+          "p10_observed": 0.05472059024456893
+        },
+        {
+          "field": "beta21",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 0,
+          "zero_block_local_indices": [],
+          "zero_block_global_indices": [],
+          "shared_branch_zero_global_indices": [],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 15114,
+          "original_one_bits": 17654,
+          "flips_01": 4,
+          "flips_10": 459,
+          "p01_observed": 0.00026465528648934763,
+          "p10_observed": 0.025999773422453836
+        },
+        {
+          "field": "beta20",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 1,
+          "zero_block_local_indices": [
+            9
+          ],
+          "zero_block_global_indices": [
+            681
+          ],
+          "shared_branch_zero_global_indices": [
+            681
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 15051,
+          "original_one_bits": 17717,
+          "flips_01": 12,
+          "flips_10": 716,
+          "p01_observed": 0.0007972892166633447,
+          "p10_observed": 0.04041316249929446
+        }
+      ],
+      "posthoc_beta_scores": {
+        "true": -11034.511167064591,
+        "selected": -138652.49672779362,
+        "true_minus_selected": 127617.98556072904,
+        "note": "diagnostic only, not used for recovery"
+      }
+    },
+    {
+      "key": 26,
+      "method_errors": {
+        "joint64": [
+          0,
+          56
+        ],
+        "copies": [
+          0,
+          0
+        ],
+        "beta": [
+          0,
+          34
+        ]
+      },
+      "method_diagnostics": {
+        "base": [
+          {
+            "iterations": 5,
+            "seconds": 2.406126124998991,
+            "last_status": "updated",
+            "candidate_count": 3,
+            "candidate_min_errors_posthoc": 0
+          },
+          {
+            "iterations": 20,
+            "seconds": 13.878162424000038,
+            "last_status": "updated",
+            "candidate_count": 28,
+            "candidate_min_errors_posthoc": 54
+          }
+        ],
+        "copies": [
+          {
+            "iterations": 4,
+            "seconds": 1.8088164139990113,
+            "last_status": "updated",
+            "candidate_count": 2,
+            "candidate_min_errors_posthoc": 0
+          },
+          {
+            "iterations": 6,
+            "seconds": 1.4325141410008655,
+            "last_status": "updated",
+            "candidate_count": 5,
+            "candidate_min_errors_posthoc": 0
+          }
+        ],
+        "beta": [
+          {
+            "iterations": 4,
+            "seconds": 4.972794689998409,
+            "last_status": "updated",
+            "candidate_count": 2,
+            "candidate_min_errors_posthoc": 0
+          },
+          {
+            "iterations": 8,
+            "seconds": 3.7602468199984287,
+            "last_status": "updated",
+            "candidate_count": 7,
+            "candidate_min_errors_posthoc": 34
+          }
+        ]
+      },
+      "fields": [
+        {
+          "field": "f",
+          "blocks": 8,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 0,
+          "zero_block_local_indices": [],
+          "zero_block_global_indices": [],
+          "shared_branch_zero_global_indices": [],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 2131,
+          "original_one_bits": 1965,
+          "flips_01": 1,
+          "flips_10": 39,
+          "p01_observed": 0.0004692632566870014,
+          "p10_observed": 0.01984732824427481
+        },
+        {
+          "field": "g",
+          "blocks": 8,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 2,
+          "zero_block_local_indices": [
+            0,
+            6
+          ],
+          "zero_block_global_indices": [
+            8,
+            14
+          ],
+          "shared_branch_zero_global_indices": [
+            8,
+            14
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 2218,
+          "original_one_bits": 1878,
+          "flips_01": 1,
+          "flips_10": 501,
+          "p01_observed": 0.0004508566275924256,
+          "p10_observed": 0.26677316293929715
+        },
+        {
+          "field": "b10",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 2,
+          "zero_block_local_indices": [
+            50,
+            58
+          ],
+          "zero_block_global_indices": [
+            82,
+            90
+          ],
+          "shared_branch_zero_global_indices": [
+            82,
+            90
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18192,
+          "original_one_bits": 14576,
+          "flips_01": 6,
+          "flips_10": 757,
+          "p01_observed": 0.00032981530343007914,
+          "p10_observed": 0.05193468715697036
+        },
+        {
+          "field": "b11",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 1,
+          "zero_block_local_indices": [
+            52
+          ],
+          "zero_block_global_indices": [
+            148
+          ],
+          "shared_branch_zero_global_indices": [
+            148
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18201,
+          "original_one_bits": 14567,
+          "flips_01": 15,
+          "flips_10": 621,
+          "p01_observed": 0.0008241305422778968,
+          "p10_observed": 0.04263060341868607
+        },
+        {
+          "field": "GSO_b10",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 2,
+          "zero_block_local_indices": [
+            20,
+            29
+          ],
+          "zero_block_global_indices": [
+            308,
+            317
+          ],
+          "shared_branch_zero_global_indices": [
+            308,
+            317
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18192,
+          "original_one_bits": 14576,
+          "flips_01": 12,
+          "flips_10": 700,
+          "p01_observed": 0.0006596306068601583,
+          "p10_observed": 0.048024149286498355
+        },
+        {
+          "field": "GSO_b11",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 4,
+          "zero_block_local_indices": [
+            14,
+            33,
+            51,
+            59
+          ],
+          "zero_block_global_indices": [
+            366,
+            385,
+            403,
+            411
+          ],
+          "shared_branch_zero_global_indices": [
+            366,
+            385,
+            403,
+            411
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 18201,
+          "original_one_bits": 14567,
+          "flips_01": 7,
+          "flips_10": 1273,
+          "p01_observed": 0.0003845942530630185,
+          "p10_observed": 0.08738930459257226
+        },
+        {
+          "field": "beta21",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 2,
+          "zero_block_local_indices": [
+            34,
+            57
+          ],
+          "zero_block_global_indices": [
+            770,
+            793
+          ],
+          "shared_branch_zero_global_indices": [
+            770,
+            793
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 15191,
+          "original_one_bits": 17577,
+          "flips_01": 4,
+          "flips_10": 1010,
+          "p01_observed": 0.00026331380422618656,
+          "p10_observed": 0.057461455310917675
+        },
+        {
+          "field": "beta20",
+          "blocks": 64,
+          "clean_allzero_blocks": 0,
+          "observed_allzero_blocks": 1,
+          "zero_block_local_indices": [
+            45
+          ],
+          "zero_block_global_indices": [
+            717
+          ],
+          "shared_branch_zero_global_indices": [
+            717
+          ],
+          "shared_branch_complement_global_indices": [],
+          "original_zero_bits": 15084,
+          "original_one_bits": 17684,
+          "flips_01": 3,
+          "flips_10": 571,
+          "p01_observed": 0.0001988862370723946,
+          "p10_observed": 0.03228907486993893
+        }
+      ],
+      "posthoc_beta_scores": {
+        "true": -10135.911433723475,
+        "selected": -135954.57154622907,
+        "true_minus_selected": 125818.66011250559,
+        "note": "diagnostic only, not used for recovery"
+      }
+    }
+  ],
+  "selection": "copies fg_exact and not beta fg_exact, all matches in complete 20-case subgroup",
+  "no_decoder_reruns": true,
+  "observations_regenerated_with_same_seed_and_implementation": true,
+  "all_saved_noise_statistics_match": true,
+  "observed_raw_bytes_not_stored_in_original_results": true
+}

@@ -1,0 +1,40 @@
+{
+  "command": [
+    "cc",
+    "-std=gnu11",
+    "-O3",
+    "-march=native",
+    "-shared",
+    "-fPIC",
+    "-Wl,-Bsymbolic",
+    "-I",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/sign_check.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/sign.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/fft.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/fpr.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/poly.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/normaldist.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/samplerZ.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/fips202.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/rng.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/shake.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/randombytes.c",
+    "-lm",
+    "-o",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/libsign_check.so"
+  ],
+  "source_sha256": {
+    "sign.c": "beb114eaf74afd4f4b469b9c61fa896e41caf35fbbde0282eaa02c51eb6ec109",
+    "fft.c": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a",
+    "fpr.c": "1218dd7e1c1bd81ca23ee835df00ad4ea523962c1b474d703cba6103bacd9667",
+    "poly.c": "e31f78ea5a837cfe5d15eadb9a25d77e98dd64c437a235a53df68940201fa028",
+    "normaldist.c": "3a0be603415cd0dc95bc8e14ad01454f15d4c0e0565e32e086c18d3b1799d6ee",
+    "samplerZ.c": "a19f32adddb666835b058fc73211f92ef2b90ad09c50129334b06e04893001dd",
+    "fips202.c": "7ffa487b12f14280a439345ab6c6df35820de2a76924b4c0af240b433017303f",
+    "rng.c": "7968e4049a747cea06f3fca468894a6d3066681c347ee2b2921c211576e76c08",
+    "shake.c": "3c7201d3ec42d37a2c5c3ef12994b8f88067d1038ee2a99fc40e616c58e1c6ad",
+    "randombytes.c": "4bbf8042fe0288a236eededa1a825f11b6ad8f3b993d8c86e856f418aafa2d02"
+  },
+  "wrapper_sha256": "60238d8137045c5c8d95358b49f07318c463250675f736520d6ddca36752cc3c"
+}

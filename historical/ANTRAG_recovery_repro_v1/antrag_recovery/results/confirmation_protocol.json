@@ -1,0 +1,75 @@
+{
+  "frozen_before_confirmation": true,
+  "confirmation_seed": "antrag-confirm-20261202-v1",
+  "time_utc": "2026-12-02T11:37:26.403115+00:00",
+  "source_sha256": {
+    "spectral_repair.py": "773148433a0208eb7c28ea12e0894b3c3a7479876b219be128882c19e8ab09d7",
+    "hint_correction.py": "5f604f1c21127e1feabb0f254980e3615581fc97c52e57cb64c2fef12558598e",
+    "float_codec.py": "2ced34cb239b1475c4e332cef5641e7e7067cec1d1ffbba7b83737d2bb1d11c9",
+    "run_float_joint.py": "f28b79b8b360bfe45e96306128b56e0ef2b1d12194976e66b7fea3a313c4c512"
+  },
+  "spectral": {
+    "prior_train": "keys.npz 0:100",
+    "selected_weights": [
+      {
+        "p10": 0.01,
+        "mode": "hinge",
+        "weight": 100.0,
+        "errors_mean": 18.5,
+        "violations_mean": 14.375
+      },
+      {
+        "p10": 0.01,
+        "mode": "center",
+        "weight": 10.0,
+        "errors_mean": 16.125,
+        "violations_mean": 6.875
+      },
+      {
+        "p10": 0.05,
+        "mode": "hinge",
+        "weight": 100.0,
+        "errors_mean": 72.0,
+        "violations_mean": 44.25
+      },
+      {
+        "p10": 0.05,
+        "mode": "center",
+        "weight": 10.0,
+        "errors_mean": 59.125,
+        "violations_mean": 20.125
+      },
+      {
+        "p10": 0.1,
+        "mode": "hinge",
+        "weight": 10.0,
+        "errors_mean": 142.5,
+        "violations_mean": 96.625
+      },
+      {
+        "p10": 0.1,
+        "mode": "center",
+        "weight": 10.0,
+        "errors_mean": 134.75,
+        "violations_mean": 34.625
+      }
+    ],
+    "candidate_count": 4,
+    "max_sweeps": 12,
+    "hints": 520,
+    "correction": "at most2 changed hints, original byte candidates4 then16 if no valid result"
+  },
+  "float_joint": {
+    "candidate_count": 12,
+    "weight": 20,
+    "passes": 3,
+    "p10": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "p01": 0.001,
+    "independent_memory_errors": true
+  },
+  "restriction": "No further hyperparameter tuning using confirmation outcomes; any change must be separately disclosed."
+}

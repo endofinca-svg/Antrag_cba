@@ -1,0 +1,227 @@
+{
+  "audit_type": "separate process, no ground truth or source key dataset loaded; original experiment directory reads denied by Python audit hook",
+  "not_os_sandbox": true,
+  "new_independent_keys": false,
+  "algorithm_changed": false,
+  "cases": [
+    {
+      "case": 0,
+      "scenario": "native_lines",
+      "key": 24,
+      "p01": 0.001,
+      "p10": 0.01,
+      "baseline_errors_posthoc": [
+        0,
+        62
+      ],
+      "seconds": 12.078924410998297,
+      "diagnostics": {
+        "public": {
+          "inputs_f": 2,
+          "inputs_g": 15,
+          "h_invertible": true,
+          "completed_small": 1,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -4888.232401485908,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -4888.232401485908
+            }
+          ]
+        },
+        "structure": {
+          "inputs_f": 2,
+          "inputs_g": 18,
+          "h_invertible": true,
+          "completed_small": 2,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -8264.519809498292,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -8264.519809498292
+            }
+          ]
+        }
+      },
+      "public_exact": true,
+      "public_matches_saved": true,
+      "structure_exact": true,
+      "structure_matches_saved": true
+    },
+    {
+      "case": 1,
+      "scenario": "native_lines",
+      "key": 25,
+      "p01": 0.001,
+      "p10": 0.01,
+      "baseline_errors_posthoc": [
+        14,
+        0
+      ],
+      "seconds": 9.763332270998944,
+      "diagnostics": {
+        "public": {
+          "inputs_f": 5,
+          "inputs_g": 2,
+          "h_invertible": true,
+          "completed_small": 1,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -6055.692418339669,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -6055.692418339669
+            }
+          ]
+        },
+        "structure": {
+          "inputs_f": 6,
+          "inputs_g": 2,
+          "h_invertible": true,
+          "completed_small": 2,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -8567.435494949796,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -8567.435494949796
+            }
+          ]
+        }
+      },
+      "public_exact": true,
+      "public_matches_saved": true,
+      "structure_exact": true,
+      "structure_matches_saved": true
+    },
+    {
+      "case": 2,
+      "scenario": "native_iid",
+      "key": 66,
+      "p01": 0.001,
+      "p10": 0.1,
+      "baseline_errors_posthoc": [
+        0,
+        0
+      ],
+      "seconds": 9.994667752998794,
+      "diagnostics": {
+        "public": {
+          "inputs_f": 5,
+          "inputs_g": 6,
+          "h_invertible": false,
+          "completed_small": 1,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -11297.72579708678,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -11297.72579708678
+            }
+          ]
+        },
+        "structure": {
+          "inputs_f": 9,
+          "inputs_g": 8,
+          "h_invertible": false,
+          "completed_small": 1,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -56835.21334605955,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -56835.21334605955
+            }
+          ]
+        }
+      },
+      "public_exact": true,
+      "public_matches_saved": true,
+      "structure_exact": true,
+      "structure_matches_saved": true
+    },
+    {
+      "case": 3,
+      "scenario": "numpy_lines",
+      "key": 20,
+      "p01": 0.001,
+      "p10": 0.1,
+      "baseline_errors_posthoc": [
+        0,
+        176
+      ],
+      "seconds": 16.82907935500043,
+      "diagnostics": {
+        "public": {
+          "inputs_f": 4,
+          "inputs_g": 41,
+          "h_invertible": true,
+          "completed_small": 1,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -13107.306524308216,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -13107.306524308216
+            }
+          ]
+        },
+        "structure": {
+          "inputs_f": 6,
+          "inputs_g": 66,
+          "h_invertible": true,
+          "completed_small": 1,
+          "rejected_parity": 0,
+          "rejected_band": 0,
+          "unique_pairs": 1,
+          "candidates": 1,
+          "selected_score": -28535.882826061086,
+          "scores": [
+            {
+              "ntru_succeeded": true,
+              "score": -28535.882826061086
+            }
+          ]
+        }
+      },
+      "public_exact": true,
+      "public_matches_saved": true,
+      "structure_exact": true,
+      "structure_matches_saved": true
+    }
+  ],
+  "copied_sha256": {
+    "run_structure.py": "5d97e29409c843bb7ae3a683e1e9454506d5eb9620af7bd05e531a4a24781dca",
+    "experiment.py": "e0dc8ab0edd54b8265201b90fbce98bf5a2882f512cbb23298952bc65f76f93e",
+    "iterative.py": "db4b5315754ed813a3023f3b11b6c114f085210a67535eddf207563a2376042e",
+    "structured_decoder.py": "c6d9a42c280b3b60d9746d8ac0a85a50552c10bee399167ff894d1724a7ac16c",
+    "float_posterior.py": "e4fd2f4c6e4fa06a0a6970ac0ae291fbfb45ce6ec50bc3abd0342df65b54d489",
+    "algebraic_completion.py": "31f5606055f27344baa9138b51a1454120e9252a01bc324286c7b62f56cc24e3",
+    "full_key.py": "96d4c4f6dedddca57335998dd68b59428b20c8f4b69411fa248ebb2a95e0bf31",
+    "channel_models.py": "29378ae62550e69f89f776a5c5f58c0ca67e7cd9d45c84fe6f38ccd2793b01ea"
+  },
+  "workspace": "/workspace/scratch/0ac759f0cd73/antrag_blind_replay_1214auzg"
+}

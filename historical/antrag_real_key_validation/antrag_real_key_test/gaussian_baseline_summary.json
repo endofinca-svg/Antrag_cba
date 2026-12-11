@@ -1,0 +1,380 @@
+{
+  "holdout": {
+    "summary": [
+      {
+        "setting": 0,
+        "kind": "asym",
+        "p01": 0.001,
+        "p10": 0.01,
+        "vectors": 40,
+        "pairs": 20,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.961328125,
+            "total_wrong_coefficients": 792
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.009814453124999956,
+            "total_wrong_coefficients": 20279
+          },
+          "integer_map": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.979541015625,
+            "total_wrong_coefficients": 419
+          },
+          "static_weighted": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.96015625,
+            "total_wrong_coefficients": 816
+          },
+          "iterative": {
+            "vector_success": 40,
+            "pair_success": 20,
+            "coefficient_accuracy": 1.0,
+            "total_wrong_coefficients": 0
+          }
+        },
+        "mean_intact_integer": 492.2,
+        "mean_intact_float": 369.5,
+        "mean_intact_prefix20": 471.05,
+        "mean_seconds_iterative": 1.758809017850126,
+        "mean_iterations": 4.675,
+        "budget_exhausted": 0
+      },
+      {
+        "setting": 1,
+        "kind": "asym",
+        "p01": 0.001,
+        "p10": 0.05,
+        "vectors": 40,
+        "pairs": 20,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.834228515625,
+            "total_wrong_coefficients": 3395
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.006494140624999978,
+            "total_wrong_coefficients": 20347
+          },
+          "integer_map": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.9154296875,
+            "total_wrong_coefficients": 1732
+          },
+          "static_weighted": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.8099609375,
+            "total_wrong_coefficients": 3892
+          },
+          "iterative": {
+            "vector_success": 40,
+            "pair_success": 20,
+            "coefficient_accuracy": 1.0,
+            "total_wrong_coefficients": 0
+          }
+        },
+        "mean_intact_integer": 427.125,
+        "mean_intact_float": 115.525,
+        "mean_intact_prefix20": 355.75,
+        "mean_seconds_iterative": 1.568856304450128,
+        "mean_iterations": 5.2,
+        "budget_exhausted": 0
+      },
+      {
+        "setting": 2,
+        "kind": "asym",
+        "p01": 0.001,
+        "p10": 0.1,
+        "vectors": 40,
+        "pairs": 20,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.707470703125,
+            "total_wrong_coefficients": 5991
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.013427734375,
+            "total_wrong_coefficients": 20205
+          },
+          "integer_map": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.847607421875,
+            "total_wrong_coefficients": 3121
+          },
+          "static_weighted": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.705908203125,
+            "total_wrong_coefficients": 6023
+          },
+          "iterative": {
+            "vector_success": 40,
+            "pair_success": 20,
+            "coefficient_accuracy": 1.0,
+            "total_wrong_coefficients": 0
+          }
+        },
+        "mean_intact_integer": 362.225,
+        "mean_intact_float": 25.725,
+        "mean_intact_prefix20": 245.075,
+        "mean_seconds_iterative": 1.689951923325225,
+        "mean_iterations": 6.225,
+        "budget_exhausted": 0
+      },
+      {
+        "setting": 3,
+        "kind": "sym",
+        "p01": 0.001,
+        "p10": 0.001,
+        "vectors": 40,
+        "pairs": 20,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.992529296875,
+            "total_wrong_coefficients": 153
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.010937500000000044,
+            "total_wrong_coefficients": 20256
+          },
+          "integer_map": {
+            "vector_success": 6,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.99609375,
+            "total_wrong_coefficients": 80
+          },
+          "static_weighted": {
+            "vector_success": 11,
+            "pair_success": 2,
+            "coefficient_accuracy": 0.997412109375,
+            "total_wrong_coefficients": 53
+          },
+          "iterative": {
+            "vector_success": 40,
+            "pair_success": 20,
+            "coefficient_accuracy": 1.0,
+            "total_wrong_coefficients": 0
+          }
+        },
+        "mean_intact_integer": 508.175,
+        "mean_intact_float": 480.525,
+        "mean_intact_prefix20": 501.9,
+        "mean_seconds_iterative": 1.114025373899949,
+        "mean_iterations": 4.025,
+        "budget_exhausted": 0
+      },
+      {
+        "setting": 4,
+        "kind": "sym",
+        "p01": 0.01,
+        "p10": 0.01,
+        "vectors": 40,
+        "pairs": 20,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.924609375,
+            "total_wrong_coefficients": 1544
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.0,
+            "total_wrong_coefficients": 20480
+          },
+          "integer_map": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.96123046875,
+            "total_wrong_coefficients": 794
+          },
+          "static_weighted": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.895947265625,
+            "total_wrong_coefficients": 2131
+          },
+          "iterative": {
+            "vector_success": 40,
+            "pair_success": 20,
+            "coefficient_accuracy": 1.0,
+            "total_wrong_coefficients": 0
+          }
+        },
+        "mean_intact_integer": 473.4,
+        "mean_intact_float": 268.975,
+        "mean_intact_prefix20": 419.55,
+        "mean_seconds_iterative": 1.3535639930748857,
+        "mean_iterations": 5.0,
+        "budget_exhausted": 0
+      },
+      {
+        "setting": 5,
+        "kind": "sym",
+        "p01": 0.05,
+        "p10": 0.05,
+        "vectors": 40,
+        "pairs": 20,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.666943359375,
+            "total_wrong_coefficients": 6821
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.0,
+            "total_wrong_coefficients": 20480
+          },
+          "integer_map": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.83828125,
+            "total_wrong_coefficients": 3312
+          },
+          "static_weighted": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.7220703125,
+            "total_wrong_coefficients": 5692
+          },
+          "iterative": {
+            "vector_success": 40,
+            "pair_success": 20,
+            "coefficient_accuracy": 1.0,
+            "total_wrong_coefficients": 0
+          }
+        },
+        "mean_intact_integer": 341.475,
+        "mean_intact_float": 19.725,
+        "mean_intact_prefix20": 185.7,
+        "mean_seconds_iterative": 2.058251950774911,
+        "mean_iterations": 7.0,
+        "budget_exhausted": 0
+      },
+      {
+        "setting": 6,
+        "kind": "sym",
+        "p01": 0.1,
+        "p10": 0.1,
+        "vectors": 40,
+        "pairs": 20,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.43330078125000004,
+            "total_wrong_coefficients": 11606
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.0,
+            "total_wrong_coefficients": 20480
+          },
+          "integer_map": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.708837890625,
+            "total_wrong_coefficients": 5963
+          },
+          "static_weighted": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.63447265625,
+            "total_wrong_coefficients": 7486
+          },
+          "iterative": {
+            "vector_success": 40,
+            "pair_success": 20,
+            "coefficient_accuracy": 1.0,
+            "total_wrong_coefficients": 0
+          }
+        },
+        "mean_intact_integer": 221.85,
+        "mean_intact_float": 0.8,
+        "mean_intact_prefix20": 62.65,
+        "mean_seconds_iterative": 4.01688612594985,
+        "mean_iterations": 16.125,
+        "budget_exhausted": 5
+      }
+    ],
+    "source_sha256": "ace86aacaab24abacda85a85ab961da3687fe515a560c86a37b6e0b7151dfe95"
+  },
+  "stress10": {
+    "summary": [
+      {
+        "setting": 6,
+        "kind": "sym",
+        "p01": 0.1,
+        "p10": 0.1,
+        "vectors": 200,
+        "pairs": 100,
+        "methods": {
+          "raw_integer": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.432509765625,
+            "total_wrong_coefficients": 58111
+          },
+          "inverse_fft": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.0,
+            "total_wrong_coefficients": 102400
+          },
+          "integer_map": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.707724609375,
+            "total_wrong_coefficients": 29929
+          },
+          "static_weighted": {
+            "vector_success": 0,
+            "pair_success": 0,
+            "coefficient_accuracy": 0.632919921875,
+            "total_wrong_coefficients": 37589
+          },
+          "iterative": {
+            "vector_success": 196,
+            "pair_success": 96,
+            "coefficient_accuracy": 0.998291015625,
+            "total_wrong_coefficients": 175
+          }
+        },
+        "mean_intact_integer": 221.445,
+        "mean_intact_float": 0.575,
+        "mean_intact_prefix20": 61.865,
+        "mean_seconds_iterative": 4.492014349659939,
+        "mean_iterations": 16.135,
+        "budget_exhausted": 22
+      }
+    ],
+    "source_sha256": "60f2b5fc85ce03f1588e75fe21247d78f74ec94e42eabc611f5387c38631aad9"
+  }
+}

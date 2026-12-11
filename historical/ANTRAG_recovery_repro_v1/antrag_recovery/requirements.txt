@@ -1,0 +1,7 @@
+# Versions used for the recorded Linux x86-64 / Python 3.12 experiment.
+numpy==2.3.5
+scipy==1.17.0
+numba==0.68.1
+fpylll==0.6.4
+cysignals==1.12.6
+matplotlib==3.10.8

@@ -1,0 +1,28 @@
+{
+  "command": [
+    "cc",
+    "-O3",
+    "-shared",
+    "-fPIC",
+    "-ffp-contract=off",
+    "-I",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/mitaka_adapter.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/fft.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/fpr.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/fips202.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/normaldist.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/poly.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/precomp.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/randombytes.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/rng.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/mitaka_1024_source/samplerZ.c",
+    "-lm",
+    "-o",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/libmitaka_1024.so"
+  ],
+  "only_parameter_edit": {
+    "MITAKA_D": 1024
+  },
+  "sha256": "4ace5da3402c23bc76f12d88596216a3157fe018bfe48cc5c05c499c4bcb6f2f"
+}

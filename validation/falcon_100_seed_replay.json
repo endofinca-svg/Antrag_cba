@@ -1,0 +1,406 @@
+{
+  "keys": 100,
+  "observations": 300,
+  "checks": [
+    {
+      "key": 0,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 1,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 2,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 3,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 4,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 5,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 6,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 7,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 8,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 9,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 10,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 11,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 12,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 13,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 14,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 15,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 16,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 17,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 18,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 19,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 20,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 21,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 22,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 23,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 24,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 25,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 26,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 27,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 28,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 29,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 30,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 31,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 32,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 33,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 34,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 35,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 36,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 37,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 38,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 39,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 40,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 41,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 42,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 43,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 44,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 45,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 46,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 47,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 48,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 49,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 50,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 51,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 52,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 53,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 54,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 55,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 56,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 57,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 58,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 59,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 60,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 61,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 62,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 63,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 64,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 65,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 66,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 67,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 68,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 69,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 70,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 71,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 72,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 73,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 74,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 75,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 76,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 77,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 78,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 79,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 80,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 81,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 82,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 83,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 84,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 85,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 86,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 87,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 88,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 89,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 90,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 91,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 92,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 93,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 94,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 95,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 96,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 97,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 98,
+      "regenerated_key_and_three_observations_exact": true
+    },
+    {
+      "key": 99,
+      "regenerated_key_and_three_observations_exact": true
+    }
+  ]
+}

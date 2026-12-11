@@ -1,0 +1,30 @@
+[
+  {
+    "scheme": "falcon",
+    "n": 512,
+    "fpr_bytes": 8,
+    "integer_storage_bytes": 1281,
+    "expanded_storage_bytes": 57352,
+    "fft_mapping_bit_exact": true,
+    "integer_mapping_exact": true,
+    "orthogonality_error": 2.220446049250313e-15,
+    "original_ntru_exact": true,
+    "original_public_relation": true,
+    "reconstructed_sign_flags": 7,
+    "original_FG_reproduced": true
+  },
+  {
+    "scheme": "mitaka",
+    "n": 512,
+    "fpr_bytes": 8,
+    "integer_storage_bytes": 16384,
+    "expanded_storage_bytes": 57344,
+    "fft_mapping_bit_exact": true,
+    "integer_mapping_exact": true,
+    "orthogonality_error": 2.220446049250313e-15,
+    "original_ntru_exact": true,
+    "original_public_relation": true,
+    "reconstructed_sign_flags": 7,
+    "original_FG_reproduced": true
+  }
+]

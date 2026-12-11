@@ -1,0 +1,16 @@
+{
+  "checks_passed": true,
+  "core_function_AST_identical": [
+    "_integer_moments",
+    "_fourier_moments",
+    "_extrinsic"
+  ],
+  "float_module_identical": true,
+  "observation_field_whitelist_passed": 240,
+  "counts": {
+    "trials": 360,
+    "accepted": 210,
+    "flags7": 210,
+    "initially_accepted": 0
+  }
+}

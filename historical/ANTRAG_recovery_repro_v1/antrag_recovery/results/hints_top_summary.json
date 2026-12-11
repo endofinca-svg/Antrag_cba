@@ -1,0 +1,245 @@
+{
+  "seed": 2026120201,
+  "train_indices": [
+    0,
+    99
+  ],
+  "test_indices": [
+    100,
+    199
+  ],
+  "summary": [
+    {
+      "p10": 0.001,
+      "p01": 1e-05,
+      "hint_count": 520,
+      "test_keys": 100,
+      "hint_errors_total": 34,
+      "expected_hint_errors_total": 32.94289640001231,
+      "all_hints_correct_keys": 68,
+      "recovered": 68,
+      "recovery_wilson95": [
+        0.5833738138954762,
+        0.7633085267500092
+      ],
+      "status_counts": {
+        "inconsistent": 32,
+        "unique": 68
+      },
+      "mean_seconds": 0.04672071221988517,
+      "max_seconds": 0.07719095799984643
+    },
+    {
+      "p10": 0.001,
+      "p01": 1e-05,
+      "hint_count": 600,
+      "test_keys": 100,
+      "hint_errors_total": 41,
+      "expected_hint_errors_total": 42.16758725691301,
+      "all_hints_correct_keys": 61,
+      "recovered": 61,
+      "recovery_wilson95": [
+        0.5120301704584073,
+        0.6998312599360558
+      ],
+      "status_counts": {
+        "inconsistent": 39,
+        "unique": 61
+      },
+      "mean_seconds": 0.04307082376997642,
+      "max_seconds": 0.06512044500050251
+    },
+    {
+      "p10": 0.005,
+      "p01": 1e-05,
+      "hint_count": 520,
+      "test_keys": 100,
+      "hint_errors_total": 158,
+      "expected_hint_errors_total": 160.59456567961195,
+      "all_hints_correct_keys": 18,
+      "recovered": 18,
+      "recovery_wilson95": [
+        0.1170022549894635,
+        0.2666735838630073
+      ],
+      "status_counts": {
+        "unique": 18,
+        "inconsistent": 82
+      },
+      "mean_seconds": 0.045609285959981205,
+      "max_seconds": 0.06940079299965873
+    },
+    {
+      "p10": 0.005,
+      "p01": 1e-05,
+      "hint_count": 600,
+      "test_keys": 100,
+      "hint_errors_total": 202,
+      "expected_hint_errors_total": 206.21793477134568,
+      "all_hints_correct_keys": 14,
+      "recovered": 14,
+      "recovery_wilson95": [
+        0.08526343659939134,
+        0.22137188210963837
+      ],
+      "status_counts": {
+        "inconsistent": 86,
+        "unique": 14
+      },
+      "mean_seconds": 0.04384458579994316,
+      "max_seconds": 0.0641281539992633
+    },
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "hint_count": 520,
+      "test_keys": 100,
+      "hint_errors_total": 414,
+      "expected_hint_errors_total": 443.89221828897,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.04415115445997799,
+      "max_seconds": 0.06582757299838704
+    },
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "hint_count": 600,
+      "test_keys": 100,
+      "hint_errors_total": 507,
+      "expected_hint_errors_total": 545.2780052426215,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.042193856699996105,
+      "max_seconds": 0.06568741699993552
+    },
+    {
+      "p10": 0.05,
+      "p01": 0.001,
+      "hint_count": 520,
+      "test_keys": 100,
+      "hint_errors_total": 1785,
+      "expected_hint_errors_total": 1823.7094954655902,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.050002058270001724,
+      "max_seconds": 0.0748631349997595
+    },
+    {
+      "p10": 0.05,
+      "p01": 0.001,
+      "hint_count": 600,
+      "test_keys": 100,
+      "hint_errors_total": 2262,
+      "expected_hint_errors_total": 2276.664564482594,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.04545083460991009,
+      "max_seconds": 0.0654404289998638
+    },
+    {
+      "p10": 0.1,
+      "p01": 0.001,
+      "hint_count": 520,
+      "test_keys": 100,
+      "hint_errors_total": 3625,
+      "expected_hint_errors_total": 3665.7671717018,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.062474403269989126,
+      "max_seconds": 0.08780627900159743
+    },
+    {
+      "p10": 0.1,
+      "p01": 0.001,
+      "hint_count": 600,
+      "test_keys": 100,
+      "hint_errors_total": 4502,
+      "expected_hint_errors_total": 4556.572109566694,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.050718335570036285,
+      "max_seconds": 0.06536127800063696
+    },
+    {
+      "p10": 0.2,
+      "p01": 0.001,
+      "hint_count": 520,
+      "test_keys": 100,
+      "hint_errors_total": 7521,
+      "expected_hint_errors_total": 7571.781659386306,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.05552636935002738,
+      "max_seconds": 0.07984020299954864
+    },
+    {
+      "p10": 0.2,
+      "p01": 0.001,
+      "hint_count": 600,
+      "test_keys": 100,
+      "hint_errors_total": 9507,
+      "expected_hint_errors_total": 9556.318422309178,
+      "all_hints_correct_keys": 0,
+      "recovered": 0,
+      "recovery_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "status_counts": {
+        "inconsistent": 100
+      },
+      "mean_seconds": 0.04693355323006472,
+      "max_seconds": 0.07077224100066815
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "algorithm": "upper32 Hamming-radius2 around duplicate OR; joint likelihood with beta2; fixed Gaussian prior",
+  "dataset_sha256": "7d601be16518daf53c68789f60374d3ea8c33d006ddec0e44a3bcf25b71b2876",
+  "split": [
+    200,
+    220
+  ],
+  "noise_seed": 2026120217,
+  "threads": 4,
+  "summary": [
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "keys": 20,
+      "exact_fg_keys": 20,
+      "pk_verified_keys": 20,
+      "coefficient_accuracy": 1.0,
+      "median_errors": 0.0,
+      "max_errors": 0,
+      "fft_rmse": 1.198489935056879,
+      "total_seconds": 0.519987472000139,
+      "seconds_per_key": 0.025999373600006946,
+      "error_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p10": 0.05,
+      "p01": 0.001,
+      "keys": 20,
+      "exact_fg_keys": 5,
+      "pk_verified_keys": 5,
+      "coefficient_accuracy": 0.86162109375,
+      "median_errors": 92.5,
+      "max_errors": 479,
+      "fft_rmse": 5.49677056332372,
+      "total_seconds": 0.17231428700142715,
+      "seconds_per_key": 0.008615714350071357,
+      "error_quantiles": [
+        0.0,
+        9.0,
+        92.5,
+        245.25,
+        320.60000000000014,
+        468.73999999999995,
+        479.0
+      ]
+    },
+    {
+      "p10": 0.1,
+      "p01": 0.001,
+      "keys": 20,
+      "exact_fg_keys": 0,
+      "pk_verified_keys": 0,
+      "coefficient_accuracy": 0.700927734375,
+      "median_errors": 283.0,
+      "max_errors": 546,
+      "fft_rmse": 8.584876148906002,
+      "total_seconds": 0.1253461350006546,
+      "seconds_per_key": 0.006267306750032731,
+      "error_quantiles": [
+        40.0,
+        221.25,
+        283.0,
+        370.75,
+        538.1,
+        544.67,
+        546.0
+      ]
+    }
+  ]
+}

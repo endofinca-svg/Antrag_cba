@@ -1,0 +1,2842 @@
+{
+  "metadata": {
+    "dataset": "antrag_recovery/data/keys.npz",
+    "train_indices": [
+      0,
+      99
+    ],
+    "test_indices": [
+      100,
+      199
+    ],
+    "seed": 2026120201,
+    "n": 512,
+    "q": 12289,
+    "p01": 0.001,
+    "thresholds": [
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.99,
+      0.999,
+      0.9999,
+      0.99999
+    ],
+    "rates": [
+      0.01,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "prior_pseudocount": 0.5,
+    "max_confidence": {
+      "empirical:0.01": 0.9979469223939226,
+      "gaussian:0.01": 0.9979574676177193,
+      "uniform:0.01": 0.9919557995345014,
+      "empirical:0.05": 0.9978606192520143,
+      "gaussian:0.05": 0.9978716066791179,
+      "uniform:0.05": 0.9916186970071353,
+      "empirical:0.1": 0.9977419711682826,
+      "gaussian:0.1": 0.9977535663873065,
+      "uniform:0.1": 0.9911553914481361,
+      "empirical:0.2": 0.9974602688877879,
+      "gaussian:0.2": 0.9974733065105684,
+      "uniform:0.2": 0.9900560164282536
+    },
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "notes": [
+      "Confidence is one-coordinate Bayesian score, not certified correctness.",
+      "All-correct with zero selected hints is vacuous; inspect hint_count.",
+      "Only empirical posterior completion attempted; no oracle selects hints.",
+      "Recovered means exact f||g equality, not F,G basis reconstruction."
+    ]
+  },
+  "summary": [
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1022.34,
+      "hint_count_min": 1019,
+      "hint_count_max": 1024,
+      "hint_errors_total": 1975,
+      "expected_hint_errors_total": 2046.2830750215178,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 1.66,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.1430960310080991
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 1016.3,
+      "hint_count_min": 1008,
+      "hint_count_max": 1022,
+      "hint_errors_total": 1788,
+      "expected_hint_errors_total": 1842.7327650556954,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 7.7,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.1445805429993925
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 1000.37,
+      "hint_count_min": 986,
+      "hint_count_max": 1012,
+      "hint_errors_total": 1597,
+      "expected_hint_errors_total": 1615.2751108590987,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 23.63,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.19125535700186447
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 951.07,
+      "hint_count_min": 938,
+      "hint_count_max": 965,
+      "hint_errors_total": 1316,
+      "expected_hint_errors_total": 1320.3159527416867,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 72.93,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.4272499449962197
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 244.14,
+      "hint_count_min": 219,
+      "hint_count_max": 276,
+      "hint_errors_total": 121,
+      "expected_hint_errors_total": 108.8334098099395,
+      "all_hints_correct_keys": 25,
+      "all_hints_correct_wilson95": [
+        0.17545211362287672,
+        0.34304463548061603
+      ],
+      "unknown_mean": 779.86,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.46,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1023.5,
+      "hint_count_min": 1020,
+      "hint_count_max": 1024,
+      "hint_errors_total": 8290,
+      "expected_hint_errors_total": 8452.036501965564,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 0.5,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.13985289100310183
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 969.15,
+      "hint_count_min": 952,
+      "hint_count_max": 982,
+      "hint_errors_total": 6460,
+      "expected_hint_errors_total": 6563.796198900803,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 54.85,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.3293596870116744
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 693.77,
+      "hint_count_min": 655,
+      "hint_count_max": 726,
+      "hint_errors_total": 2773,
+      "expected_hint_errors_total": 2878.824124350949,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 330.23,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 3.5386509479903907
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 247.24,
+      "hint_count_min": 214,
+      "hint_count_max": 277,
+      "hint_errors_total": 316,
+      "expected_hint_errors_total": 326.5189992833662,
+      "all_hints_correct_keys": 5,
+      "all_hints_correct_wilson95": [
+        0.02154367915436796,
+        0.11175046923191913
+      ],
+      "unknown_mean": 776.76,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 89.82,
+      "hint_count_min": 66,
+      "hint_count_max": 118,
+      "hint_errors_total": 16,
+      "expected_hint_errors_total": 20.629072283395313,
+      "all_hints_correct_keys": 85,
+      "all_hints_correct_wilson95": [
+        0.7671644040916763,
+        0.9069401471634337
+      ],
+      "unknown_mean": 934.18,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.89,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1002.65,
+      "hint_count_min": 992,
+      "hint_count_max": 1014,
+      "hint_errors_total": 14335,
+      "expected_hint_errors_total": 14334.985177834227,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 21.35,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.2097685509997973
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 900.0,
+      "hint_count_min": 878,
+      "hint_count_max": 927,
+      "hint_errors_total": 10646,
+      "expected_hint_errors_total": 10625.809213225566,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 124.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.8583229099931486
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 222.94,
+      "hint_count_min": 193,
+      "hint_count_max": 260,
+      "hint_errors_total": 554,
+      "expected_hint_errors_total": 579.2270281309087,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 801.06,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 187.15,
+      "hint_count_min": 156,
+      "hint_count_max": 218,
+      "hint_errors_total": 314,
+      "expected_hint_errors_total": 336.37215126337065,
+      "all_hints_correct_keys": 1,
+      "all_hints_correct_wilson95": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "unknown_mean": 836.85,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 72.24,
+      "hint_count_min": 57,
+      "hint_count_max": 101,
+      "hint_errors_total": 6,
+      "expected_hint_errors_total": 19.133725508516868,
+      "all_hints_correct_keys": 95,
+      "all_hints_correct_wilson95": [
+        0.8882495307680808,
+        0.9784563208456319
+      ],
+      "unknown_mean": 951.76,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 896.93,
+      "hint_count_min": 875,
+      "hint_count_max": 920,
+      "hint_errors_total": 20485,
+      "expected_hint_errors_total": 20468.47548976189,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 127.07,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 0.8960402660086402
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 565.64,
+      "hint_count_min": 521,
+      "hint_count_max": 604,
+      "hint_errors_total": 8566,
+      "expected_hint_errors_total": 8563.573745774689,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 458.36,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "inconsistent": 100
+      },
+      "completion_time_total": 5.676374716007558
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 137.27,
+      "hint_count_min": 108,
+      "hint_count_max": 174,
+      "hint_errors_total": 479,
+      "expected_hint_errors_total": 486.5534255005041,
+      "all_hints_correct_keys": 1,
+      "all_hints_correct_wilson95": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "unknown_mean": 886.73,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 107.89,
+      "hint_count_min": 81,
+      "hint_count_max": 147,
+      "hint_errors_total": 253,
+      "expected_hint_errors_total": 262.41606460886754,
+      "all_hints_correct_keys": 8,
+      "all_hints_correct_wilson95": [
+        0.041093461484380624,
+        0.14998107700948735
+      ],
+      "unknown_mean": 916.11,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 44.21,
+      "hint_count_min": 30,
+      "hint_count_max": 63,
+      "hint_errors_total": 9,
+      "expected_hint_errors_total": 12.803473297397801,
+      "all_hints_correct_keys": 91,
+      "all_hints_correct_wilson95": [
+        0.837737871472837,
+        0.9519274599974348
+      ],
+      "unknown_mean": 979.79,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "empirical",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.14,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "too_few_hints": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1022.41,
+      "hint_count_min": 1019,
+      "hint_count_max": 1024,
+      "hint_errors_total": 1963,
+      "expected_hint_errors_total": 1999.5880448105158,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 1.59,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 1017.24,
+      "hint_count_min": 1009,
+      "hint_count_max": 1023,
+      "hint_errors_total": 1791,
+      "expected_hint_errors_total": 1821.9696426983842,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 6.76,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 1001.86,
+      "hint_count_min": 989,
+      "hint_count_max": 1013,
+      "hint_errors_total": 1601,
+      "expected_hint_errors_total": 1596.1677398356876,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 22.14,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 953.72,
+      "hint_count_min": 942,
+      "hint_count_max": 966,
+      "hint_errors_total": 1320,
+      "expected_hint_errors_total": 1310.6206093632852,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 70.28,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 244.99,
+      "hint_count_min": 219,
+      "hint_count_max": 278,
+      "hint_errors_total": 124,
+      "expected_hint_errors_total": 107.68303091644327,
+      "all_hints_correct_keys": 25,
+      "all_hints_correct_wilson95": [
+        0.17545211362287672,
+        0.34304463548061603
+      ],
+      "unknown_mean": 779.01,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 1003.62,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1024.0,
+      "hint_count_min": 1024,
+      "hint_count_max": 1024,
+      "hint_errors_total": 8302,
+      "expected_hint_errors_total": 8397.593374426355,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 0.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 966.2,
+      "hint_count_min": 949,
+      "hint_count_max": 981,
+      "hint_errors_total": 6379,
+      "expected_hint_errors_total": 6432.520050637779,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 57.8,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 695.45,
+      "hint_count_min": 658,
+      "hint_count_max": 727,
+      "hint_errors_total": 2782,
+      "expected_hint_errors_total": 2871.689100625547,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 328.55,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 247.81,
+      "hint_count_min": 216,
+      "hint_count_max": 279,
+      "hint_errors_total": 318,
+      "expected_hint_errors_total": 324.1735935595907,
+      "all_hints_correct_keys": 5,
+      "all_hints_correct_wilson95": [
+        0.02154367915436796,
+        0.11175046923191913
+      ],
+      "unknown_mean": 776.19,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 104.69,
+      "hint_count_min": 81,
+      "hint_count_max": 131,
+      "hint_errors_total": 25,
+      "expected_hint_errors_total": 32.796908784784726,
+      "all_hints_correct_keys": 79,
+      "all_hints_correct_wilson95": [
+        0.7002003116591013,
+        0.858343459380847
+      ],
+      "unknown_mean": 919.31,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 940.98,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1002.85,
+      "hint_count_min": 993,
+      "hint_count_max": 1014,
+      "hint_errors_total": 14344,
+      "expected_hint_errors_total": 14252.026378262512,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 21.15,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 901.77,
+      "hint_count_min": 879,
+      "hint_count_max": 929,
+      "hint_errors_total": 10683,
+      "expected_hint_errors_total": 10599.982497299607,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 122.23,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 223.32,
+      "hint_count_min": 193,
+      "hint_count_max": 260,
+      "hint_errors_total": 558,
+      "expected_hint_errors_total": 578.1479586134755,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 800.68,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 187.42,
+      "hint_count_min": 156,
+      "hint_count_max": 218,
+      "hint_errors_total": 314,
+      "expected_hint_errors_total": 333.9296622735606,
+      "all_hints_correct_keys": 1,
+      "all_hints_correct_wilson95": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "unknown_mean": 836.58,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 72.51,
+      "hint_count_min": 57,
+      "hint_count_max": 103,
+      "hint_errors_total": 6,
+      "expected_hint_errors_total": 16.35701682317706,
+      "all_hints_correct_keys": 95,
+      "all_hints_correct_wilson95": [
+        0.8882495307680808,
+        0.9784563208456319
+      ],
+      "unknown_mean": 951.49,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 867.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 897.57,
+      "hint_count_min": 875,
+      "hint_count_max": 921,
+      "hint_errors_total": 20519,
+      "expected_hint_errors_total": 20405.92977679318,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 126.43,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 565.99,
+      "hint_count_min": 521,
+      "hint_count_max": 604,
+      "hint_errors_total": 8572,
+      "expected_hint_errors_total": 8540.716585372527,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 458.01,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 140.01,
+      "hint_count_min": 111,
+      "hint_count_max": 178,
+      "hint_errors_total": 505,
+      "expected_hint_errors_total": 509.74320161109443,
+      "all_hints_correct_keys": 1,
+      "all_hints_correct_wilson95": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "unknown_mean": 883.99,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 107.89,
+      "hint_count_min": 81,
+      "hint_count_max": 147,
+      "hint_errors_total": 253,
+      "expected_hint_errors_total": 259.09808915446297,
+      "all_hints_correct_keys": 8,
+      "all_hints_correct_wilson95": [
+        0.041093461484380624,
+        0.14998107700948735
+      ],
+      "unknown_mean": 916.11,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 45.45,
+      "hint_count_min": 30,
+      "hint_count_max": 64,
+      "hint_errors_total": 10,
+      "expected_hint_errors_total": 11.529200130810317,
+      "all_hints_correct_keys": 90,
+      "all_hints_correct_wilson95": [
+        0.8256343384950865,
+        0.9447708629393249
+      ],
+      "unknown_mean": 978.55,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "gaussian",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 740.13,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1024.0,
+      "hint_count_min": 1024,
+      "hint_count_max": 1024,
+      "hint_errors_total": 4049,
+      "expected_hint_errors_total": 4634.508756418742,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 0.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 1024.0,
+      "hint_count_min": 1024,
+      "hint_count_max": 1024,
+      "hint_errors_total": 4049,
+      "expected_hint_errors_total": 4634.508756418742,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 0.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 1024.0,
+      "hint_count_min": 1024,
+      "hint_count_max": 1024,
+      "hint_errors_total": 4049,
+      "expected_hint_errors_total": 4634.508756418742,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 0.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 453.88,
+      "hint_count_min": 428,
+      "hint_count_max": 497,
+      "hint_errors_total": 3036,
+      "expected_hint_errors_total": 804.5706407025217,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 570.12,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 103.04,
+      "hint_count_min": 81,
+      "hint_count_max": 130,
+      "hint_errors_total": 32,
+      "expected_hint_errors_total": 82.88744159649742,
+      "all_hints_correct_keys": 70,
+      "all_hints_correct_wilson95": [
+        0.6041514536665332,
+        0.7810511470506724
+      ],
+      "unknown_mean": 920.96,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.01,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 983.51,
+      "map_correct_mean": 983.51,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 1024.0,
+      "hint_count_min": 1024,
+      "hint_count_max": 1024,
+      "hint_errors_total": 17084,
+      "expected_hint_errors_total": 19566.85092749999,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 0.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 468.77,
+      "hint_count_min": 445,
+      "hint_count_max": 514,
+      "hint_errors_total": 13641,
+      "expected_hint_errors_total": 3534.321862302348,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 555.23,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 406.9,
+      "hint_count_min": 372,
+      "hint_count_max": 449,
+      "hint_errors_total": 9539,
+      "expected_hint_errors_total": 2517.770577876055,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 617.1,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 74.11,
+      "hint_count_min": 57,
+      "hint_count_max": 101,
+      "hint_errors_total": 11,
+      "expected_hint_errors_total": 62.113836480119986,
+      "all_hints_correct_keys": 89,
+      "all_hints_correct_wilson95": [
+        0.8136870349691969,
+        0.9374580364293543
+      ],
+      "unknown_mean": 949.89,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 74.11,
+      "hint_count_min": 57,
+      "hint_count_max": 101,
+      "hint_errors_total": 11,
+      "expected_hint_errors_total": 62.113836480119986,
+      "all_hints_correct_keys": 89,
+      "all_hints_correct_wilson95": [
+        0.8136870349691969,
+        0.9374580364293543
+      ],
+      "unknown_mean": 949.89,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.05,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 853.16,
+      "map_correct_mean": 853.16,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 880.96,
+      "hint_count_min": 848,
+      "hint_count_max": 909,
+      "hint_errors_total": 27215,
+      "expected_hint_errors_total": 27013.854837633837,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 143.04,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 356.74,
+      "hint_count_min": 311,
+      "hint_count_max": 401,
+      "hint_errors_total": 14432,
+      "expected_hint_errors_total": 4363.818172863939,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 667.26,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 197.0,
+      "hint_count_min": 164,
+      "hint_count_max": 228,
+      "hint_errors_total": 4214,
+      "expected_hint_errors_total": 1501.414878064091,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 827.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 48.19,
+      "hint_count_min": 33,
+      "hint_count_max": 69,
+      "hint_errors_total": 6,
+      "expected_hint_errors_total": 42.62216861143196,
+      "all_hints_correct_keys": 95,
+      "all_hints_correct_wilson95": [
+        0.8882495307680808,
+        0.9784563208456319
+      ],
+      "unknown_mean": 975.81,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 48.19,
+      "hint_count_min": 33,
+      "hint_count_max": 69,
+      "hint_errors_total": 6,
+      "expected_hint_errors_total": 42.62216861143196,
+      "all_hints_correct_keys": 95,
+      "all_hints_correct_wilson95": [
+        0.8882495307680808,
+        0.9784563208456319
+      ],
+      "unknown_mean": 975.81,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.1,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 721.88,
+      "map_correct_mean": 721.88,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.5,
+      "test_keys": 100,
+      "hint_count_mean": 370.45,
+      "hint_count_min": 341,
+      "hint_count_max": 409,
+      "hint_errors_total": 27247,
+      "expected_hint_errors_total": 11197.247018827125,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 653.55,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.75,
+      "test_keys": 100,
+      "hint_count_mean": 103.76,
+      "hint_count_min": 79,
+      "hint_count_max": 127,
+      "hint_errors_total": 3635,
+      "expected_hint_errors_total": 1498.9838414744108,
+      "all_hints_correct_keys": 0,
+      "all_hints_correct_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "unknown_mean": 920.24,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.9,
+      "test_keys": 100,
+      "hint_count_mean": 18.71,
+      "hint_count_min": 9,
+      "hint_count_max": 27,
+      "hint_errors_total": 2,
+      "expected_hint_errors_total": 18.605193262737547,
+      "all_hints_correct_keys": 98,
+      "all_hints_correct_wilson95": [
+        0.929988209271456,
+        0.9944980324498376
+      ],
+      "unknown_mean": 1005.29,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.95,
+      "test_keys": 100,
+      "hint_count_mean": 18.71,
+      "hint_count_min": 9,
+      "hint_count_max": 27,
+      "hint_errors_total": 2,
+      "expected_hint_errors_total": 18.605193262737547,
+      "all_hints_correct_keys": 98,
+      "all_hints_correct_wilson95": [
+        0.929988209271456,
+        0.9944980324498376
+      ],
+      "unknown_mean": 1005.29,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.99,
+      "test_keys": 100,
+      "hint_count_mean": 18.71,
+      "hint_count_min": 9,
+      "hint_count_max": 27,
+      "hint_errors_total": 2,
+      "expected_hint_errors_total": 18.605193262737547,
+      "all_hints_correct_keys": 98,
+      "all_hints_correct_wilson95": [
+        0.929988209271456,
+        0.9944980324498376
+      ],
+      "unknown_mean": 1005.29,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.9999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    },
+    {
+      "prior": "uniform",
+      "p10": 0.2,
+      "p01": 0.001,
+      "threshold": 0.99999,
+      "test_keys": 100,
+      "hint_count_mean": 0.0,
+      "hint_count_min": 0,
+      "hint_count_max": 0,
+      "hint_errors_total": 0,
+      "expected_hint_errors_total": 0.0,
+      "all_hints_correct_keys": 100,
+      "all_hints_correct_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "unknown_mean": 1024.0,
+      "raw_intact_mean": 542.8,
+      "map_correct_mean": 542.8,
+      "completions_correct": 0,
+      "completion_wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "statuses": {
+        "not_run": 100
+      },
+      "completion_time_total": 0.0
+    }
+  ]
+}

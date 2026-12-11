@@ -1,0 +1,140 @@
+[
+  {
+    "n": 512,
+    "falcon": {
+      "encoded_sk_bytes": 1281,
+      "encoded_pk_bytes": 897,
+      "expanded_bytes": 57352,
+      "expanded_payload_bytes": 57344,
+      "fft_basis_bytes": 16384,
+      "ldl_tree_bytes": 40960,
+      "expansion_tmp_bytes": 26631,
+      "temporary_integer_bytes": 2048,
+      "fg_encoded_bits": 6,
+      "F_encoded_bits": 8,
+      "G_in_encoded_sk": false,
+      "payload_offset": 8,
+      "native_fpr_bytes": 8,
+      "emulated_fpr_bytes": 8,
+      "native_flag": true,
+      "emulated_native_flag": false,
+      "native_emu_encoded_same_seed_equal": true,
+      "native_emu_expanded_payload_equal": true
+    },
+    "mitaka": {
+      "secret_key_bytes": 57344,
+      "raw_global_basis_bytes": 16384,
+      "global_public_key_bytes": 4096,
+      "fpr_bytes": 8,
+      "offsets": {
+        "b10": 0,
+        "b11": 4096,
+        "b20": 8192,
+        "b21": 12288,
+        "GSO_b10": 16384,
+        "GSO_b11": 20480,
+        "GSO_b20": 24576,
+        "GSO_b21": 28672,
+        "beta10": 32768,
+        "beta11": 36864,
+        "beta20": 40960,
+        "beta21": 45056,
+        "sigma1": 49152,
+        "sigma2": 53248
+      },
+      "GSO_first_row_bit_duplicate": true,
+      "original_coefficients_integer_valued": true,
+      "coefficient_ranges": [
+        [
+          -11,
+          11
+        ],
+        [
+          -10,
+          10
+        ],
+        [
+          -74,
+          84
+        ],
+        [
+          -84,
+          75
+        ]
+      ],
+      "sum_parity": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "n": 1024,
+    "falcon": {
+      "encoded_sk_bytes": 2305,
+      "encoded_pk_bytes": 1793,
+      "expanded_bytes": 122888,
+      "expanded_payload_bytes": 122880,
+      "fft_basis_bytes": 32768,
+      "ldl_tree_bytes": 90112,
+      "expansion_tmp_bytes": 53255,
+      "temporary_integer_bytes": 4096,
+      "fg_encoded_bits": 5,
+      "F_encoded_bits": 8,
+      "G_in_encoded_sk": false,
+      "payload_offset": 8,
+      "native_fpr_bytes": 8,
+      "emulated_fpr_bytes": 8,
+      "native_flag": true,
+      "emulated_native_flag": false,
+      "native_emu_encoded_same_seed_equal": true,
+      "native_emu_expanded_payload_equal": true
+    },
+    "mitaka": {
+      "secret_key_bytes": 114688,
+      "raw_global_basis_bytes": 32768,
+      "global_public_key_bytes": 8192,
+      "fpr_bytes": 8,
+      "offsets": {
+        "b10": 0,
+        "b11": 8192,
+        "b20": 16384,
+        "b21": 24576,
+        "GSO_b10": 32768,
+        "GSO_b11": 40960,
+        "GSO_b20": 49152,
+        "GSO_b21": 57344,
+        "beta10": 65536,
+        "beta11": 73728,
+        "beta20": 81920,
+        "beta21": 90112,
+        "sigma1": 98304,
+        "sigma2": 106496
+      },
+      "GSO_first_row_bit_duplicate": true,
+      "original_coefficients_integer_valued": true,
+      "coefficient_ranges": [
+        [
+          -8,
+          9
+        ],
+        [
+          -9,
+          10
+        ],
+        [
+          -85,
+          94
+        ],
+        [
+          -84,
+          92
+        ]
+      ],
+      "sum_parity": [
+        0,
+        1
+      ]
+    }
+  }
+]

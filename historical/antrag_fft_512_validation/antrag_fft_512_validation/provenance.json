@@ -1,0 +1,19 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "sources_sha256": {
+    "config.h": "2d0a02fe1727b4cf36347b85cd06554c8418fa287ca6568a325cc5a173958c72",
+    "inner.h": "352c1a2009e566bd4f87d163056143d932369c42c058657b2619a682531cca1e",
+    "fips202.h": "582faee8ad798df66a5f2706b29a35f8b8762671b1a164e4f859804cc6b142ec",
+    "fpr.c": "1218dd7e1c1bd81ca23ee835df00ad4ea523962c1b474d703cba6103bacd9667",
+    "fpr.h": "4223ddfb5a6e58b9667d6be2adcecc5c0f6215b10b9b304e6182c98662d6e433",
+    "fft.c": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a"
+  },
+  "decoder_sha256": {
+    "experiment.py": "e0dc8ab0edd54b8265201b90fbce98bf5a2882f512cbb23298952bc65f76f93e",
+    "float_posterior.py": "e4fd2f4c6e4fa06a0a6970ac0ae291fbfb45ce6ec50bc3abd0342df65b54d489",
+    "iterative.py": "db4b5315754ed813a3023f3b11b6c114f085210a67535eddf207563a2376042e"
+  }
+}

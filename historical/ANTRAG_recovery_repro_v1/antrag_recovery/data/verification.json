@@ -1,0 +1,36 @@
+{
+  "keys": 240,
+  "n": 512,
+  "q": 12289,
+  "alpha": 1.15,
+  "checks": {
+    "public_relation": 240,
+    "ntru_identity": 240,
+    "annulus": 240,
+    "odd_f_g": 240,
+    "cache_duplicates": 240,
+    "finite_caches": 240
+  },
+  "max_abs_errors": {
+    "direct_DFT_f": 3.9328385424044596e-11,
+    "direct_DFT_g": 4.093443684648686e-11,
+    "direct_DFT_F": 3.7717516711242263e-10,
+    "direct_DFT_G": 3.212812562111212e-10,
+    "GSO_b20": 9.465965424272377e-13,
+    "GSO_b21": 8.452771202179891e-13,
+    "beta10": 7.269816092100959e-18,
+    "beta11": 6.946513017424995e-18,
+    "beta20": 8.855953935536747e-13,
+    "beta21": 9.111641690302855e-13,
+    "sigma1_squared": 1.887379141862766e-15,
+    "sigma2_squared": 3.6415315207705135e-14
+  },
+  "s_min": 9292.7951192961,
+  "s_max": 16247.019030288262,
+  "annulus_lower": 9292.24952741021,
+  "annulus_upper": 16252.202499999998,
+  "trials_mean": 2.7916666666666665,
+  "trials_max": 15,
+  "fg_absolute_max": 17,
+  "fg_variance": 12.334181001385053
+}

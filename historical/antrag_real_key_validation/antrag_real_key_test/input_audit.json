@@ -1,0 +1,16 @@
+{
+  "fft_recompute_exact_polynomials": 240,
+  "decoder_source_sha256": {
+    "experiment.py": "e0dc8ab0edd54b8265201b90fbce98bf5a2882f512cbb23298952bc65f76f93e",
+    "float_posterior.py": "e4fd2f4c6e4fa06a0a6970ac0ae291fbfb45ce6ec50bc3abd0342df65b54d489",
+    "iterative.py": "db4b5315754ed813a3023f3b11b6c114f085210a67535eddf207563a2376042e"
+  },
+  "generated_keys_sha256": "ffdc8618c29dd871ad127b69fee01c8159a1314d85cfe9afd8f91a472dd83f67",
+  "upstream_verified_git_blob_sha1": {
+    "keygen.c": "d506d63b6d562e0eafbe585daa360554f679bc11",
+    "param.h": "f6759adae266ee0a98b7140aba9ec28032f439ee",
+    "falcon_keygen.c": "044aa43d0df26c60939cf9a34a8c31f558c505d5",
+    "fft.c": "b1904b24cf1d9d955e7ba77fe0498bcc0460a1f8"
+  },
+  "decoder_files_match_previous_experiment": true
+}

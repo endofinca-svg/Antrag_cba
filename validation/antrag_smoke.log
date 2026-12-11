@@ -1,0 +1,4 @@
+Running: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python build_bridge.py --mode native
+Running: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python run_structure.py --keys 1 --start-key 20 --scenario native_iid --workers 1 --prefix replayed_main
+Running: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python sign_check.py --results replayed_main_results.json --output replayed_sign_check.json
+{"scheme": "antrag", "cases": 3, "outputs_identical": true, "directory": "/workspace/scratch/03491686939b/replay_checks/antrag"}

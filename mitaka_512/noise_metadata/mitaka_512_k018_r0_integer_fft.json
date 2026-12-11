@@ -1,0 +1,16 @@
+{
+  "integer": {
+    "bits": 131072,
+    "zero_bits": 122511,
+    "one_bits": 8561,
+    "flips_01": 105,
+    "flips_10": 62
+  },
+  "expanded": {
+    "bits": 458752,
+    "zero_bits": 256605,
+    "one_bits": 202147,
+    "flips_01": 259,
+    "flips_10": 1956
+  }
+}

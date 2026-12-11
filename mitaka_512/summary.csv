@@ -1,0 +1,4 @@
+p01,p10,completed,distinct_keys,accepted,exact_fg,exact_four,exact_expanded,functional_verified,false_accept,unresolved,integer_map_exact_fg,integer_map_mean_errors,mean_round,median_round,max_round,mean_seconds,mean_completion_seconds,mean_inference_and_checks_seconds,exact_fg_95pct_CP,failures
+0.001,0.01,100,100,100,100,100,100,100,0,0,0,14.98,1.01,1.0,2,7.310628346179874,6.725218352450138,0.585409993729736,"[0.9637833073548235, 1.0]",[]
+0.001,0.05,100,100,100,100,100,100,100,0,0,0,63.47,2.0,2.0,2,7.3115412801697675,6.430316762029979,0.8812245181397884,"[0.9637833073548235, 1.0]",[]
+0.001,0.1,100,100,100,100,100,100,100,0,0,0,121.75,3.01,3.0,4,7.649400711239869,6.379551366179912,1.2698493450599562,"[0.9637833073548235, 1.0]",[]

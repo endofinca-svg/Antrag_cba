@@ -1,0 +1,85 @@
+{
+  "algorithm": "duplicate + beta2 upper32 radius2 candidates with coordinate integrality-byte refinement",
+  "K": 12,
+  "integrality_weight": 20.0,
+  "passes": 3,
+  "train_split": [
+    0,
+    100
+  ],
+  "dataset_sha256": "7d601be16518daf53c68789f60374d3ea8c33d006ddec0e44a3bcf25b71b2876",
+  "split": [
+    100,
+    200
+  ],
+  "noise_seed": 2026120217,
+  "threads": 4,
+  "summary": [
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "keys": 100,
+      "exact_fg_keys": 100,
+      "pk_verified_keys": 100,
+      "coefficient_accuracy": 1.0,
+      "median_errors": 0.0,
+      "max_errors": 0,
+      "candidate_seconds": 1.5994447670000227,
+      "total_seconds": 5.5215555659997335,
+      "seconds_per_key": 0.055215555659997334,
+      "error_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p10": 0.05,
+      "p01": 0.001,
+      "keys": 100,
+      "exact_fg_keys": 100,
+      "pk_verified_keys": 100,
+      "coefficient_accuracy": 1.0,
+      "median_errors": 0.0,
+      "max_errors": 0,
+      "candidate_seconds": 0.9278924179998285,
+      "total_seconds": 5.7717164709993085,
+      "seconds_per_key": 0.057717164709993087,
+      "error_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p10": 0.1,
+      "p01": 0.001,
+      "keys": 100,
+      "exact_fg_keys": 85,
+      "pk_verified_keys": 85,
+      "coefficient_accuracy": 0.9826171875,
+      "median_errors": 0.0,
+      "max_errors": 281,
+      "candidate_seconds": 0.7402212249999138,
+      "total_seconds": 6.575904594999884,
+      "seconds_per_key": 0.06575904594999883,
+      "error_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        101.10000000000001,
+        213.68000000000035,
+        281.0
+      ]
+    }
+  ]
+}

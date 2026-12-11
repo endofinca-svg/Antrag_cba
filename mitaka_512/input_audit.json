@@ -1,0 +1,2510 @@
+{
+  "distinct_keys": 100,
+  "cases": 300,
+  "orthogonality_max_error": 2.220446049250313e-15,
+  "paired_uniform_noise_across_rates": true,
+  "C_layout": "four double[512] integer-valued arrays; 14 double[512] expanded arrays",
+  "observations_consumed": "first two integer arrays and first two FFT arrays; intact public key",
+  "keys": [
+    {
+      "key_id": 0,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0189027705272893,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        14,
+        84,
+        82
+      ],
+      "fg_sha256": "fcfd7b35860a8d1013722e7e04409c9082f4ac0d2d15a42bffd064d4eaab1526"
+    },
+    {
+      "key_id": 1,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.019377815310128,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        15,
+        88,
+        90
+      ],
+      "fg_sha256": "c23391664cb5bdb12eef4f5a952f653c8cdbdbd83b381a5ffb59e01d6f5f6636"
+    },
+    {
+      "key_id": 2,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9729532046296512,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        15,
+        89,
+        86
+      ],
+      "fg_sha256": "a94c57d5f2194ea157c1d9c00476a86dcb12f7fed56430fb00ae8966f1f746ec"
+    },
+    {
+      "key_id": 3,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.007542104800562,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        12,
+        88,
+        84
+      ],
+      "fg_sha256": "aefbd553562eee75df5841466e5fa8e7d400a9237b78224a4874efa23e52a2e3"
+    },
+    {
+      "key_id": 4,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0126129097727654,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        12,
+        104,
+        73
+      ],
+      "fg_sha256": "cb201feb2b2bae73ceb4aad3f81b4d6b37e0bac078f46c4e816ad99bcd4615e4"
+    },
+    {
+      "key_id": 5,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.00637700441697,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        75,
+        92
+      ],
+      "fg_sha256": "2763abff7855dca45ab61dcc06906a30f33adc286e2a73950540ccc904d37c28"
+    },
+    {
+      "key_id": 6,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0367743897669315,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        13,
+        79,
+        83
+      ],
+      "fg_sha256": "6541c096db98dcf1a1abb508fb1bdf04daf49c421af74c8f48e09336d80aca5b"
+    },
+    {
+      "key_id": 7,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0315927943376524,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        92,
+        73
+      ],
+      "fg_sha256": "370ae6596c739d51e6918a00e8bf06e7010a2b65e2abf9c54cf306b58d5f6c43"
+    },
+    {
+      "key_id": 8,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0145879639784465,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        12,
+        82,
+        87
+      ],
+      "fg_sha256": "30662af7a0c1614e94b49ed302ae9e8e03c8bb053e25830197c3874d7284a549"
+    },
+    {
+      "key_id": 9,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0369241321269818,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        11,
+        79,
+        86
+      ],
+      "fg_sha256": "8a487ae405fcab274fd195c923b8e4658ec673e177881bfc226eb5a6352d62f2"
+    },
+    {
+      "key_id": 10,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0324718678992375,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        14,
+        91,
+        101
+      ],
+      "fg_sha256": "6bf2244fb18b154a4b7b27a70254c0c4c43cb7ae2f7130c99ae2c94c559b646a"
+    },
+    {
+      "key_id": 11,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9960176986170304,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        74,
+        82
+      ],
+      "fg_sha256": "d9d85579e623316279907c30fa92a3669fd3619c40f5036a0b618f256b0a78e7"
+    },
+    {
+      "key_id": 12,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0320486952678496,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        15,
+        90,
+        103
+      ],
+      "fg_sha256": "9a1aa8bf4ae49e9b5200f9a4c8c1aecd730a7f9b37a13d03021d458cd996eb55"
+    },
+    {
+      "key_id": 13,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.033648115234564,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        17,
+        11,
+        85,
+        78
+      ],
+      "fg_sha256": "f1cee6ec658b0a4a916dd778dcdc6a861d054052ed76ebcd7883645e3474aa4f"
+    },
+    {
+      "key_id": 14,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0390311057775996,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        12,
+        13,
+        87,
+        85
+      ],
+      "fg_sha256": "6921458a61e9b364b005d170f324081799b540ae5f80ee93c8b1321b06333826"
+    },
+    {
+      "key_id": 15,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.039781894569352,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        100,
+        102
+      ],
+      "fg_sha256": "ab4c8ca8f764fcf166b572d71d218f1cb8b1b7179862a87430543146bde9f3b7"
+    },
+    {
+      "key_id": 16,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.023543339810628,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        15,
+        84,
+        103
+      ],
+      "fg_sha256": "5c67c4874163aa722bc9a265a0d263c5604a1eab9e98bc5fd135ed06b9b72f38"
+    },
+    {
+      "key_id": 17,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9438939379054863,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        86,
+        88
+      ],
+      "fg_sha256": "f5baff139e2219ff610f583e9df1b7e9db12d366a20737387e4ed60adeb06fa9"
+    },
+    {
+      "key_id": 18,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.015909344947501,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        79,
+        83
+      ],
+      "fg_sha256": "815e5ebaf63fe66a436cf879025e158e4162a82547212b0d95ccfced60775883"
+    },
+    {
+      "key_id": 19,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0367049250223066,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        12,
+        97,
+        79
+      ],
+      "fg_sha256": "594515addc3091c871665a5c58de53d0b25694a9afbeb081d692b587801b8f5e"
+    },
+    {
+      "key_id": 20,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.999285411400639,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        11,
+        15,
+        85,
+        73
+      ],
+      "fg_sha256": "1ca1dd090efaad6c7bd114676b3fb260a88868dfd0c76724a2d7f9c80a07ab36"
+    },
+    {
+      "key_id": 21,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0362353034240015,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        91,
+        83
+      ],
+      "fg_sha256": "1726ec7b2abae6b0a93d8cd8e3cc653312f3149e518e86e00873256060d08425"
+    },
+    {
+      "key_id": 22,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0241126720544704,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        13,
+        98,
+        82
+      ],
+      "fg_sha256": "f2e926fcde047f7b40f877eec666e76d41073b702c0a9917b91d4b7c3522d680"
+    },
+    {
+      "key_id": 23,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9804093763733275,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        78,
+        73
+      ],
+      "fg_sha256": "94e3fff2d1051921ae72be006a178977d3e1a6662819f69e8f57aaa53bddcd3c"
+    },
+    {
+      "key_id": 24,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0341792575708433,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        14,
+        82,
+        87
+      ],
+      "fg_sha256": "c7f792613dd78887ebaa6beb77d6574aeeccbdd268c4146296ca59112f85671e"
+    },
+    {
+      "key_id": 25,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0290483465515687,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        84,
+        87
+      ],
+      "fg_sha256": "bc1218939b032a4477af6792eeecad0354b373ee55b52141e59a426103d9294f"
+    },
+    {
+      "key_id": 26,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9943399253465002,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        88,
+        83
+      ],
+      "fg_sha256": "e93509319f8ba09bb5bd2d3893515115564e860f639ae91a62e140a857998287"
+    },
+    {
+      "key_id": 27,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9653628044591567,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        88,
+        116
+      ],
+      "fg_sha256": "a4f31c70728ca89c293625ba9ce0b559d58a1951e3b9f29e8b6b25bfced583ad"
+    },
+    {
+      "key_id": 28,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0228465088222394,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        88,
+        85
+      ],
+      "fg_sha256": "380c4cb7e487234f028d52f115c5e5d0cf84353a5f04786232f1b52aef3a03c0"
+    },
+    {
+      "key_id": 29,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0178251266086122,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        15,
+        84,
+        81
+      ],
+      "fg_sha256": "d5be5ec195b3791ee50a4bb6f8bb9a087f189345bb3cb743339329e52659cc28"
+    },
+    {
+      "key_id": 30,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0133472028389834,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        16,
+        14,
+        78,
+        92
+      ],
+      "fg_sha256": "77bd7a741b1b662c2462b2dad7b6bf5b68bd54013d6f94a50d4304588cdbfe9b"
+    },
+    {
+      "key_id": 31,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.005416756440554,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        96,
+        130
+      ],
+      "fg_sha256": "3a0fcc8ef33e3c7a080feea075f92ff6f0e9bd028356f611ef20029e1c9d7000"
+    },
+    {
+      "key_id": 32,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.03635728576747,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        15,
+        80,
+        90
+      ],
+      "fg_sha256": "385947ac003bc693f999b837d9f1908bc2838e87c61b485d1d28e19a46065182"
+    },
+    {
+      "key_id": 33,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0340268869916724,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        86,
+        82
+      ],
+      "fg_sha256": "3cda9ce0d8063212dd931484afeb83035db1eca1c674b277b3009374af20aab2"
+    },
+    {
+      "key_id": 34,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0286362520043717,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        13,
+        90,
+        76
+      ],
+      "fg_sha256": "29c133d7d0059359251e7368b103c788d6b2688c88c7a97bbb62ace298c290c8"
+    },
+    {
+      "key_id": 35,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0291930252401276,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        102,
+        90
+      ],
+      "fg_sha256": "3c3721127495439dd179bc4d7e48d07d72c4bf6eaeea0835b52d3f8550ecb9e8"
+    },
+    {
+      "key_id": 36,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.024870909951212,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        101,
+        85
+      ],
+      "fg_sha256": "2854e82cadbcb76193e1b85251e60debb33fa3d007ef7a0f7addd125c85686ab"
+    },
+    {
+      "key_id": 37,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.029861424796855,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        11,
+        74,
+        85
+      ],
+      "fg_sha256": "ba330463a0bdb2dce77b9c75b776d5f2c9cdc6fe06cf923e992bd1ab4c8fc405"
+    },
+    {
+      "key_id": 38,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.017833335949483,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        72,
+        78
+      ],
+      "fg_sha256": "3d9b8493bbe9fb4cde75598fc1ddcebfc32f45840b214f42b622a928d2d9de26"
+    },
+    {
+      "key_id": 39,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0377951658947024,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        12,
+        84,
+        92
+      ],
+      "fg_sha256": "66eb3afb6e921e306559e213103cac5e1b35745f9e35a3f3d976ad4b439d9bbd"
+    },
+    {
+      "key_id": 40,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.038625464525838,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        85,
+        121
+      ],
+      "fg_sha256": "44f53b2c6c9260ebc2b87f084db6de5ec214b881a1c17d4d663a997de530a35a"
+    },
+    {
+      "key_id": 41,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9815513306016868,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        16,
+        14,
+        75,
+        95
+      ],
+      "fg_sha256": "452bf44221e3989f0bbb7be2160e02ea41df0b66cdefdb90aac02d62afbf1a6a"
+    },
+    {
+      "key_id": 42,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0364309077243608,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        13,
+        78,
+        75
+      ],
+      "fg_sha256": "9ed634437b875e2638527b7bb171c864cafae2fddfd64369e6417a3732ccf9f9"
+    },
+    {
+      "key_id": 43,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0394438861289594,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        11,
+        96,
+        82
+      ],
+      "fg_sha256": "8ddc6da3bb887b1ff1357caef0e2851fba018e8c214547e85990ecf7bf6bca40"
+    },
+    {
+      "key_id": 44,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.034768788814444,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        78,
+        77
+      ],
+      "fg_sha256": "0dcf8f568327eabda1cebffe5ce9cbcffc87c926265a79b42cfd5876a4d42ad3"
+    },
+    {
+      "key_id": 45,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0324236350892386,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        11,
+        13,
+        94,
+        74
+      ],
+      "fg_sha256": "afe5bc41b64396d0a0403d9f75b8e92b010dc7ffa626da8a2fd767f0f050e2fb"
+    },
+    {
+      "key_id": 46,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.029305109693385,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        13,
+        86,
+        87
+      ],
+      "fg_sha256": "db9f8ce7d8cecd5dfbc0830a567352439a397b536cbd47ae2f2249c437620a15"
+    },
+    {
+      "key_id": 47,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0196753804245424,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        81,
+        84
+      ],
+      "fg_sha256": "50b411891824404b285131e377c74542e96ecce16acb9814bf6368e4c54b66c4"
+    },
+    {
+      "key_id": 48,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9976169038528655,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        12,
+        14,
+        71,
+        92
+      ],
+      "fg_sha256": "b572cff778db7af713b67f07f9c632f151989851f8d5d94c5800d88f00d8f294"
+    },
+    {
+      "key_id": 49,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0222769686135242,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        11,
+        97,
+        92
+      ],
+      "fg_sha256": "fb22f109138434d33c958d5e4e35b782734d3a5eba71e9d38bbe8f951941d071"
+    },
+    {
+      "key_id": 50,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9813857174416303,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        12,
+        13,
+        77,
+        83
+      ],
+      "fg_sha256": "373dfcddbc958f0b4c135dc71d415bb0e366dc0a44ba0c3604b45a5d06a3adf8"
+    },
+    {
+      "key_id": 51,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.999045251594144,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        13,
+        97,
+        97
+      ],
+      "fg_sha256": "09a3e9535788e17a3eeaa14e1da743d579a7f932ef67c0956bbee6e1a6b0b4d6"
+    },
+    {
+      "key_id": 52,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0247952367383606,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        15,
+        14,
+        80,
+        85
+      ],
+      "fg_sha256": "c49ae10eb4612a9b57cffe58765f4f5a217103cfaa281c56dbe0e8ce3947a969"
+    },
+    {
+      "key_id": 53,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0119536346758036,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        13,
+        90,
+        75
+      ],
+      "fg_sha256": "969d711dae59ec732d44377b33dc679b50c180ab11b77b72ee94504b92a6bdd2"
+    },
+    {
+      "key_id": 54,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0390396569258535,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        11,
+        11,
+        90,
+        97
+      ],
+      "fg_sha256": "b485f08c9430f05aded6fde156243f680d159089f364e386d7671db62dbcf3e5"
+    },
+    {
+      "key_id": 55,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9960243157081592,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        15,
+        14,
+        84,
+        78
+      ],
+      "fg_sha256": "2f2c98c76fff4018741a142d8c0902f5679ac221d7b4e27531ea8c85e69da9b6"
+    },
+    {
+      "key_id": 56,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.011078751958927,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        14,
+        83,
+        85
+      ],
+      "fg_sha256": "915f27f806ebb892bd6b15adefec3dde8d5237c819a4177c59548e8c29de5f78"
+    },
+    {
+      "key_id": 57,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9949711115164082,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        85,
+        84
+      ],
+      "fg_sha256": "4a21bfae7346fc848b475cce9f1e6cea2838c852a36f318177d3f3dddb9295b7"
+    },
+    {
+      "key_id": 58,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0303813239795527,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        112,
+        81
+      ],
+      "fg_sha256": "6954169b6e4eb92641ffb6a74482608d88bb8afcb9ce378eb133b0821ba61c36"
+    },
+    {
+      "key_id": 59,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0284172884704015,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        73,
+        85
+      ],
+      "fg_sha256": "da28637cf949bbd6533dd9601e22cc16d1a9ce006af664508c88945e654390a2"
+    },
+    {
+      "key_id": 60,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.03837894130601,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        77,
+        83
+      ],
+      "fg_sha256": "865d9df5092e4667af15bf0aea82fb369545b90c7854293c56bb97ca4d09f72b"
+    },
+    {
+      "key_id": 61,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0391511873957855,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        14,
+        106,
+        84
+      ],
+      "fg_sha256": "146a550c24a44de8db71994137891e0aa9eae61e572be13b284c5ed2b4c98f9e"
+    },
+    {
+      "key_id": 62,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.022185363250713,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        71,
+        83
+      ],
+      "fg_sha256": "5ed9840506dc8c18928cee119e2e6855d39a65b81978b0e2ffd032bac15a3e66"
+    },
+    {
+      "key_id": 63,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.974051384981974,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        14,
+        88,
+        78
+      ],
+      "fg_sha256": "1d43db0c3be8d013dad94423032d57da0df01d6ebb7f9e2572a8e1c54aa320cb"
+    },
+    {
+      "key_id": 64,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.021884085718186,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        13,
+        75,
+        66
+      ],
+      "fg_sha256": "04c5cc93a2d01f892303fa1ef6d0fa030da87631564167c2db6ae2fbc58b031b"
+    },
+    {
+      "key_id": 65,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0188648396380757,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        13,
+        12,
+        81,
+        81
+      ],
+      "fg_sha256": "aca3d94eba25f699b70dd3e809b6e1cafe49a4bb4d23ebfff7c3ddb8d0356da1"
+    },
+    {
+      "key_id": 66,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.032136853653585,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        86,
+        83
+      ],
+      "fg_sha256": "7ffbab2e2f8f9cebde0d250d5ada2c3149704e00073edefb45447d191fcaf2d5"
+    },
+    {
+      "key_id": 67,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0012651790861686,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        15,
+        103,
+        74
+      ],
+      "fg_sha256": "0b457de6444745d626397199c2b4637b7e83ca092ccd3a7933b7658e90e0b24a"
+    },
+    {
+      "key_id": 68,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.039410077483815,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        15,
+        93,
+        92
+      ],
+      "fg_sha256": "343b5f2f972934c992c655e2c6739e808a8d8dbce418899c55be65282d4b8d66"
+    },
+    {
+      "key_id": 69,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9533003921440892,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        15,
+        11,
+        105,
+        71
+      ],
+      "fg_sha256": "72edeccb0d0ff4d29712e6fd55089a67693d765db775197f0027304fa17539b5"
+    },
+    {
+      "key_id": 70,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0194744845860155,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        77,
+        93
+      ],
+      "fg_sha256": "a31041df8b896096c78670d21ffc8d6ae8af8f93fdff521484c627aaeb067978"
+    },
+    {
+      "key_id": 71,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.028348503132469,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        15,
+        75,
+        101
+      ],
+      "fg_sha256": "1a08390d06a030a0aef3e87e904be9c56e30e5cf729235c44e31787cd9f3744c"
+    },
+    {
+      "key_id": 72,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0386034838656877,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        76,
+        82
+      ],
+      "fg_sha256": "e30c805db53cc64972885e099131b2ed392ce7fe5cf0bf70fa9967261ef2b844"
+    },
+    {
+      "key_id": 73,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.013594162557017,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        11,
+        13,
+        78,
+        77
+      ],
+      "fg_sha256": "cd1abf7a7549d36eb8efb5da8125ea14b2f5caf770fa777400694312ccac97d4"
+    },
+    {
+      "key_id": 74,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0217949589750557,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        15,
+        111,
+        89
+      ],
+      "fg_sha256": "5ee424f3b09d4535cef302a76b9783cb42ac9c678b9174e85f3b56da07aafb16"
+    },
+    {
+      "key_id": 75,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.017264632228416,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        15,
+        105,
+        92
+      ],
+      "fg_sha256": "f1743c4204a6d9671ce23b10d73daba8c8075d9e96298abf8c5996e3b98c57c2"
+    },
+    {
+      "key_id": 76,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.035602772972523,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        100,
+        104
+      ],
+      "fg_sha256": "6362d8b5a546806092f66af3c854b0c77587a9b3e5a785a1c5d4a64afe32b5b1"
+    },
+    {
+      "key_id": 77,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9839137816174863,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        11,
+        88,
+        84
+      ],
+      "fg_sha256": "f4798c80b749a6c372da17f1cc16a994673c67ff8258cfbeb507b08d788634dd"
+    },
+    {
+      "key_id": 78,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.008538536820754,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        87,
+        95
+      ],
+      "fg_sha256": "b83243f86dec45de19dc872f1e9d9b0a5a287385ef797470948e0ff5c0bd850a"
+    },
+    {
+      "key_id": 79,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9983180257661637,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        11,
+        84,
+        86
+      ],
+      "fg_sha256": "dabf86d9b63cf1e36c12a83b477edf1a05fbed3853f853ea46c8ee19489a0d34"
+    },
+    {
+      "key_id": 80,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0181428731279287,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        77,
+        85
+      ],
+      "fg_sha256": "0e15d68a8e10815056972fc3038cfb13b03c42a182babd0e29c13b4f352523fa"
+    },
+    {
+      "key_id": 81,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.973366327218325,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        11,
+        75,
+        92
+      ],
+      "fg_sha256": "4544410dc59961c68636a024b793954e6c0c4c0197acc867537afa14a07a035b"
+    },
+    {
+      "key_id": 82,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.019217625271839,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        79,
+        84
+      ],
+      "fg_sha256": "572222732df721d1536b82cb6a3fa345a600b027b9a107ce4b74fea27e66a681"
+    },
+    {
+      "key_id": 83,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9711467451905873,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        15,
+        12,
+        93,
+        104
+      ],
+      "fg_sha256": "8c42619c32184567adc9a79c6219c376c89785b9ec1bc9ccf900b81c1b3a24fd"
+    },
+    {
+      "key_id": 84,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9988553790378112,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        12,
+        13,
+        109,
+        113
+      ],
+      "fg_sha256": "2eee75377f70dd1dc15f300f7d9be6b344dc6eb949ba28be31bd51ad058c65e2"
+    },
+    {
+      "key_id": 85,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.038549359740066,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        12,
+        78,
+        81
+      ],
+      "fg_sha256": "b7370be816a0e738bd6b9783ee2855fd2a10e429171c7fded461521ba53fadd1"
+    },
+    {
+      "key_id": 86,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0117628832904626,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        11,
+        83,
+        81
+      ],
+      "fg_sha256": "97510e74104652cb3aecea03182dbc13fd9a7b598c5ce932abf2bcc8d6472dc5"
+    },
+    {
+      "key_id": 87,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0185912341700103,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        15,
+        14,
+        81,
+        102
+      ],
+      "fg_sha256": "8daa49024fa9bd9da368cedf6cb8f6d12e24762a0143eeaa53b30d1d6e006777"
+    },
+    {
+      "key_id": 88,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.011856490710652,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        81,
+        80
+      ],
+      "fg_sha256": "cdcd8302ff3542ca16ee4c1d4cf2e8aec24ded0afd7445886128a84327415572"
+    },
+    {
+      "key_id": 89,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9837049267271312,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        12,
+        79,
+        105
+      ],
+      "fg_sha256": "4a2f275334281f9aba1465d6851bde706c8ee8a5b88955ffff3945ae55edc38a"
+    },
+    {
+      "key_id": 90,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0203544398321354,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        14,
+        83,
+        87
+      ],
+      "fg_sha256": "6f1a9ba03605b781f02bc4297aa3f2836ec911c189f6f44ff9e7865c5f7c34f8"
+    },
+    {
+      "key_id": 91,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0031085656497245,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        12,
+        15,
+        81,
+        106
+      ],
+      "fg_sha256": "8e7a9cded7348cd2b3e8eb915980a998a9d0c383ff5e68c7bf8e54d2c96e7575"
+    },
+    {
+      "key_id": 92,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9933548306801012,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        14,
+        13,
+        83,
+        81
+      ],
+      "fg_sha256": "870198141a36e4493a805ad20dd52035768f75a8a232656e41b3a014bbc424f7"
+    },
+    {
+      "key_id": 93,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9822706480664662,
+      "original_falcon_completion_works": true,
+      "original_falcon_completion_exact_four": true,
+      "fg_parities": [
+        1,
+        1
+      ],
+      "coefficient_max_abs": [
+        12,
+        12,
+        80,
+        83
+      ],
+      "fg_sha256": "2100fd80964cb0ab5a096b6f74c8632da0a192edb2f0029ce1d2b931144159a9"
+    },
+    {
+      "key_id": 94,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9948965563938277,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        14,
+        13,
+        99,
+        88
+      ],
+      "fg_sha256": "5064e0d252371b19e6fbdfabbd215b108cec385ee8ed07ed6ed660bcd21f428f"
+    },
+    {
+      "key_id": 95,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 1.9468420763026508,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        11,
+        13,
+        89,
+        68
+      ],
+      "fg_sha256": "024dd0d4f03d6042199d1ba8d24de6fdded31fadd2eb9a057bb63b0c0423fdb7"
+    },
+    {
+      "key_id": 96,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0365887596189,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        13,
+        14,
+        77,
+        80
+      ],
+      "fg_sha256": "6296d3066b464a94cbac0b83a184c4ac59330778ea83365a791312d719565151"
+    },
+    {
+      "key_id": 97,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.032156949295065,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        11,
+        13,
+        91,
+        74
+      ],
+      "fg_sha256": "211f3680670eccc5de1fdba808ac4d68f85dfdbeec5120bbdb03e37a36798c56"
+    },
+    {
+      "key_id": 98,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.022204890431778,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        1,
+        0
+      ],
+      "coefficient_max_abs": [
+        11,
+        13,
+        98,
+        81
+      ],
+      "fg_sha256": "bd371079e32143e70ad5bd90c5267f60a894ed27c0431be328b6e296d2eee585"
+    },
+    {
+      "key_id": 99,
+      "exact_ntru": true,
+      "exact_public_relation": true,
+      "C_source_compiled_and_arrays_checked": true,
+      "exact_integer_export": true,
+      "four_fft_blocks_bit_exact": true,
+      "first_row_gso_copy_exact": true,
+      "all_cache_finite": true,
+      "original_signature_flags": 7,
+      "quality": 2.0017567453508023,
+      "original_falcon_completion_works": false,
+      "original_falcon_completion_exact_four": false,
+      "fg_parities": [
+        0,
+        1
+      ],
+      "coefficient_max_abs": [
+        13,
+        17,
+        82,
+        85
+      ],
+      "fg_sha256": "9a5881ca81f2a05f4997c5b673205b954baf5bd02521913336d7dc6c9b12f4af"
+    }
+  ]
+}

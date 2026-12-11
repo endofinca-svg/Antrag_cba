@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/mti/antrag",
+  "ref": "main",
+  "verified_via": "GitHub connector fetch_file in this turn",
+  "files": [
+    {
+      "path": "keygen.c",
+      "url": "https://github.com/mti/antrag/blob/main/keygen.c",
+      "github_blob_sha1": "d506d63b6d562e0eafbe585daa360554f679bc11",
+      "local_sha256": "be62e89bc1de5d847f3f3ba6473a49f646987b0aa2e967a8bee4c3a1bb8a3ea3",
+      "matched": true
+    },
+    {
+      "path": "param.h",
+      "url": "https://github.com/mti/antrag/blob/main/param.h",
+      "github_blob_sha1": "f6759adae266ee0a98b7140aba9ec28032f439ee",
+      "local_sha256": "2d161da0112c96648c17d5a1e6756dae35d0a58ea75c37d5dddbeecc47a6ce87",
+      "matched": true
+    },
+    {
+      "path": "poly.h",
+      "url": "https://github.com/mti/antrag/blob/main/poly.h",
+      "github_blob_sha1": "c59e1af73a3f7d9940ab4d41ecd8b82b54d40771",
+      "local_sha256": "49fdaaad70522c3eeea50139ac0a1d2cca2528bac7f114f860e146d7c898cdc6",
+      "matched": true
+    },
+    {
+      "path": "fft.c",
+      "url": "https://github.com/mti/antrag/blob/main/fft.c",
+      "github_blob_sha1": "b1904b24cf1d9d955e7ba77fe0498bcc0460a1f8",
+      "local_sha256": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a",
+      "matched": true
+    }
+  ],
+  "dataset_sha256": "ffdc8618c29dd871ad127b69fee01c8159a1314d85cfe9afd8f91a472dd83f67"
+}

@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Validate exported predictions and refresh confidence-dependent result columns."""
+from pathlib import Path
+import json
+import numpy as np
+from hints import complete_from_hints,negacyclic_matrix
+ROOT=Path(__file__).resolve().parents[1]
+loaded=np.load(ROOT/'results/spectral_predictions.npz');a={k:loaded[k] for k in loaded.files};z=np.load(ROOT/'data/keys.npz');truth=np.concatenate([z['f'],z['g']],axis=1)
+report=json.loads((ROOT/'results/spectral_raw.json').read_text());rows=report['test'];lookup={(r['key'],r['p10'],r['mode']):r for r in rows}
+for j in range(len(a['x'])):
+ i=int(a['key'][j]);p10=float(a['p10'][j]);mode=str(a['mode'][j]);r=lookup[(i,p10,mode)];x=a['x'][j].astype(np.int64);c=a['confidence'][j];H=negacyclic_matrix(z['h'][i],12289)
+ assert r['errors']==np.count_nonzero(x!=truth[i])
+ for count in [520,600]:
+  known=np.zeros(1024,dtype=bool);known[np.argsort(-c)[:count]]=True
+  r['top%d_hint_errors'%count]=int(np.count_nonzero(x[known]!=truth[i,known]))
+  comp=complete_from_hints(z['h'][i],known,x,matrix=H)
+  r['top%d_completion_status'%count]=comp['status']
+  r['top%d_exact_recovery'%count]=bool(comp['candidate'] is not None and np.array_equal(comp['candidate'],truth[i]))
+report['configuration']['confidence']='local conditional probability of CURRENT candidate on top4; NOT calibrated'
+(ROOT/'results/spectral_raw.json').write_text(json.dumps(report,indent=2))
+summary=[]
+for p10 in [.01,.05,.1]:
+ for name in ['baseline','hinge','center']:
+  subset=[r for r in rows if r['p10']==p10 and r['mode']==name]
+  rec=dict(p10=p10,mode=name,weight=subset[0]['weight'],count=len(subset),mean_errors=float(np.mean([r['errors'] for r in subset])),exact=sum(r['exact'] for r in subset),public_valid=sum(r['public_valid'] for r in subset),mean_violations=float(np.mean([r['violations'] for r in subset])),mean_seconds=float(np.mean([r['seconds'] for r in subset])))
+  for count in [520,600]:
+   rec['mean_top%d_hint_errors'%count]=float(np.mean([r['top%d_hint_errors'%count] for r in subset]))
+   rec['top%d_all_correct'%count]=sum(r['top%d_hint_errors'%count]==0 for r in subset)
+   rec['top%d_exact_recovery'%count]=sum(r['top%d_exact_recovery'%count] for r in subset)
+  summary.append(rec)
+old=json.loads((ROOT/'results/spectral_summary.json').read_text());old['summary']=summary
+(ROOT/'results/spectral_summary.json').write_text(json.dumps(old,indent=2))
+print(json.dumps(summary,indent=2))

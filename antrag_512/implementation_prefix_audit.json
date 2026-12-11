@@ -1,0 +1,11 @@
+{
+  "numpy_vs_native_different_prefix_words": {
+    "64": 691848,
+    "56": 53545,
+    "48": 475,
+    "44": 40,
+    "40": 1,
+    "32": 0
+  },
+  "total_double_words": 860160
+}

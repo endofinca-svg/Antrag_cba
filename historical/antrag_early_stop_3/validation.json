@@ -1,0 +1,55 @@
+{
+  "prefix_comparison": [
+    {
+      "round": 0,
+      "poly": 0,
+      "mode_identical": true
+    },
+    {
+      "round": 0,
+      "poly": 1,
+      "mode_identical": true
+    },
+    {
+      "round": 1,
+      "poly": 0,
+      "mode_identical": true
+    },
+    {
+      "round": 1,
+      "poly": 1,
+      "mode_identical": true
+    },
+    {
+      "round": 2,
+      "poly": 0,
+      "mode_identical": true
+    },
+    {
+      "round": 2,
+      "poly": 1,
+      "mode_identical": true
+    },
+    {
+      "round": 3,
+      "poly": 0,
+      "mode_identical": true
+    },
+    {
+      "round": 3,
+      "poly": 1,
+      "mode_identical": true
+    }
+  ],
+  "two_round_budget_result": {
+    "status": "unresolved",
+    "key_is_none": true,
+    "stop_round": 2
+  },
+  "public_range_no_new_hypothesis": true,
+  "source_sha256": {
+    "early_decoder.py": "0e78d0fb016096e9377b9c8001568ff8cb890cbb5cf3698a0a9debb55eb523ab",
+    "run_blind.py": "90d4f7e66f006637454c9c468bc170f22d89acca3fa57220437fe04519cfa7e6",
+    "evaluate_results.py": "dbbf1af955abda4294200049b8f9b3e038d9a3a17ac49c01b5ad7ada72ddc7ef"
+  }
+}

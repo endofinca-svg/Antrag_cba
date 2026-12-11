@@ -1,0 +1,8 @@
+{
+  "correlated_reranking": "Post-hoc scoring-only ablation on unchanged original EC candidates; known rho=.5 exact block model; no coefficient truth in ranking; 120 paired cases; no tuned parameters.",
+  "conditional_FG": "Conditional on already known correct f,g; only two named solver candidates; selected 16 keys where representatives differ; not an unconditional recovery experiment.",
+  "files_sha256": {
+    "rerank_correlated.py": "0930c679b2cd575d8c237f5708e7eb60f9c96a5caea2bbcc1257fe48b1fd18f9",
+    "conditional_fg_variants.py": "a3961157b0e6f9f54ccefbb873414add7a2d029394f7d7187e0241f172fc17df"
+  }
+}

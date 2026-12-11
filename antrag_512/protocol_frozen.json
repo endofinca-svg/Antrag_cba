@@ -1,0 +1,47 @@
+{
+  "name": "Antrag complete-key validation",
+  "p01": 0.001,
+  "p10": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "development_keys": [
+    0
+  ],
+  "holdout_main_keys": [
+    20,
+    119
+  ],
+  "holdout_stress_keys": [
+    20,
+    39
+  ],
+  "main_cases": 300,
+  "stress_cases": 180,
+  "noise_seed": 51214003,
+  "models": [
+    "independent",
+    "cacheline rho=.5,64 byte lines"
+  ],
+  "producers": [
+    "original C",
+    "independent NumPy FFT and cache formulas"
+  ],
+  "decoder_backend": "native C only",
+  "max_iterations": 20,
+  "float_score_prefix": 48,
+  "claim_limit": "No mathematical uniqueness of F/G; test same native solver on native-generated integer bases",
+  "sha256": {
+    "experiment.py": "e0dc8ab0edd54b8265201b90fbce98bf5a2882f512cbb23298952bc65f76f93e",
+    "float_posterior.py": "e4fd2f4c6e4fa06a0a6970ac0ae291fbfb45ce6ec50bc3abd0342df65b54d489",
+    "iterative.py": "db4b5315754ed813a3023f3b11b6c114f085210a67535eddf207563a2376042e",
+    "structured_decoder.py": "c6d9a42c280b3b60d9746d8ac0a85a50552c10bee399167ff894d1724a7ac16c",
+    "algebraic_completion.py": "31f5606055f27344baa9138b51a1454120e9252a01bc324286c7b62f56cc24e3",
+    "channel_models.py": "29378ae62550e69f89f776a5c5f58c0ca67e7cd9d45c84fe6f38ccd2793b01ea",
+    "full_key.py": "96d4c4f6dedddca57335998dd68b59428b20c8f4b69411fa248ebb2a95e0bf31",
+    "run_structure.py": "5d97e29409c843bb7ae3a683e1e9454506d5eb9620af7bd05e531a4a24781dca",
+    "bridge.c": "cc8a369397514ef58cff9c7fb0bc308f573bebde6da5597370108f525a57269d",
+    "build_bridge.py": "32e292b99801e2edd1d3b512b7c37d0f18a8f7b002d8f789bd0bcd52e7cdd1da"
+  }
+}

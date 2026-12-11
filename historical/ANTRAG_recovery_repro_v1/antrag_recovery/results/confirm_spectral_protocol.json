@@ -1,0 +1,60 @@
+{
+  "purpose": "Independent confirmation; no retuning",
+  "prior": "original keys0:100 empirical+.5 per int8 value",
+  "original_key_file": "data/keys.npz",
+  "confirmation_key_file": "data/confirm_keys.npz",
+  "confirmation_key_file_sha256": "6de09762c125bfb49470fa28ec82003d8504659bbe545f728d9c162da5f70844",
+  "original_training_bytes_sha256": "d9678f3b807b3e24df0fb6e33e51b5f3233e01d3ca862e15640ea77c2d507b2a",
+  "frozen_weights": {
+    "0.01": [
+      [
+        "baseline",
+        0.0
+      ],
+      [
+        "hinge",
+        100.0
+      ],
+      [
+        "center",
+        10.0
+      ]
+    ],
+    "0.05": [
+      [
+        "baseline",
+        0.0
+      ],
+      [
+        "hinge",
+        100.0
+      ],
+      [
+        "center",
+        10.0
+      ]
+    ],
+    "0.1": [
+      [
+        "baseline",
+        0.0
+      ],
+      [
+        "hinge",
+        10.0
+      ],
+      [
+        "center",
+        10.0
+      ]
+    ]
+  },
+  "topk": 4,
+  "max_sweeps": 12,
+  "noise_seed": "2026120299 + 1000*rate_index + key_index; rates [.01,.05,.1]",
+  "p01": 0.001,
+  "count": 100,
+  "confidence": "local conditional probability of current value on top4; uncalibrated",
+  "downstream": "fixed top520/600 direct completion; separate agent runs frozen syndrome4 then16 fallback",
+  "tie_break": "stable index order"
+}

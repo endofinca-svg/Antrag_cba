@@ -1,0 +1,20 @@
+[
+  {
+    "p10": 0.01,
+    "missing_true_candidates_total": 33,
+    "keys_all_truth_in_top4": 71,
+    "mean_missing_per_key": 0.33
+  },
+  {
+    "p10": 0.05,
+    "missing_true_candidates_total": 236,
+    "keys_all_truth_in_top4": 9,
+    "mean_missing_per_key": 2.36
+  },
+  {
+    "p10": 0.1,
+    "missing_true_candidates_total": 688,
+    "keys_all_truth_in_top4": 0,
+    "mean_missing_per_key": 6.88
+  }
+]

@@ -1,0 +1,6473 @@
+{
+  "reference_access_after_output": true,
+  "rows": [
+    {
+      "case": "mitaka_512_s000_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 0,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.5035320370006957,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          227
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        227
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s000_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 0,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.6850437900011457,
+      "mode_errors_by_round": [
+        [
+          4,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s000_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 0,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 5,
+      "seconds": 1.5040165919999708,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          41,
+          253
+        ],
+        [
+          30,
+          250
+        ],
+        [
+          26,
+          249
+        ],
+        [
+          21,
+          246
+        ],
+        [
+          0,
+          247
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        246
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s000_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 0,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4258771770000749,
+      "mode_errors_by_round": [
+        [
+          30,
+          29
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        3
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s000_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 0,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.464142951999747,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          281,
+          296
+        ],
+        [
+          277,
+          299
+        ],
+        [
+          275,
+          298
+        ],
+        [
+          274,
+          301
+        ],
+        [
+          274,
+          301
+        ],
+        [
+          274,
+          301
+        ],
+        [
+          275,
+          301
+        ],
+        [
+          275,
+          301
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ],
+        [
+          275,
+          302
+        ]
+      ],
+      "best_history_errors": [
+        274,
+        296
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s000_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 0,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.6923074290007207,
+      "mode_errors_by_round": [
+        [
+          51,
+          58
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s001_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 1,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4197514389998105,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          139,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        139,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s001_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 1,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4316257709997444,
+      "mode_errors_by_round": [
+        [
+          7,
+          9
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s001_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 1,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.40128908100086846,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          195,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        195,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s001_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 1,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4172587299999577,
+      "mode_errors_by_round": [
+        [
+          31,
+          29
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        1,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s001_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 1,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.756213681999725,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          266,
+          143
+        ],
+        [
+          262,
+          139
+        ],
+        [
+          264,
+          138
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          263,
+          137
+        ],
+        [
+          264,
+          137
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ],
+        [
+          265,
+          136
+        ]
+      ],
+      "best_history_errors": [
+        262,
+        136
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s001_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 1,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7068334680006956,
+      "mode_errors_by_round": [
+        [
+          63,
+          57
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s002_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 2,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 6,
+      "seconds": 1.2531867309990048,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          400,
+          2
+        ],
+        [
+          388,
+          223
+        ],
+        [
+          385,
+          223
+        ],
+        [
+          384,
+          223
+        ],
+        [
+          367,
+          223
+        ],
+        [
+          401,
+          223
+        ]
+      ],
+      "best_history_errors": [
+        367,
+        2
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s002_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 2,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.44866911200006143,
+      "mode_errors_by_round": [
+        [
+          9,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s002_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 2,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 7,
+      "seconds": 2.075219483998808,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          398,
+          92
+        ],
+        [
+          398,
+          93
+        ],
+        [
+          393,
+          92
+        ],
+        [
+          387,
+          80
+        ],
+        [
+          385,
+          57
+        ],
+        [
+          385,
+          17
+        ],
+        [
+          385,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        385,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s002_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 2,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.42122768700028246,
+      "mode_errors_by_round": [
+        [
+          32,
+          33
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        6
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s002_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 2,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.801109825000822,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          404,
+          227
+        ],
+        [
+          405,
+          230
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          407,
+          228
+        ],
+        [
+          408,
+          228
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ],
+        [
+          406,
+          227
+        ]
+      ],
+      "best_history_errors": [
+        404,
+        227
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s002_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 2,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7305701810000755,
+      "mode_errors_by_round": [
+        [
+          62,
+          67
+        ],
+        [
+          12,
+          31
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s003_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 3,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.6791798600006587,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s003_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 3,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4257906439997896,
+      "mode_errors_by_round": [
+        [
+          8,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s003_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 3,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 3,
+      "seconds": 1.0059687159991881,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          123,
+          2
+        ],
+        [
+          117,
+          1
+        ],
+        [
+          119,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        117,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s003_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 3,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4352711379997345,
+      "mode_errors_by_round": [
+        [
+          31,
+          28
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s003_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 3,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 7.031827558999794,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          252,
+          266
+        ],
+        [
+          260,
+          256
+        ],
+        [
+          260,
+          246
+        ],
+        [
+          263,
+          249
+        ],
+        [
+          263,
+          249
+        ],
+        [
+          264,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ],
+        [
+          266,
+          248
+        ]
+      ],
+      "best_history_errors": [
+        252,
+        246
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s003_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 3,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 1.13343258399982,
+      "mode_errors_by_round": [
+        [
+          65,
+          59
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s004_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 4,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.44807473400032904,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        6,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s004_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 4,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.6055628640006034,
+      "mode_errors_by_round": [
+        [
+          6,
+          16
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        1
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s004_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 4,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.226750442001503,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          120,
+          92
+        ],
+        [
+          120,
+          80
+        ],
+        [
+          116,
+          85
+        ],
+        [
+          109,
+          87
+        ],
+        [
+          104,
+          85
+        ],
+        [
+          105,
+          85
+        ],
+        [
+          104,
+          85
+        ],
+        [
+          90,
+          85
+        ],
+        [
+          97,
+          85
+        ],
+        [
+          99,
+          85
+        ],
+        [
+          90,
+          85
+        ],
+        [
+          89,
+          85
+        ],
+        [
+          103,
+          85
+        ],
+        [
+          179,
+          85
+        ],
+        [
+          179,
+          85
+        ],
+        [
+          179,
+          85
+        ],
+        [
+          179,
+          85
+        ],
+        [
+          179,
+          85
+        ],
+        [
+          179,
+          85
+        ],
+        [
+          179,
+          85
+        ]
+      ],
+      "best_history_errors": [
+        89,
+        80
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s004_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 4,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7879792929998075,
+      "mode_errors_by_round": [
+        [
+          27,
+          54
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s004_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 4,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.689872379000008,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          244,
+          190
+        ],
+        [
+          234,
+          181
+        ],
+        [
+          229,
+          175
+        ],
+        [
+          232,
+          171
+        ],
+        [
+          230,
+          172
+        ],
+        [
+          230,
+          172
+        ],
+        [
+          231,
+          172
+        ],
+        [
+          231,
+          172
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ],
+        [
+          231,
+          171
+        ]
+      ],
+      "best_history_errors": [
+        229,
+        171
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s004_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 4,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7327391350008838,
+      "mode_errors_by_round": [
+        [
+          59,
+          76
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s005_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 5,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 3.011074058998929,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          64,
+          175
+        ],
+        [
+          64,
+          175
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          185
+        ],
+        [
+          64,
+          185
+        ],
+        [
+          64,
+          189
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          188
+        ],
+        [
+          64,
+          189
+        ],
+        [
+          64,
+          189
+        ],
+        [
+          64,
+          189
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ],
+        [
+          64,
+          187
+        ]
+      ],
+      "best_history_errors": [
+        64,
+        175
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s005_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 5,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4672136829994997,
+      "mode_errors_by_round": [
+        [
+          9,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s005_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 5,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 4,
+      "seconds": 1.2643554249989393,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          19,
+          296
+        ],
+        [
+          8,
+          294
+        ],
+        [
+          5,
+          297
+        ],
+        [
+          0,
+          298
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        294
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s005_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 5,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.43682991700006824,
+      "mode_errors_by_round": [
+        [
+          35,
+          31
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s005_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 5,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.800093996000214,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          145,
+          330
+        ],
+        [
+          126,
+          332
+        ],
+        [
+          117,
+          334
+        ],
+        [
+          118,
+          335
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ],
+        [
+          118,
+          334
+        ]
+      ],
+      "best_history_errors": [
+        117,
+        330
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s005_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 5,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7512512829998741,
+      "mode_errors_by_round": [
+        [
+          64,
+          58
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s006_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 6,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 3.439077188999363,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          161,
+          13
+        ],
+        [
+          155,
+          37
+        ],
+        [
+          155,
+          37
+        ],
+        [
+          154,
+          37
+        ],
+        [
+          173,
+          37
+        ],
+        [
+          244,
+          37
+        ],
+        [
+          245,
+          37
+        ],
+        [
+          260,
+          37
+        ],
+        [
+          248,
+          37
+        ],
+        [
+          251,
+          37
+        ],
+        [
+          242,
+          37
+        ],
+        [
+          237,
+          37
+        ],
+        [
+          243,
+          37
+        ],
+        [
+          240,
+          37
+        ],
+        [
+          238,
+          37
+        ],
+        [
+          229,
+          37
+        ],
+        [
+          226,
+          37
+        ],
+        [
+          214,
+          37
+        ],
+        [
+          218,
+          37
+        ],
+        [
+          217,
+          37
+        ]
+      ],
+      "best_history_errors": [
+        154,
+        13
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s006_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 6,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4435531559993251,
+      "mode_errors_by_round": [
+        [
+          5,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s006_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 6,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 4.212595330998738,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          218,
+          118
+        ],
+        [
+          217,
+          111
+        ],
+        [
+          218,
+          113
+        ],
+        [
+          218,
+          107
+        ],
+        [
+          218,
+          107
+        ],
+        [
+          218,
+          110
+        ],
+        [
+          218,
+          106
+        ],
+        [
+          218,
+          114
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ],
+        [
+          218,
+          99
+        ]
+      ],
+      "best_history_errors": [
+        217,
+        99
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s006_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 6,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.8609299449999526,
+      "mode_errors_by_round": [
+        [
+          36,
+          28
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s006_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 6,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 6.03004669999973,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          278,
+          291
+        ],
+        [
+          275,
+          306
+        ],
+        [
+          271,
+          305
+        ],
+        [
+          267,
+          303
+        ],
+        [
+          267,
+          301
+        ],
+        [
+          266,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ],
+        [
+          265,
+          300
+        ]
+      ],
+      "best_history_errors": [
+        265,
+        291
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s006_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 6,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7338445969999157,
+      "mode_errors_by_round": [
+        [
+          54,
+          54
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s007_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 7,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4197481320006773,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          178,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        178,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s007_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 7,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.5243011880011181,
+      "mode_errors_by_round": [
+        [
+          12,
+          7
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s007_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 7,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 4,
+      "seconds": 1.2972487229999388,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          262,
+          22
+        ],
+        [
+          255,
+          19
+        ],
+        [
+          253,
+          10
+        ],
+        [
+          253,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        253,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s007_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 7,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.8643189220001659,
+      "mode_errors_by_round": [
+        [
+          36,
+          31
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s007_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 7,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.751775048000127,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          300,
+          252
+        ],
+        [
+          315,
+          243
+        ],
+        [
+          313,
+          244
+        ],
+        [
+          312,
+          245
+        ],
+        [
+          312,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ],
+        [
+          313,
+          245
+        ]
+      ],
+      "best_history_errors": [
+        300,
+        243
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s007_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 7,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7130280830006086,
+      "mode_errors_by_round": [
+        [
+          62,
+          59
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s008_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 8,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 7,
+      "seconds": 2.134700757000246,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          323,
+          209
+        ],
+        [
+          329,
+          209
+        ],
+        [
+          342,
+          209
+        ],
+        [
+          354,
+          209
+        ],
+        [
+          349,
+          209
+        ],
+        [
+          342,
+          209
+        ],
+        [
+          342,
+          209
+        ]
+      ],
+      "best_history_errors": [
+        323,
+        209
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s008_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 8,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.7224312230009673,
+      "mode_errors_by_round": [
+        [
+          10,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s008_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 8,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 9.120154543999888,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          229,
+          222
+        ],
+        [
+          232,
+          222
+        ],
+        [
+          233,
+          221
+        ],
+        [
+          233,
+          221
+        ],
+        [
+          233,
+          221
+        ],
+        [
+          233,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ],
+        [
+          234,
+          222
+        ]
+      ],
+      "best_history_errors": [
+        229,
+        221
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s008_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 8,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.6956087629987451,
+      "mode_errors_by_round": [
+        [
+          35,
+          40
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        6
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s008_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 8,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 6.8539195559988,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          340,
+          263
+        ],
+        [
+          339,
+          256
+        ],
+        [
+          336,
+          251
+        ],
+        [
+          334,
+          251
+        ],
+        [
+          335,
+          251
+        ],
+        [
+          335,
+          252
+        ],
+        [
+          335,
+          253
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ],
+        [
+          334,
+          254
+        ]
+      ],
+      "best_history_errors": [
+        334,
+        251
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s008_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 8,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 1.1839209530007793,
+      "mode_errors_by_round": [
+        [
+          61,
+          65
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s009_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 9,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4289280779994442,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s009_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 9,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.45219969600111654,
+      "mode_errors_by_round": [
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s009_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 9,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 6.140752441999211,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          113,
+          181
+        ],
+        [
+          106,
+          171
+        ],
+        [
+          109,
+          169
+        ],
+        [
+          109,
+          171
+        ],
+        [
+          109,
+          171
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          171
+        ],
+        [
+          108,
+          171
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ],
+        [
+          108,
+          172
+        ]
+      ],
+      "best_history_errors": [
+        106,
+        169
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s009_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 9,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.46052486799999315,
+      "mode_errors_by_round": [
+        [
+          32,
+          35
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        7
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s009_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 9,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 6.040424651999274,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          249,
+          255
+        ],
+        [
+          250,
+          247
+        ],
+        [
+          247,
+          240
+        ],
+        [
+          247,
+          236
+        ],
+        [
+          247,
+          235
+        ],
+        [
+          246,
+          234
+        ],
+        [
+          245,
+          234
+        ],
+        [
+          245,
+          234
+        ],
+        [
+          245,
+          234
+        ],
+        [
+          245,
+          234
+        ],
+        [
+          245,
+          234
+        ],
+        [
+          245,
+          234
+        ],
+        [
+          245,
+          233
+        ],
+        [
+          245,
+          233
+        ],
+        [
+          245,
+          233
+        ],
+        [
+          245,
+          233
+        ],
+        [
+          245,
+          233
+        ],
+        [
+          245,
+          233
+        ],
+        [
+          245,
+          233
+        ],
+        [
+          245,
+          233
+        ]
+      ],
+      "best_history_errors": [
+        245,
+        233
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s009_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 9,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.8072613820004335,
+      "mode_errors_by_round": [
+        [
+          61,
+          70
+        ],
+        [
+          11,
+          26
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s010_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 10,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.431497950999983,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          13
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        13
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s010_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 10,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4650124580002739,
+      "mode_errors_by_round": [
+        [
+          8,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s010_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 10,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 5,
+      "seconds": 1.5383558459998312,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          63,
+          131
+        ],
+        [
+          52,
+          129
+        ],
+        [
+          48,
+          128
+        ],
+        [
+          16,
+          126
+        ],
+        [
+          0,
+          130
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        126
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s010_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 10,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4337793070008047,
+      "mode_errors_by_round": [
+        [
+          26,
+          35
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        5
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s010_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 10,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.923849630000404,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          268,
+          340
+        ],
+        [
+          268,
+          341
+        ],
+        [
+          267,
+          339
+        ],
+        [
+          269,
+          340
+        ],
+        [
+          271,
+          339
+        ],
+        [
+          271,
+          339
+        ],
+        [
+          271,
+          337
+        ],
+        [
+          271,
+          337
+        ],
+        [
+          271,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ],
+        [
+          270,
+          337
+        ]
+      ],
+      "best_history_errors": [
+        267,
+        337
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s010_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 10,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.765291879999495,
+      "mode_errors_by_round": [
+        [
+          48,
+          59
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s011_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 11,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4329670469996927,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        2,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s011_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 11,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4272416940002586,
+      "mode_errors_by_round": [
+        [
+          10,
+          7
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s011_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 11,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 3,
+      "seconds": 0.9710897269997076,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          130,
+          5
+        ],
+        [
+          119,
+          2
+        ],
+        [
+          117,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        117,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s011_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 11,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.41683098200155655,
+      "mode_errors_by_round": [
+        [
+          43,
+          33
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        10,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s011_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 11,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.654114533999746,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          191,
+          190
+        ],
+        [
+          183,
+          172
+        ],
+        [
+          181,
+          177
+        ],
+        [
+          185,
+          174
+        ],
+        [
+          185,
+          172
+        ],
+        [
+          184,
+          172
+        ],
+        [
+          183,
+          172
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ],
+        [
+          183,
+          173
+        ]
+      ],
+      "best_history_errors": [
+        181,
+        172
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s011_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 11,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7248965969993151,
+      "mode_errors_by_round": [
+        [
+          65,
+          58
+        ],
+        [
+          30,
+          10
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s012_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 12,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.41886197600069863,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          148
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        148
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s012_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 12,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.46155134299988276,
+      "mode_errors_by_round": [
+        [
+          12,
+          8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s012_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 12,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 4,
+      "seconds": 1.251495533000707,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          18,
+          164
+        ],
+        [
+          12,
+          152
+        ],
+        [
+          8,
+          165
+        ],
+        [
+          0,
+          164
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        152
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s012_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 12,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.43998261600063415,
+      "mode_errors_by_round": [
+        [
+          35,
+          41
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s012_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 12,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.91253021600096,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          235,
+          187
+        ],
+        [
+          223,
+          180
+        ],
+        [
+          221,
+          185
+        ],
+        [
+          220,
+          182
+        ],
+        [
+          222,
+          182
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ],
+        [
+          222,
+          183
+        ]
+      ],
+      "best_history_errors": [
+        220,
+        180
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s012_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 12,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 1.00278268799957,
+      "mode_errors_by_round": [
+        [
+          64,
+          70
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s013_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 13,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4165193540011387,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s013_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 13,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.43285669699980645,
+      "mode_errors_by_round": [
+        [
+          4,
+          9
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s013_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 13,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 6,
+      "seconds": 1.8134614530008548,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          43,
+          173
+        ],
+        [
+          38,
+          166
+        ],
+        [
+          35,
+          162
+        ],
+        [
+          52,
+          168
+        ],
+        [
+          6,
+          169
+        ],
+        [
+          0,
+          167
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        162
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s013_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 13,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.42244398599905253,
+      "mode_errors_by_round": [
+        [
+          28,
+          34
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s013_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 13,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 6.165480211999238,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          158,
+          313
+        ],
+        [
+          148,
+          311
+        ],
+        [
+          147,
+          312
+        ],
+        [
+          148,
+          311
+        ],
+        [
+          146,
+          310
+        ],
+        [
+          146,
+          310
+        ],
+        [
+          146,
+          309
+        ],
+        [
+          146,
+          309
+        ],
+        [
+          146,
+          309
+        ],
+        [
+          146,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ],
+        [
+          147,
+          309
+        ]
+      ],
+      "best_history_errors": [
+        146,
+        309
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s013_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 13,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7017016160007188,
+      "mode_errors_by_round": [
+        [
+          58,
+          60
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s014_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 14,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4177228450007533,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          107
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        107
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s014_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 14,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.43102598099903844,
+      "mode_errors_by_round": [
+        [
+          2,
+          8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s014_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 14,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.44081596700016235,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          182
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        182
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s014_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 14,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.41628305700032797,
+      "mode_errors_by_round": [
+        [
+          32,
+          25
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        1,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s014_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 14,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.739727554000638,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          186,
+          257
+        ],
+        [
+          170,
+          259
+        ],
+        [
+          166,
+          252
+        ],
+        [
+          167,
+          252
+        ],
+        [
+          170,
+          253
+        ],
+        [
+          171,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ],
+        [
+          172,
+          253
+        ]
+      ],
+      "best_history_errors": [
+        166,
+        252
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s014_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 14,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7248090840002988,
+      "mode_errors_by_round": [
+        [
+          60,
+          58
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s015_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 15,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.6791348650003783,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s015_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 15,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.43610052000076394,
+      "mode_errors_by_round": [
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s015_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 15,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.839758371999778,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          113,
+          216
+        ],
+        [
+          109,
+          223
+        ],
+        [
+          113,
+          226
+        ],
+        [
+          114,
+          227
+        ],
+        [
+          114,
+          228
+        ],
+        [
+          112,
+          220
+        ],
+        [
+          108,
+          223
+        ],
+        [
+          106,
+          227
+        ],
+        [
+          107,
+          222
+        ],
+        [
+          105,
+          214
+        ],
+        [
+          104,
+          226
+        ],
+        [
+          104,
+          239
+        ],
+        [
+          104,
+          241
+        ],
+        [
+          104,
+          235
+        ],
+        [
+          104,
+          230
+        ],
+        [
+          104,
+          233
+        ],
+        [
+          104,
+          237
+        ],
+        [
+          105,
+          243
+        ],
+        [
+          105,
+          260
+        ],
+        [
+          106,
+          264
+        ]
+      ],
+      "best_history_errors": [
+        104,
+        214
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s015_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 15,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7989314980004565,
+      "mode_errors_by_round": [
+        [
+          21,
+          31
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s015_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 15,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.526103856000191,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          276,
+          273
+        ],
+        [
+          266,
+          270
+        ],
+        [
+          268,
+          275
+        ],
+        [
+          268,
+          272
+        ],
+        [
+          266,
+          273
+        ],
+        [
+          265,
+          274
+        ],
+        [
+          265,
+          274
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ],
+        [
+          265,
+          275
+        ]
+      ],
+      "best_history_errors": [
+        265,
+        270
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s015_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 15,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7212629169989668,
+      "mode_errors_by_round": [
+        [
+          54,
+          68
+        ],
+        [
+          20,
+          27
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s016_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 16,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 5,
+      "seconds": 1.0642285939993599,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          117,
+          240
+        ],
+        [
+          112,
+          265
+        ],
+        [
+          88,
+          265
+        ],
+        [
+          59,
+          265
+        ],
+        [
+          0,
+          265
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        240
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s016_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 16,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.44254789000115125,
+      "mode_errors_by_round": [
+        [
+          5,
+          10
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s016_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 16,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.5672147460009,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          210,
+          277
+        ],
+        [
+          214,
+          279
+        ],
+        [
+          211,
+          279
+        ],
+        [
+          213,
+          282
+        ],
+        [
+          212,
+          281
+        ],
+        [
+          211,
+          282
+        ],
+        [
+          211,
+          281
+        ],
+        [
+          211,
+          281
+        ],
+        [
+          211,
+          280
+        ],
+        [
+          211,
+          278
+        ],
+        [
+          211,
+          278
+        ],
+        [
+          211,
+          277
+        ],
+        [
+          211,
+          277
+        ],
+        [
+          211,
+          277
+        ],
+        [
+          211,
+          278
+        ],
+        [
+          211,
+          278
+        ],
+        [
+          211,
+          278
+        ],
+        [
+          211,
+          278
+        ],
+        [
+          211,
+          278
+        ],
+        [
+          211,
+          278
+        ]
+      ],
+      "best_history_errors": [
+        210,
+        277
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s016_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 16,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.41466615100034687,
+      "mode_errors_by_round": [
+        [
+          27,
+          35
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        6,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s016_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 16,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.478722543999538,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          275,
+          293
+        ],
+        [
+          274,
+          281
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          271,
+          281
+        ],
+        [
+          273,
+          281
+        ],
+        [
+          273,
+          280
+        ],
+        [
+          273,
+          281
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ],
+        [
+          273,
+          282
+        ]
+      ],
+      "best_history_errors": [
+        271,
+        280
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s016_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 16,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7267349659996398,
+      "mode_errors_by_round": [
+        [
+          51,
+          57
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s017_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 17,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.6689654999991035,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          207,
+          27
+        ],
+        [
+          210,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        207,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s017_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 17,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4207849640006316,
+      "mode_errors_by_round": [
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s017_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 17,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 10,
+      "seconds": 2.856341804999829,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          250,
+          114
+        ],
+        [
+          251,
+          113
+        ],
+        [
+          249,
+          104
+        ],
+        [
+          250,
+          94
+        ],
+        [
+          248,
+          92
+        ],
+        [
+          249,
+          78
+        ],
+        [
+          248,
+          69
+        ],
+        [
+          249,
+          40
+        ],
+        [
+          250,
+          6
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        248,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s017_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 17,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4218597269991733,
+      "mode_errors_by_round": [
+        [
+          30,
+          22
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s017_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 17,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.895300934000261,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          254,
+          233
+        ],
+        [
+          246,
+          230
+        ],
+        [
+          240,
+          229
+        ],
+        [
+          238,
+          230
+        ],
+        [
+          240,
+          229
+        ],
+        [
+          241,
+          229
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ],
+        [
+          243,
+          230
+        ]
+      ],
+      "best_history_errors": [
+        238,
+        229
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s017_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 17,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.765771885000504,
+      "mode_errors_by_round": [
+        [
+          58,
+          56
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s018_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 18,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.42281284000091546,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s018_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 18,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.43317082899920933,
+      "mode_errors_by_round": [
+        [
+          11,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s018_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 18,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4143883079996158,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        50
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s018_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 18,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4261876440014021,
+      "mode_errors_by_round": [
+        [
+          37,
+          25
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        1
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s018_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 18,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.689484423000977,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          285,
+          190
+        ],
+        [
+          283,
+          181
+        ],
+        [
+          285,
+          181
+        ],
+        [
+          288,
+          184
+        ],
+        [
+          288,
+          184
+        ],
+        [
+          287,
+          184
+        ],
+        [
+          287,
+          184
+        ],
+        [
+          287,
+          184
+        ],
+        [
+          287,
+          184
+        ],
+        [
+          287,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ],
+        [
+          286,
+          184
+        ]
+      ],
+      "best_history_errors": [
+        283,
+        181
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s018_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 18,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7383029009997699,
+      "mode_errors_by_round": [
+        [
+          69,
+          46
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s019_r0_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 19,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4329595600011089,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s019_r0_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "sample": 19,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 1,
+      "seconds": 0.4409250040007464,
+      "mode_errors_by_round": [
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s019_r1_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 19,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 4,
+      "seconds": 1.286631610000768,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          174,
+          36
+        ],
+        [
+          170,
+          22
+        ],
+        [
+          167,
+          9
+        ],
+        [
+          169,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        167,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s019_r1_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "sample": 19,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.8733432549997815,
+      "mode_errors_by_round": [
+        [
+          35,
+          34
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    },
+    {
+      "case": "mitaka_512_s019_r2_fft_only_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 19,
+      "evaluation_key": 0,
+      "status": "unresolved",
+      "round": 20,
+      "seconds": 5.898178915998869,
+      "mode_errors_by_round": [
+        [
+          453,
+          460
+        ],
+        [
+          325,
+          327
+        ],
+        [
+          324,
+          328
+        ],
+        [
+          325,
+          331
+        ],
+        [
+          321,
+          334
+        ],
+        [
+          320,
+          334
+        ],
+        [
+          320,
+          334
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ],
+        [
+          321,
+          335
+        ]
+      ],
+      "best_history_errors": [
+        320,
+        327
+      ],
+      "one_complete_in_history": false,
+      "functional_verified": false,
+      "exact_fg": false,
+      "exact_four": false,
+      "exact_expanded": false
+    },
+    {
+      "case": "mitaka_512_s019_r2_integer_fft_copies",
+      "scheme": "mitaka",
+      "n": 512,
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "sample": 19,
+      "evaluation_key": 0,
+      "status": "accepted",
+      "round": 2,
+      "seconds": 0.7356778569992457,
+      "mode_errors_by_round": [
+        [
+          51,
+          66
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "best_history_errors": [
+        0,
+        0
+      ],
+      "one_complete_in_history": true,
+      "functional_verified": true,
+      "exact_fg": true,
+      "exact_four": true,
+      "exact_expanded": true
+    }
+  ],
+  "summary": [
+    {
+      "scheme": "mitaka",
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "completed": 20,
+      "distinct_keys": 1,
+      "accepted": 16,
+      "functional_verified": 16,
+      "exact_fg": 16,
+      "exact_four": 16,
+      "exact_expanded": 16,
+      "false_accept": 0,
+      "one_complete_in_history": 16,
+      "mean_seconds": 0.9061461774001145,
+      "median_stop_round": 1.0,
+      "mean_final_errors": [
+        77.95,
+        70.8
+      ],
+      "mean_best_history_errors": [
+        72.0,
+        56.7
+      ]
+    },
+    {
+      "scheme": "mitaka",
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "completed": 20,
+      "distinct_keys": 1,
+      "accepted": 14,
+      "functional_verified": 14,
+      "exact_fg": 14,
+      "exact_four": 14,
+      "exact_expanded": 14,
+      "false_accept": 0,
+      "one_complete_in_history": 14,
+      "mean_seconds": 2.7113952073499603,
+      "median_stop_round": 5.0,
+      "mean_final_errors": [
+        127.2,
+        117.9
+      ],
+      "mean_best_history_errors": [
+        121.85,
+        113.6
+      ]
+    },
+    {
+      "scheme": "mitaka",
+      "mode": "fft_only_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "completed": 20,
+      "distinct_keys": 1,
+      "accepted": 0,
+      "functional_verified": 0,
+      "exact_fg": 0,
+      "exact_four": 0,
+      "exact_expanded": 0,
+      "false_accept": 0,
+      "one_complete_in_history": 0,
+      "mean_seconds": 5.905145958399953,
+      "median_stop_round": 20.0,
+      "mean_final_errors": [
+        255.0,
+        250.55
+      ],
+      "mean_best_history_errors": [
+        251.95,
+        248.05
+      ]
+    },
+    {
+      "scheme": "mitaka",
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.01,
+      "completed": 20,
+      "distinct_keys": 1,
+      "accepted": 20,
+      "functional_verified": 20,
+      "exact_fg": 20,
+      "exact_four": 20,
+      "exact_expanded": 20,
+      "false_accept": 0,
+      "one_complete_in_history": 20,
+      "mean_seconds": 0.4798804253502567,
+      "median_stop_round": 1.0,
+      "mean_final_errors": [
+        0.0,
+        0.05
+      ],
+      "mean_best_history_errors": [
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "scheme": "mitaka",
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.05,
+      "completed": 20,
+      "distinct_keys": 1,
+      "accepted": 20,
+      "functional_verified": 20,
+      "exact_fg": 20,
+      "exact_four": 20,
+      "exact_expanded": 20,
+      "false_accept": 0,
+      "one_complete_in_history": 20,
+      "mean_seconds": 0.5435067331501159,
+      "median_stop_round": 1.0,
+      "mean_final_errors": [
+        0.9,
+        1.5
+      ],
+      "mean_best_history_errors": [
+        0.9,
+        1.4
+      ]
+    },
+    {
+      "scheme": "mitaka",
+      "mode": "integer_fft_copies",
+      "p01": 0.001,
+      "p10": 0.1,
+      "completed": 20,
+      "distinct_keys": 1,
+      "accepted": 20,
+      "functional_verified": 20,
+      "exact_fg": 20,
+      "exact_four": 20,
+      "exact_expanded": 20,
+      "false_accept": 0,
+      "one_complete_in_history": 20,
+      "mean_seconds": 0.7896210743000666,
+      "median_stop_round": 2.0,
+      "mean_final_errors": [
+        0.0,
+        0.0
+      ],
+      "mean_best_history_errors": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

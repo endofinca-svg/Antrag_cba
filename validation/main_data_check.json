@@ -1,0 +1,11 @@
+{
+  "main_cases_checked": 900,
+  "counts": {
+    "mitaka": 300,
+    "falcon": 300,
+    "antrag": 300
+  },
+  "exact_four_and_public_relations": true,
+  "antrag_saved_signature_checks": 600,
+  "note": "Saved outputs and signatures checked; fresh signing/re-expansion is performed by the smoke/reproduction commands"
+}

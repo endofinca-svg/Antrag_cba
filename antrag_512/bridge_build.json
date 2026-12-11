@@ -1,0 +1,28 @@
+{
+  "x87": [
+    "cc",
+    "-std=gnu11",
+    "-O3",
+    "-march=x86-64",
+    "-mfpmath=387",
+    "-ffp-contract=off",
+    "-shared",
+    "-fPIC",
+    "-I",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/fft.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/fpr.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/poly.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/falcon_keygen.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/vrfy.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/codec.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/common.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/rng.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/shake.c",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/bridge_source/randombytes.c",
+    "-lm",
+    "-o",
+    "/workspace/scratch/0ac759f0cd73/antrag_structure_test/libbridge_x87.so"
+  ]
+}

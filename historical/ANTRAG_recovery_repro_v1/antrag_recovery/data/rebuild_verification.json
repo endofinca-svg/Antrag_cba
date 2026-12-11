@@ -1,0 +1,40 @@
+{
+  "keys": 100,
+  "split": [
+    100,
+    200
+  ],
+  "input_to_rebuilder": "f,g only; no F,G/cache input",
+  "ntru_identity": 100,
+  "valid_signatures": 100,
+  "public_keys_identical": 100,
+  "F_G_identical": 100,
+  "cache_bitwise_identical_keys": 100,
+  "compiler_command": [
+    "gcc",
+    "-O2",
+    "-std=gnu11",
+    "-fno-strict-aliasing",
+    "-I",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/src/rebuild_basis.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/randombytes.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/common.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/codec.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/fft.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/fips202.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/samplerZ.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/sign.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/vrfy.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/normaldist.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/fpr.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/rng.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/shake.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/falcon_keygen.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/poly.c",
+    "-lm",
+    "-o",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/build/rebuild_basis"
+  ],
+  "scope": "Conditional on exact f,g recovery; this is not an additional cold-boot success-rate experiment."
+}

@@ -1,0 +1,1410 @@
+{
+  "main": {
+    "source_sha256": "b461dbb61eab35c52d83a80e617c85ab9bd9bfd1b01a69aae41ccd5aba2be407",
+    "recounted_cases": 300,
+    "summary_matches": true,
+    "failures": [],
+    "completion_counts": {
+      "public": {
+        "rows": 300,
+        "single_valid_candidate": 300,
+        "multiple_valid_candidates": 0,
+        "zero_valid_candidates": 0,
+        "parity_rejections": 0,
+        "band_rejections": 0,
+        "h_noninvertible_cases": 3
+      },
+      "structure": {
+        "rows": 300,
+        "single_valid_candidate": 300,
+        "multiple_valid_candidates": 0,
+        "zero_valid_candidates": 0,
+        "parity_rejections": 0,
+        "band_rejections": 0,
+        "h_noninvertible_cases": 3
+      }
+    }
+  },
+  "stress": {
+    "source_sha256": "6da848a39816e5d123da34084413dde46681317d9d311b8bd4f162be79be9e2b",
+    "recounted_cases": 180,
+    "summary_matches": true,
+    "failures": [
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 24,
+        "method": "joint64",
+        "errors": [
+          0,
+          62
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 24,
+        "method": "joint48",
+        "errors": [
+          0,
+          61
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 25,
+        "method": "joint64",
+        "errors": [
+          14,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 25,
+        "method": "joint48",
+        "errors": [
+          14,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "joint64",
+        "errors": [
+          0,
+          33
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "joint48",
+        "errors": [
+          0,
+          33
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "copies",
+        "errors": [
+          0,
+          12
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "beta",
+        "errors": [
+          0,
+          54
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "joint64",
+        "errors": [
+          0,
+          135
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "joint48",
+        "errors": [
+          0,
+          124
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "copies",
+        "errors": [
+          0,
+          103
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "beta",
+        "errors": [
+          0,
+          247
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 39,
+        "method": "joint64",
+        "errors": [
+          0,
+          37
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 0,
+        "key": 39,
+        "method": "joint48",
+        "errors": [
+          0,
+          37
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 20,
+        "method": "joint64",
+        "errors": [
+          0,
+          145
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 20,
+        "method": "joint48",
+        "errors": [
+          0,
+          145
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 20,
+        "method": "beta",
+        "errors": [
+          0,
+          80
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 24,
+        "method": "joint64",
+        "errors": [
+          0,
+          50
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 24,
+        "method": "joint48",
+        "errors": [
+          0,
+          50
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "joint64",
+        "errors": [
+          25,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "joint48",
+        "errors": [
+          24,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "copies",
+        "errors": [
+          51,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "beta",
+        "errors": [
+          58,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 26,
+        "method": "joint64",
+        "errors": [
+          0,
+          56
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 26,
+        "method": "joint48",
+        "errors": [
+          0,
+          57
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 26,
+        "method": "beta",
+        "errors": [
+          0,
+          34
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "joint64",
+        "errors": [
+          0,
+          106
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "joint48",
+        "errors": [
+          0,
+          118
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "copies",
+        "errors": [
+          0,
+          87
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "beta",
+        "errors": [
+          0,
+          211
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 33,
+        "method": "joint64",
+        "errors": [
+          35,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 33,
+        "method": "joint48",
+        "errors": [
+          35,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 35,
+        "method": "joint64",
+        "errors": [
+          0,
+          49
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 35,
+        "method": "joint48",
+        "errors": [
+          0,
+          49
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "joint64",
+        "errors": [
+          0,
+          147
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "joint48",
+        "errors": [
+          0,
+          167
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "copies",
+        "errors": [
+          0,
+          23
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "beta",
+        "errors": [
+          0,
+          46
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "joint64",
+        "errors": [
+          0,
+          176
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "joint48",
+        "errors": [
+          0,
+          176
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "copies",
+        "errors": [
+          0,
+          59
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "beta",
+        "errors": [
+          0,
+          58
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 24,
+        "method": "joint64",
+        "errors": [
+          0,
+          52
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 24,
+        "method": "joint48",
+        "errors": [
+          0,
+          52
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "joint64",
+        "errors": [
+          38,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "joint48",
+        "errors": [
+          38,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "copies",
+        "errors": [
+          44,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "beta",
+        "errors": [
+          41,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 26,
+        "method": "joint64",
+        "errors": [
+          0,
+          96
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 26,
+        "method": "joint48",
+        "errors": [
+          0,
+          96
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "joint64",
+        "errors": [
+          0,
+          192
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "joint48",
+        "errors": [
+          0,
+          192
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "copies",
+        "errors": [
+          0,
+          68
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "beta",
+        "errors": [
+          0,
+          50
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "joint64",
+        "errors": [
+          0,
+          112
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "joint48",
+        "errors": [
+          0,
+          112
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "copies",
+        "errors": [
+          0,
+          123
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "beta",
+        "errors": [
+          0,
+          222
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 33,
+        "method": "joint64",
+        "errors": [
+          35,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 33,
+        "method": "joint48",
+        "errors": [
+          29,
+          0
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 35,
+        "method": "joint64",
+        "errors": [
+          0,
+          45
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 35,
+        "method": "joint48",
+        "errors": [
+          0,
+          45
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 37,
+        "method": "joint64",
+        "errors": [
+          0,
+          46
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 37,
+        "method": "joint48",
+        "errors": [
+          0,
+          46
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 39,
+        "method": "joint64",
+        "errors": [
+          0,
+          182
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 39,
+        "method": "joint48",
+        "errors": [
+          0,
+          176
+        ]
+      },
+      {
+        "scenario": "native_lines",
+        "setting": 2,
+        "key": 39,
+        "method": "beta",
+        "errors": [
+          0,
+          29
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 24,
+        "method": "joint64",
+        "errors": [
+          0,
+          59
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 24,
+        "method": "joint48",
+        "errors": [
+          0,
+          61
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 25,
+        "method": "joint64",
+        "errors": [
+          14,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 25,
+        "method": "joint48",
+        "errors": [
+          14,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "joint64",
+        "errors": [
+          0,
+          33
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "joint48",
+        "errors": [
+          0,
+          33
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "copies",
+        "errors": [
+          0,
+          12
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 26,
+        "method": "beta",
+        "errors": [
+          0,
+          54
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "joint64",
+        "errors": [
+          0,
+          119
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "joint48",
+        "errors": [
+          0,
+          124
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "copies",
+        "errors": [
+          0,
+          103
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 32,
+        "method": "beta",
+        "errors": [
+          0,
+          247
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 39,
+        "method": "joint64",
+        "errors": [
+          0,
+          37
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 0,
+        "key": 39,
+        "method": "joint48",
+        "errors": [
+          0,
+          37
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 20,
+        "method": "joint64",
+        "errors": [
+          0,
+          145
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 20,
+        "method": "joint48",
+        "errors": [
+          0,
+          145
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 20,
+        "method": "beta",
+        "errors": [
+          0,
+          79
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 24,
+        "method": "joint64",
+        "errors": [
+          0,
+          50
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 24,
+        "method": "joint48",
+        "errors": [
+          0,
+          50
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "joint64",
+        "errors": [
+          25,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "joint48",
+        "errors": [
+          24,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "copies",
+        "errors": [
+          51,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 25,
+        "method": "beta",
+        "errors": [
+          58,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 26,
+        "method": "joint64",
+        "errors": [
+          0,
+          56
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 26,
+        "method": "joint48",
+        "errors": [
+          0,
+          57
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 26,
+        "method": "beta",
+        "errors": [
+          0,
+          34
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "joint64",
+        "errors": [
+          0,
+          118
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "joint48",
+        "errors": [
+          0,
+          118
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "copies",
+        "errors": [
+          0,
+          87
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 32,
+        "method": "beta",
+        "errors": [
+          0,
+          211
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 33,
+        "method": "joint64",
+        "errors": [
+          36,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 33,
+        "method": "joint48",
+        "errors": [
+          35,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 35,
+        "method": "joint64",
+        "errors": [
+          0,
+          49
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 35,
+        "method": "joint48",
+        "errors": [
+          0,
+          49
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "joint64",
+        "errors": [
+          0,
+          166
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "joint48",
+        "errors": [
+          0,
+          167
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "copies",
+        "errors": [
+          0,
+          23
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 1,
+        "key": 39,
+        "method": "beta",
+        "errors": [
+          0,
+          46
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "joint64",
+        "errors": [
+          0,
+          176
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "joint48",
+        "errors": [
+          0,
+          176
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "copies",
+        "errors": [
+          0,
+          59
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 20,
+        "method": "beta",
+        "errors": [
+          0,
+          58
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 24,
+        "method": "joint64",
+        "errors": [
+          0,
+          53
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 24,
+        "method": "joint48",
+        "errors": [
+          0,
+          52
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "joint64",
+        "errors": [
+          38,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "joint48",
+        "errors": [
+          38,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "copies",
+        "errors": [
+          44,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 25,
+        "method": "beta",
+        "errors": [
+          41,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 26,
+        "method": "joint64",
+        "errors": [
+          0,
+          96
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 26,
+        "method": "joint48",
+        "errors": [
+          0,
+          96
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "joint64",
+        "errors": [
+          0,
+          192
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "joint48",
+        "errors": [
+          0,
+          192
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "copies",
+        "errors": [
+          0,
+          68
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 27,
+        "method": "beta",
+        "errors": [
+          0,
+          50
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "joint64",
+        "errors": [
+          0,
+          112
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "joint48",
+        "errors": [
+          0,
+          112
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "copies",
+        "errors": [
+          0,
+          123
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 32,
+        "method": "beta",
+        "errors": [
+          0,
+          227
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 33,
+        "method": "joint64",
+        "errors": [
+          31,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 33,
+        "method": "joint48",
+        "errors": [
+          29,
+          0
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 35,
+        "method": "joint64",
+        "errors": [
+          0,
+          45
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 35,
+        "method": "joint48",
+        "errors": [
+          0,
+          45
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 37,
+        "method": "joint64",
+        "errors": [
+          0,
+          46
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 37,
+        "method": "joint48",
+        "errors": [
+          0,
+          46
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 39,
+        "method": "joint64",
+        "errors": [
+          0,
+          182
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 39,
+        "method": "joint48",
+        "errors": [
+          0,
+          176
+        ]
+      },
+      {
+        "scenario": "numpy_lines",
+        "setting": 2,
+        "key": 39,
+        "method": "beta",
+        "errors": [
+          0,
+          29
+        ]
+      }
+    ],
+    "completion_counts": {
+      "public": {
+        "rows": 180,
+        "single_valid_candidate": 180,
+        "multiple_valid_candidates": 0,
+        "zero_valid_candidates": 0,
+        "parity_rejections": 0,
+        "band_rejections": 0,
+        "h_noninvertible_cases": 0
+      },
+      "structure": {
+        "rows": 180,
+        "single_valid_candidate": 180,
+        "multiple_valid_candidates": 0,
+        "zero_valid_candidates": 0,
+        "parity_rejections": 0,
+        "band_rejections": 0,
+        "h_noninvertible_cases": 0
+      }
+    }
+  },
+  "frozen_hashes_match": true,
+  "correlated_rerank_original_candidates_reproduced": 120,
+  "conditional_known_fg_selections_recounted": 96,
+  "sign_main": {
+    "attempted": 600,
+    "verified": 600,
+    "changed_message_rejected": 600,
+    "oversized_signature_rejected": 600
+  },
+  "sign_stress": {
+    "attempted": 360,
+    "verified": 360,
+    "changed_message_rejected": 360,
+    "oversized_signature_rejected": 360
+  }
+}

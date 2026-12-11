@@ -1,0 +1,512 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "scope": "Linux software byte-residency audit; no physical cold-boot acquisition or decay experiment",
+  "mitaka_commit": "7429ff97fe8054fc2289acbe497104f82c1790ab",
+  "mitaka_upstream_blob_checks": [
+    {
+      "path": "mitaka_c/Makefile",
+      "expected": "96d42d693f542a0106aa22b5ad33489107033bac",
+      "actual": "96d42d693f542a0106aa22b5ad33489107033bac",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/api.h",
+      "expected": "634225f9f35995af28fb807b18083092e84b226d",
+      "actual": "634225f9f35995af28fb807b18083092e84b226d",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/benchmarks.c",
+      "expected": "b687155e35cc06b02ca2e51ce9e272e4c3e3d0d4",
+      "actual": "b687155e35cc06b02ca2e51ce9e272e4c3e3d0d4",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/benchmarks.h",
+      "expected": "fa57454c114d3f0592c6ab1b0460d49938940223",
+      "actual": "fa57454c114d3f0592c6ab1b0460d49938940223",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/fft.c",
+      "expected": "a3b47e8fdff0b0d8a7aca851985f5eb9b3ed24e2",
+      "actual": "a3b47e8fdff0b0d8a7aca851985f5eb9b3ed24e2",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/fips202.c",
+      "expected": "7e06baf5e8b01b6fa0c9f1d5a429c70d38fd89df",
+      "actual": "7e06baf5e8b01b6fa0c9f1d5a429c70d38fd89df",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/fips202.h",
+      "expected": "7f5218db50e80ef0b78f7f433593d0e519e63027",
+      "actual": "7f5218db50e80ef0b78f7f433593d0e519e63027",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/fpr.c",
+      "expected": "3c6806b3c3ce7a299affa5ea65c467912c7cd814",
+      "actual": "3c6806b3c3ce7a299affa5ea65c467912c7cd814",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/fpr.h",
+      "expected": "c7ab1b88b87a508fe608a9a40a8488c557b147cc",
+      "actual": "c7ab1b88b87a508fe608a9a40a8488c557b147cc",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/inner.h",
+      "expected": "bc4bc1dd644b3c820e721f1334a87d3b67c9c237",
+      "actual": "bc4bc1dd644b3c820e721f1334a87d3b67c9c237",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/main.c",
+      "expected": "ddbea15c412e83254b2d6d677e064cead284f411",
+      "actual": "ddbea15c412e83254b2d6d677e064cead284f411",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/normaldist.c",
+      "expected": "63ff7a76542316c76cdf4e0bd676deb9eba7c9ed",
+      "actual": "63ff7a76542316c76cdf4e0bd676deb9eba7c9ed",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/normaldist.h",
+      "expected": "e2cbd03f1e099de307fab6eb5a1b6fdb9f7c69cc",
+      "actual": "e2cbd03f1e099de307fab6eb5a1b6fdb9f7c69cc",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/param.h",
+      "expected": "c1cdfec7e95fea18135bc29f6d82eb211b9eca4a",
+      "actual": "c1cdfec7e95fea18135bc29f6d82eb211b9eca4a",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/poly.c",
+      "expected": "ef828790ae217e2bad51dd0de3d86897a7cfc7a3",
+      "actual": "ef828790ae217e2bad51dd0de3d86897a7cfc7a3",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/poly.h",
+      "expected": "cd795d095122d73a0e832b0ccc4fff354df5a91a",
+      "actual": "cd795d095122d73a0e832b0ccc4fff354df5a91a",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/precomp.c",
+      "expected": "f71dc600db315dc7adb416e99c7f474508660ec5",
+      "actual": "f71dc600db315dc7adb416e99c7f474508660ec5",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/precomp.h",
+      "expected": "fa9623e96e42b4443053c1b6d0c12be049d47933",
+      "actual": "fa9623e96e42b4443053c1b6d0c12be049d47933",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/randombytes.c",
+      "expected": "c48ee275d606d1a45cd625c668c212f5930dd11a",
+      "actual": "c48ee275d606d1a45cd625c668c212f5930dd11a",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/randombytes.h",
+      "expected": "549139317883bdb8ae954dd12dc354c0f42fb7dc",
+      "actual": "549139317883bdb8ae954dd12dc354c0f42fb7dc",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/rng.c",
+      "expected": "e07fb4514ab36d13651b35b30a001ab597f8d8f0",
+      "actual": "e07fb4514ab36d13651b35b30a001ab597f8d8f0",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/samplerZ.c",
+      "expected": "b0e5d5c6e1db048cbfb4e11ea6ae67af48d9ac7f",
+      "actual": "b0e5d5c6e1db048cbfb4e11ea6ae67af48d9ac7f",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/samplerZ.h",
+      "expected": "83be908cdb87be2517dce7448ff207501fbfc8d0",
+      "actual": "83be908cdb87be2517dce7448ff207501fbfc8d0",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/sign.c",
+      "expected": "f69261298c936427743e8ff8e80d123fe29847f4",
+      "actual": "f69261298c936427743e8ff8e80d123fe29847f4",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/test_dist.c",
+      "expected": "e452c7fec3032a65ef0b8a3d3b197d3b79045c79",
+      "actual": "e452c7fec3032a65ef0b8a3d3b197d3b79045c79",
+      "exact": true
+    },
+    {
+      "path": "mitaka_c/test_dist.h",
+      "expected": "494a0a1188570033c496224f2c71357e80c3a165",
+      "actual": "494a0a1188570033c496224f2c71357e80c3a165",
+      "exact": true
+    },
+    {
+      "path": "utility_scripts/keygen_parallel.sage",
+      "expected": "3b591cb73d6554a40ec470e5bb0c53dcbe250dc3",
+      "actual": "3b591cb73d6554a40ec470e5bb0c53dcbe250dc3",
+      "exact": true
+    },
+    {
+      "path": "utility_scripts/keygen_serial.sage",
+      "expected": "fafa682b60b2bfb889f31ae25f2da75cd1efab6e",
+      "actual": "fafa682b60b2bfb889f31ae25f2da75cd1efab6e",
+      "exact": true
+    },
+    {
+      "path": "utility_scripts/mitaka_autoparam.py",
+      "expected": "19c93e09b6acf34f6013f7abedf2ab52de81a941",
+      "actual": "19c93e09b6acf34f6013f7abedf2ab52de81a941",
+      "exact": true
+    }
+  ],
+  "falcon": [
+    {
+      "n": 512,
+      "trial": 0,
+      "encoded_key_sha256": "f26bd92f6950b7a6d3a30a220b6df945062f3949bac6285a8f5f437b4f5e26e3",
+      "fg_bits": 6,
+      "encoded_key_bytes": 1281,
+      "f_bytes": 384,
+      "g_offset": 385,
+      "F_offset": 769,
+      "expanded_bytes": 57352,
+      "expanded_payload_offset": 8,
+      "expansion_int8_fgFG_exact": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "retained_encoded_key_and_expanded_key_survive_tree_sign": true,
+      "reused_tmp_full_integer_copy_survives_tree_sign": false,
+      "reused_tmp_integer_bytes_unchanged_after_tree_sign": 57,
+      "reused_tmp_integer_bytes_total": 2048,
+      "dynamic_sign_return_int8_fgFG_exact": true,
+      "process_memory_read_matches": true,
+      "tree_sign_works_after_clearing_encoded_key_and_work": true
+    },
+    {
+      "n": 512,
+      "trial": 1,
+      "encoded_key_sha256": "1fc68b85c738e19c84bf68aa62a941079c6d72ef0459a1148e36c09f7b0d4cd1",
+      "fg_bits": 6,
+      "encoded_key_bytes": 1281,
+      "f_bytes": 384,
+      "g_offset": 385,
+      "F_offset": 769,
+      "expanded_bytes": 57352,
+      "expanded_payload_offset": 8,
+      "expansion_int8_fgFG_exact": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "retained_encoded_key_and_expanded_key_survive_tree_sign": true,
+      "reused_tmp_full_integer_copy_survives_tree_sign": false,
+      "reused_tmp_integer_bytes_unchanged_after_tree_sign": 67,
+      "reused_tmp_integer_bytes_total": 2048,
+      "dynamic_sign_return_int8_fgFG_exact": true,
+      "process_memory_read_matches": true,
+      "tree_sign_works_after_clearing_encoded_key_and_work": true
+    },
+    {
+      "n": 512,
+      "trial": 2,
+      "encoded_key_sha256": "cdb52a2f43a74a1f1765c6e384695f9a09ed89f5c377f12e0f8017f19e6227f3",
+      "fg_bits": 6,
+      "encoded_key_bytes": 1281,
+      "f_bytes": 384,
+      "g_offset": 385,
+      "F_offset": 769,
+      "expanded_bytes": 57352,
+      "expanded_payload_offset": 8,
+      "expansion_int8_fgFG_exact": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "retained_encoded_key_and_expanded_key_survive_tree_sign": true,
+      "reused_tmp_full_integer_copy_survives_tree_sign": false,
+      "reused_tmp_integer_bytes_unchanged_after_tree_sign": 61,
+      "reused_tmp_integer_bytes_total": 2048,
+      "dynamic_sign_return_int8_fgFG_exact": true,
+      "process_memory_read_matches": true,
+      "tree_sign_works_after_clearing_encoded_key_and_work": true
+    },
+    {
+      "n": 1024,
+      "trial": 0,
+      "encoded_key_sha256": "307bc47cf316bf72dfb3335efdc654aedb94f6b73e070e784fa6a7d988ce2ac6",
+      "fg_bits": 5,
+      "encoded_key_bytes": 2305,
+      "f_bytes": 640,
+      "g_offset": 641,
+      "F_offset": 1281,
+      "expanded_bytes": 122888,
+      "expanded_payload_offset": 8,
+      "expansion_int8_fgFG_exact": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "retained_encoded_key_and_expanded_key_survive_tree_sign": true,
+      "reused_tmp_full_integer_copy_survives_tree_sign": false,
+      "reused_tmp_integer_bytes_unchanged_after_tree_sign": 173,
+      "reused_tmp_integer_bytes_total": 4096,
+      "dynamic_sign_return_int8_fgFG_exact": true,
+      "process_memory_read_matches": true,
+      "tree_sign_works_after_clearing_encoded_key_and_work": true
+    },
+    {
+      "n": 1024,
+      "trial": 1,
+      "encoded_key_sha256": "3a0dde8d8ff99188f3bfadaadbd43adb40f14aa7e1486f73ed33442b37392e9b",
+      "fg_bits": 5,
+      "encoded_key_bytes": 2305,
+      "f_bytes": 640,
+      "g_offset": 641,
+      "F_offset": 1281,
+      "expanded_bytes": 122888,
+      "expanded_payload_offset": 8,
+      "expansion_int8_fgFG_exact": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "retained_encoded_key_and_expanded_key_survive_tree_sign": true,
+      "reused_tmp_full_integer_copy_survives_tree_sign": false,
+      "reused_tmp_integer_bytes_unchanged_after_tree_sign": 191,
+      "reused_tmp_integer_bytes_total": 4096,
+      "dynamic_sign_return_int8_fgFG_exact": true,
+      "process_memory_read_matches": true,
+      "tree_sign_works_after_clearing_encoded_key_and_work": true
+    },
+    {
+      "n": 1024,
+      "trial": 2,
+      "encoded_key_sha256": "cd18a89ba68c0f396eec63443a6c7ccde26737c496acc9edf053b325fe5b6907",
+      "fg_bits": 5,
+      "encoded_key_bytes": 2305,
+      "f_bytes": 640,
+      "g_offset": 641,
+      "F_offset": 1281,
+      "expanded_bytes": 122888,
+      "expanded_payload_offset": 8,
+      "expansion_int8_fgFG_exact": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "retained_encoded_key_and_expanded_key_survive_tree_sign": true,
+      "reused_tmp_full_integer_copy_survives_tree_sign": false,
+      "reused_tmp_integer_bytes_unchanged_after_tree_sign": 163,
+      "reused_tmp_integer_bytes_total": 4096,
+      "dynamic_sign_return_int8_fgFG_exact": true,
+      "process_memory_read_matches": true,
+      "tree_sign_works_after_clearing_encoded_key_and_work": true
+    }
+  ],
+  "mitaka": [
+    {
+      "n": 512,
+      "secret_key_bytes": 57344,
+      "global_basis_bytes": 16384,
+      "global_first_row_bytes": 8192,
+      "globals_hold_exact_integers": true,
+      "ELF_global_symbols": [
+        "00000000000101c0 0000000000001000 D precomp_b10",
+        "000000000000f1c0 0000000000001000 D precomp_b11",
+        "000000000000e1c0 0000000000001000 D precomp_b20",
+        "000000000000d1c0 0000000000001000 D precomp_b21",
+        "00000000000041f0 0000000000000140 T precomp_beta_hat"
+      ],
+      "globals_preserved_after_expansion": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "first_row_GSO_is_byte_copy": true,
+      "signatures_verified": 3,
+      "globals_and_expanded_key_preserved_after_three_signatures": true,
+      "h_times_b10_equals_b11_mod_q": true,
+      "h_times_b11_equals_b10_mod_q": false,
+      "determinant_constant": 12289,
+      "determinant_nonconstant_zero": true,
+      "process_memory_read_matches": true,
+      "key_source": "upstream public hard-coded test key; not a deployed secret"
+    },
+    {
+      "n": 1024,
+      "secret_key_bytes": 114688,
+      "global_basis_bytes": 32768,
+      "global_first_row_bytes": 16384,
+      "globals_hold_exact_integers": true,
+      "ELF_global_symbols": [
+        "00000000000141c0 0000000000002000 D precomp_b10",
+        "00000000000121c0 0000000000002000 D precomp_b11",
+        "00000000000101c0 0000000000002000 D precomp_b20",
+        "000000000000e1c0 0000000000002000 D precomp_b21",
+        "00000000000041f0 0000000000000140 T precomp_beta_hat"
+      ],
+      "globals_preserved_after_expansion": true,
+      "four_stored_fft_blocks_match_exactly": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "first_row_GSO_is_byte_copy": true,
+      "signatures_verified": 3,
+      "globals_and_expanded_key_preserved_after_three_signatures": true,
+      "h_times_b10_equals_b11_mod_q": true,
+      "h_times_b11_equals_b10_mod_q": false,
+      "determinant_constant": 12289,
+      "determinant_nonconstant_zero": true,
+      "process_memory_read_matches": true,
+      "key_source": "upstream public hard-coded test key; not a deployed secret"
+    }
+  ],
+  "build_commands": [
+    {
+      "command": [
+        "cc",
+        "-O2",
+        "-shared",
+        "-fPIC",
+        "-ffp-contract=off",
+        "-DFALCON_FPNATIVE=1",
+        "-DFALCON_FPEMU=0",
+        "-DFALCON_AVX2=0",
+        "-DFALCON_FMA=0",
+        "-DFALCON_PREFIX=storage_audit",
+        "-I",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/falcon_meta.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/codec.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/common.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/falcon.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/fft.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/fpr.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/keygen.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/rng.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/shake.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/sign.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/vendor/falcon/vrfy.c",
+        "-lm",
+        "-o",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/libfalcon_original.so"
+      ],
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "--version"
+      ],
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-O2",
+        "-shared",
+        "-fPIC",
+        "-ffp-contract=off",
+        "-I",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_meta_512.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/fft.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/fpr.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/fips202.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/normaldist.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/poly.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/precomp.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/randombytes.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/rng.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/samplerZ.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/sign.c",
+        "-lm",
+        "-o",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/libmitaka_original_512.so"
+      ],
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nm",
+        "-S",
+        "--defined-only",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/libmitaka_original_512.so"
+      ],
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-O2",
+        "-shared",
+        "-fPIC",
+        "-ffp-contract=off",
+        "-I",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_meta_1024.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/fft.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/fpr.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/fips202.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/normaldist.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/poly.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/precomp.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/randombytes.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/rng.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/samplerZ.c",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/sign.c",
+        "-lm",
+        "-o",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/libmitaka_original_1024.so"
+      ],
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nm",
+        "-S",
+        "--defined-only",
+        "/workspace/scratch/03491686939b/storage_audit_v2/build/libmitaka_original_1024.so"
+      ],
+      "stderr": ""
+    }
+  ]
+}

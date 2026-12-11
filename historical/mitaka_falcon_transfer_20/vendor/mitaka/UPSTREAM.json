@@ -1,0 +1,151 @@
+{
+  "repository": "espitau/Mitaka-EC22",
+  "commit": "7429ff97fe8054fc2289acbe497104f82c1790ab",
+  "files": [
+    {
+      "path": "mitaka_c/Makefile",
+      "sha": "96d42d693f542a0106aa22b5ad33489107033bac",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/Makefile"
+    },
+    {
+      "path": "mitaka_c/api.h",
+      "sha": "634225f9f35995af28fb807b18083092e84b226d",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/api.h"
+    },
+    {
+      "path": "mitaka_c/benchmarks.c",
+      "sha": "b687155e35cc06b02ca2e51ce9e272e4c3e3d0d4",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/benchmarks.c"
+    },
+    {
+      "path": "mitaka_c/benchmarks.h",
+      "sha": "fa57454c114d3f0592c6ab1b0460d49938940223",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/benchmarks.h"
+    },
+    {
+      "path": "mitaka_c/fft.c",
+      "sha": "a3b47e8fdff0b0d8a7aca851985f5eb9b3ed24e2",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/fft.c"
+    },
+    {
+      "path": "mitaka_c/fips202.c",
+      "sha": "7e06baf5e8b01b6fa0c9f1d5a429c70d38fd89df",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/fips202.c"
+    },
+    {
+      "path": "mitaka_c/fips202.h",
+      "sha": "7f5218db50e80ef0b78f7f433593d0e519e63027",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/fips202.h"
+    },
+    {
+      "path": "mitaka_c/fpr.c",
+      "sha": "3c6806b3c3ce7a299affa5ea65c467912c7cd814",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/fpr.c"
+    },
+    {
+      "path": "mitaka_c/fpr.h",
+      "sha": "c7ab1b88b87a508fe608a9a40a8488c557b147cc",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/fpr.h"
+    },
+    {
+      "path": "mitaka_c/inner.h",
+      "sha": "bc4bc1dd644b3c820e721f1334a87d3b67c9c237",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/inner.h"
+    },
+    {
+      "path": "mitaka_c/main.c",
+      "sha": "ddbea15c412e83254b2d6d677e064cead284f411",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/main.c"
+    },
+    {
+      "path": "mitaka_c/normaldist.c",
+      "sha": "63ff7a76542316c76cdf4e0bd676deb9eba7c9ed",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/normaldist.c"
+    },
+    {
+      "path": "mitaka_c/normaldist.h",
+      "sha": "e2cbd03f1e099de307fab6eb5a1b6fdb9f7c69cc",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/normaldist.h"
+    },
+    {
+      "path": "mitaka_c/param.h",
+      "sha": "c1cdfec7e95fea18135bc29f6d82eb211b9eca4a",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/param.h"
+    },
+    {
+      "path": "mitaka_c/poly.c",
+      "sha": "ef828790ae217e2bad51dd0de3d86897a7cfc7a3",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/poly.c"
+    },
+    {
+      "path": "mitaka_c/poly.h",
+      "sha": "cd795d095122d73a0e832b0ccc4fff354df5a91a",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/poly.h"
+    },
+    {
+      "path": "mitaka_c/precomp.c",
+      "sha": "f71dc600db315dc7adb416e99c7f474508660ec5",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/precomp.c"
+    },
+    {
+      "path": "mitaka_c/precomp.h",
+      "sha": "fa9623e96e42b4443053c1b6d0c12be049d47933",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/precomp.h"
+    },
+    {
+      "path": "mitaka_c/randombytes.c",
+      "sha": "c48ee275d606d1a45cd625c668c212f5930dd11a",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/randombytes.c"
+    },
+    {
+      "path": "mitaka_c/randombytes.h",
+      "sha": "549139317883bdb8ae954dd12dc354c0f42fb7dc",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/randombytes.h"
+    },
+    {
+      "path": "mitaka_c/rng.c",
+      "sha": "e07fb4514ab36d13651b35b30a001ab597f8d8f0",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/rng.c"
+    },
+    {
+      "path": "mitaka_c/samplerZ.c",
+      "sha": "b0e5d5c6e1db048cbfb4e11ea6ae67af48d9ac7f",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/samplerZ.c"
+    },
+    {
+      "path": "mitaka_c/samplerZ.h",
+      "sha": "83be908cdb87be2517dce7448ff207501fbfc8d0",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/samplerZ.h"
+    },
+    {
+      "path": "mitaka_c/sign.c",
+      "sha": "f69261298c936427743e8ff8e80d123fe29847f4",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/sign.c"
+    },
+    {
+      "path": "mitaka_c/test_dist.c",
+      "sha": "e452c7fec3032a65ef0b8a3d3b197d3b79045c79",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/test_dist.c"
+    },
+    {
+      "path": "mitaka_c/test_dist.h",
+      "sha": "494a0a1188570033c496224f2c71357e80c3a165",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/mitaka_c/test_dist.h"
+    },
+    {
+      "path": "utility_scripts/keygen_parallel.sage",
+      "sha": "3b591cb73d6554a40ec470e5bb0c53dcbe250dc3",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/utility_scripts/keygen_parallel.sage"
+    },
+    {
+      "path": "utility_scripts/keygen_serial.sage",
+      "sha": "fafa682b60b2bfb889f31ae25f2da75cd1efab6e",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/utility_scripts/keygen_serial.sage"
+    },
+    {
+      "path": "utility_scripts/mitaka_autoparam.py",
+      "sha": "19c93e09b6acf34f6013f7abedf2ab52de81a941",
+      "url": "https://github.com/espitau/Mitaka-EC22/blob/7429ff97fe8054fc2289acbe497104f82c1790ab/utility_scripts/mitaka_autoparam.py"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "case": "a",
+    "p01": 0.001,
+    "p10": 0.1,
+    "channel": "independent"
+  },
+  {
+    "case": "b",
+    "p01": 0.001,
+    "p10": 0.01,
+    "channel": "cacheline"
+  },
+  {
+    "case": "c",
+    "p01": 0.001,
+    "p10": 0.01,
+    "channel": "cacheline"
+  }
+]

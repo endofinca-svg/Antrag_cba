@@ -1,0 +1,23 @@
+{
+  "one_copy_likelihood_equivalence_max_abs_errors": {
+    "nodes": 0.0,
+    "within_var": 0.0,
+    "log_measure": 0.0
+  },
+  "uncorrupted_controls": [
+    {
+      "scheme": "falcon",
+      "test": "uncorrupted_FFT_only_with_nonzero_channel_model",
+      "status": "accepted",
+      "round": 9,
+      "exact_fg_posthoc": true
+    },
+    {
+      "scheme": "mitaka",
+      "test": "uncorrupted_FFT_only_with_nonzero_channel_model",
+      "status": "accepted",
+      "round": 6,
+      "exact_fg_posthoc": true
+    }
+  ]
+}

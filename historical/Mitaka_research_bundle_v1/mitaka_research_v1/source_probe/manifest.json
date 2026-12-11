@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/espitau/Mitaka-EC22",
+  "commit": "7429ff97fe8054fc2289acbe497104f82c1790ab",
+  "access_date": "2026-12-02",
+  "note": "Source text normalized CRLF to LF. probe_512 modifies MITAKA_D only. Public fixed benchmark keys are used solely for structure verification.",
+  "files": {
+    "mitaka_c/fft.c": "a4fdcf1ba991fda3a42a2a8f4deeee19af547ca89ac6200072c5859c5e337c47",
+    "mitaka_c/samplerZ.h": "d9da8dedb2f9049c275b21c04a4450eb3ff495fba39c06781eab110d2af8907f",
+    "mitaka_c/param.h": "fab5e95c05f12f80956b772311c67e74dd8a8fdbb18a548027ea71f42e8f63c9",
+    "mitaka_c/precomp.c": "2fb023ff452dbb74772f23fa6b50f41f8b1a4c9432cba8996d4e4aa5d27ceb65",
+    "mitaka_c/samplerZ.c": "83add67266ac3142d787a2a639f0333af9f4fd625f7ae7c8f90ec55507784e05",
+    "mitaka_c/inner.h": "e7dfbd331bb7a80e234f8477baa95d9732e3490fedee1a068350c3ba88d6b433",
+    "mitaka_c/sign.c": "07d4cbef472cb79bd4b7df6f4998a31f2def7bc643e4f75ade5cda5704ee535b",
+    "mitaka_c/main.c": "fe2c0dc2bb0c7f7cc3141b4f45a789fee1e53d787e5c2e5673903142290f6720",
+    "mitaka_c/fpr.h": "be2d30936a2ec9a685d33a1a6e612c986236214f8f5ebb4b10989b467650918e",
+    "mitaka_c/normaldist.c": "4ca46cb284954303e1bbe1a90a96649d1d8dfd7ab777a8d9e47b6931e4d94279",
+    "mitaka_c/fpr.c": "681ec8b5a2807d418f2c198195b70eacf57b9dbc49ac341dbdf9af0c2c2078c0",
+    "mitaka_c/poly.h": "9ef4d0ea482e9ab70547f01b75562f5efdc96cab238981eeb0ab58f02751ed52",
+    "mitaka_c/precomp.h": "33e19ab056efebe2a957565de65a477e4317151e262436ad3cfa6a6602e06626",
+    "mitaka_c/api.h": "6cf9e1b279a1a1e89a2a90c8d72803fdabca90ea123990d389111fabc5320666",
+    "mitaka_c/poly.c": "0ced16d152b00afe5a47565ba6b8d8bb2c96ac5013dd7abd6a42c77c064a3c0f"
+  }
+}

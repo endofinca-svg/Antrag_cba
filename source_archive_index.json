@@ -1,0 +1,62 @@
+[
+  {
+    "original_archive": "ANTRAG_recovery_repro_v1.zip",
+    "size_bytes": 39295090,
+    "sha256": "80aa86541e4acc09ea40d8450f780f153abae5ede820943ea7fb4ef0282291be"
+  },
+  {
+    "original_archive": "Mitaka_research_bundle_v1.zip",
+    "size_bytes": 161445,
+    "sha256": "edf5aa799f826a9366836815ba964981ea4d90a9c2594460005eda5652cc2a3f"
+  },
+  {
+    "original_archive": "Antrag_blind_replay_v1.zip",
+    "size_bytes": 360071,
+    "sha256": "5608239ed5daae7369ed2a6025a202dbbb0c4eb8b57be98f2de41a00216a4748"
+  },
+  {
+    "original_archive": "Antrag_joint_inference_example_v1.zip",
+    "size_bytes": 13844289,
+    "sha256": "8c5c3db722dbd6befb1df418df32c1b76afd3884e23f28b9852dcc3bc607cdb4"
+  },
+  {
+    "original_archive": "antrag_fft_512_validation.zip",
+    "size_bytes": 1808795,
+    "sha256": "98b81a655872039e4399fbcbbceb302fd34ddc6fba07b9562b349840df32e0b2"
+  },
+  {
+    "original_archive": "antrag_fft_bitnoise_demo.zip",
+    "size_bytes": 54081,
+    "sha256": "67d2a6f4215900a806726596cc678919e9d3a880a73cb7a5e65f0b520c17a737"
+  },
+  {
+    "original_archive": "antrag_real_key_validation.zip",
+    "size_bytes": 8075685,
+    "sha256": "53813bc08263a78b7c07295116c159a5b78effe594fc1fba3e9b72103c2e2979"
+  },
+  {
+    "original_archive": "Antrag_early_stop_algorithms_v2.zip",
+    "size_bytes": 952972,
+    "sha256": "0ce4c3e7774dd5196a2f863a4f97ea1e78f6a1c836378b181dc1d3a2ef9ca3b0"
+  },
+  {
+    "original_archive": "Mitaka512_Sage100_three_rates_v1_repro.zip",
+    "size_bytes": 38331101,
+    "sha256": "b4b9e2dd7b979a9fe9f0a81b713d04ad90108172a9a0944422b82256c4a95293"
+  },
+  {
+    "original_archive": "Mitaka_Falcon_integer_residency_v2_repro.zip",
+    "size_bytes": 325802,
+    "sha256": "9ee1c51f4c0cd37180ae5f25954f420b65b0f2d1cf2ad7e7b58afc6c252c486d"
+  },
+  {
+    "original_archive": "Mitaka_Falcon_transfer_v1_repro.zip",
+    "size_bytes": 27457549,
+    "sha256": "c61933bd48ec91019cd9c0dce2190256252084c9b1ff4f0671f8a8538196dd96"
+  },
+  {
+    "original_archive": "antrag_structure_three_rates_repro.zip",
+    "size_bytes": 12148088,
+    "sha256": "10fd62b5e36c58c216cff3c2e7cf923f0fd47120b5bec0258f04dd63f2d48c23"
+  }
+]

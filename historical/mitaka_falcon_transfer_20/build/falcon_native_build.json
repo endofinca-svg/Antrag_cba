@@ -1,0 +1,30 @@
+{
+  "command": [
+    "cc",
+    "-O3",
+    "-shared",
+    "-fPIC",
+    "-ffp-contract=off",
+    "-DFALCON_AVX2=0",
+    "-DFALCON_FMA=0",
+    "-DFALCON_PREFIX=transfer_falcon",
+    "-DFALCON_FPEMU=0",
+    "-DFALCON_FPNATIVE=1",
+    "-I",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/falcon_adapter.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/codec.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/common.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/falcon.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/fft.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/fpr.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/rng.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/shake.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/sign.c",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/vendor/falcon/vrfy.c",
+    "-lm",
+    "-o",
+    "/workspace/scratch/0ac759f0cd73/mitaka_falcon_transfer_v1/build/libfalcon_native.so"
+  ],
+  "sha256": "75edf2f97127548a26e6b05c8a17ff0888c46f7619ba0d25e9ace63c81801125"
+}

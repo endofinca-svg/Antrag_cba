@@ -1,0 +1,64 @@
+sizeof(sk)=59392 sizeof(pk)=5120 n=512 q=12289 alpha=1.1499999999999999
+generated 25/100
+generated 50/100
+generated 75/100
+generated 100/100
+{
+  "repository": "https://github.com/mti/antrag",
+  "commit": "aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8",
+  "seed": "antrag-confirm-20261202-v1",
+  "count": 100,
+  "n": 512,
+  "q": 12289,
+  "alpha": 1.15,
+  "raw_layout": "2048 int8 bytes; 14*512 little-endian float64; 512 little-endian uint16 h; little-endian int32 trials",
+  "secret_key_bytes": 59392,
+  "cache_order": [
+    "b10",
+    "b11",
+    "b20",
+    "b21",
+    "GSO_b10",
+    "GSO_b11",
+    "GSO_b20",
+    "GSO_b21",
+    "beta10",
+    "beta11",
+    "beta20",
+    "beta21",
+    "sigma1",
+    "sigma2"
+  ],
+  "seed_rule": "SHAKE256(UTF8(seed) || uint32_le(key_index)), initialized into upstream PRNG",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "command": [
+    "gcc",
+    "-O2",
+    "-std=gnu11",
+    "-fno-strict-aliasing",
+    "-I",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/src/generate_keys.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/randombytes.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/common.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/codec.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/keygen.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/fft.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/fips202.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/samplerZ.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/sign.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/vrfy.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/normaldist.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/fpr.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/rng.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/shake.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/falcon_keygen.c",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/vendor/antrag/poly.c",
+    "-lm",
+    "-o",
+    "/workspace/scratch/4bb40d8d0656/antrag_recovery/build/generate_keys"
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "npz_sha256": "6de09762c125bfb49470fa28ec82003d8504659bbe545f728d9c162da5f70844",
+  "raw_sha256": "aeb67ebfb63a13f7036e49289bbc40367b43710e64e9c6cf044a0f95465bebf2"
+}

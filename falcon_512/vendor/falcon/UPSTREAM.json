@@ -1,0 +1,24 @@
+{
+  "url": "https://falcon-sign.info/Falcon-impl-20211101.zip",
+  "sha256": "d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595",
+  "files": [
+    "Makefile",
+    "README.txt",
+    "codec.c",
+    "common.c",
+    "config.h",
+    "falcon.c",
+    "falcon.h",
+    "fft.c",
+    "fpr.c",
+    "fpr.h",
+    "inner.h",
+    "keygen.c",
+    "rng.c",
+    "shake.c",
+    "sign.c",
+    "speed.c",
+    "test_falcon.c",
+    "vrfy.c"
+  ]
+}

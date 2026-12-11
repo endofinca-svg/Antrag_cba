@@ -1,0 +1,9 @@
+{
+  "distinct_valid_sage_keys": 100,
+  "compiled_C_key_files": 100,
+  "noise_cases": 300,
+  "exact_scoring_after_recovery": true,
+  "frozen_inference_hashes_verified": true,
+  "independent_seed_reproduction_passed": true,
+  "all_outputs_recorded": true
+}

@@ -1,0 +1,312 @@
+{
+  "evaluation_after_output": true,
+  "not_new_independent_keys": true,
+  "samples": [
+    {
+      "case": "a",
+      "key_id_posthoc": 66,
+      "stop_round": 3,
+      "four_exact_posthoc": true,
+      "cache_bits_exact_posthoc": true,
+      "verified": true,
+      "h_invertible": false,
+      "seconds_single_run": 1.468686130000151,
+      "rounds": [
+        {
+          "round": 0,
+          "mode_errors_posthoc": [
+            86,
+            79
+          ],
+          "candidate_counts": [
+            1,
+            1
+          ],
+          "mode_public_nonzero": 512,
+          "new_attempts": 1,
+          "total_attempts": 1,
+          "valid_candidates": 0,
+          "decision": "continue_no_candidate",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 0,
+              "outside_int8": 504,
+              "other_maxabs": 6144,
+              "status": "range_rejected"
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "mode_errors_posthoc": [
+            47,
+            38
+          ],
+          "candidate_counts": [
+            3,
+            3
+          ],
+          "mode_public_nonzero": 512,
+          "new_attempts": 2,
+          "total_attempts": 3,
+          "valid_candidates": 0,
+          "decision": "continue_no_candidate",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 1,
+              "outside_int8": 503,
+              "other_maxabs": 6143,
+              "status": "range_rejected"
+            },
+            {
+              "source": "f",
+              "candidate_index": 2,
+              "outside_int8": 506,
+              "other_maxabs": 6123,
+              "status": "range_rejected"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "mode_errors_posthoc": [
+            17,
+            4
+          ],
+          "candidate_counts": [
+            4,
+            5
+          ],
+          "mode_public_nonzero": 512,
+          "new_attempts": 1,
+          "total_attempts": 4,
+          "valid_candidates": 0,
+          "decision": "continue_no_candidate",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 3,
+              "outside_int8": 505,
+              "other_maxabs": 6112,
+              "status": "range_rejected"
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "mode_errors_posthoc": [
+            0,
+            0
+          ],
+          "candidate_counts": [
+            5,
+            6
+          ],
+          "mode_public_nonzero": 0,
+          "new_attempts": 1,
+          "total_attempts": 5,
+          "valid_candidates": 1,
+          "decision": "accept_verified_signing_key",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 4,
+              "outside_int8": 0,
+              "other_maxabs": 12,
+              "D_min": 9906.210489340017,
+              "D_max": 15829.613530078452,
+              "ntru": true,
+              "public_key": true,
+              "second_public_relation": true,
+              "finite_caches": true,
+              "status": "valid_candidate",
+              "score": -11297.72579708678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "b",
+      "key_id_posthoc": 24,
+      "stop_round": 1,
+      "four_exact_posthoc": true,
+      "cache_bits_exact_posthoc": true,
+      "verified": true,
+      "h_invertible": true,
+      "seconds_single_run": 0.45800836499984143,
+      "rounds": [
+        {
+          "round": 0,
+          "mode_errors_posthoc": [
+            11,
+            58
+          ],
+          "candidate_counts": [
+            1,
+            1
+          ],
+          "mode_public_nonzero": 512,
+          "new_attempts": 2,
+          "total_attempts": 2,
+          "valid_candidates": 0,
+          "decision": "continue_no_candidate",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 0,
+              "outside_int8": 501,
+              "other_maxabs": 6121,
+              "status": "range_rejected"
+            },
+            {
+              "source": "g",
+              "candidate_index": 0,
+              "outside_int8": 500,
+              "other_maxabs": 6119,
+              "status": "range_rejected"
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "mode_errors_posthoc": [
+            0,
+            52
+          ],
+          "candidate_counts": [
+            2,
+            3
+          ],
+          "mode_public_nonzero": 52,
+          "new_attempts": 3,
+          "total_attempts": 5,
+          "valid_candidates": 1,
+          "decision": "accept_verified_signing_key",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 1,
+              "outside_int8": 0,
+              "other_maxabs": 10,
+              "D_min": 9752.212917192928,
+              "D_max": 15783.49933067584,
+              "ntru": true,
+              "public_key": true,
+              "second_public_relation": true,
+              "finite_caches": true,
+              "status": "valid_candidate",
+              "score": -4888.232401485908
+            },
+            {
+              "source": "g",
+              "candidate_index": 1,
+              "outside_int8": 499,
+              "other_maxabs": 6140,
+              "status": "range_rejected"
+            },
+            {
+              "source": "g",
+              "candidate_index": 2,
+              "outside_int8": 504,
+              "other_maxabs": 6139,
+              "status": "range_rejected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "c",
+      "key_id_posthoc": 25,
+      "stop_round": 1,
+      "four_exact_posthoc": true,
+      "cache_bits_exact_posthoc": true,
+      "verified": true,
+      "h_invertible": true,
+      "seconds_single_run": 0.505981492999581,
+      "rounds": [
+        {
+          "round": 0,
+          "mode_errors_posthoc": [
+            9,
+            3
+          ],
+          "candidate_counts": [
+            1,
+            1
+          ],
+          "mode_public_nonzero": 512,
+          "new_attempts": 2,
+          "total_attempts": 2,
+          "valid_candidates": 0,
+          "decision": "continue_no_candidate",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 0,
+              "outside_int8": 502,
+              "other_maxabs": 6144,
+              "status": "range_rejected"
+            },
+            {
+              "source": "g",
+              "candidate_index": 0,
+              "outside_int8": 502,
+              "other_maxabs": 6132,
+              "status": "range_rejected"
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "mode_errors_posthoc": [
+            33,
+            0
+          ],
+          "candidate_counts": [
+            3,
+            2
+          ],
+          "mode_public_nonzero": 512,
+          "new_attempts": 3,
+          "total_attempts": 5,
+          "valid_candidates": 1,
+          "decision": "accept_verified_signing_key",
+          "rejection_details": [
+            {
+              "source": "f",
+              "candidate_index": 1,
+              "outside_int8": 500,
+              "other_maxabs": 6134,
+              "status": "range_rejected"
+            },
+            {
+              "source": "f",
+              "candidate_index": 2,
+              "outside_int8": 500,
+              "other_maxabs": 6144,
+              "status": "range_rejected"
+            },
+            {
+              "source": "g",
+              "candidate_index": 1,
+              "outside_int8": 0,
+              "other_maxabs": 12,
+              "D_min": 9885.47860080437,
+              "D_max": 15957.045033627037,
+              "ntru": true,
+              "public_key": true,
+              "second_public_relation": true,
+              "finite_caches": true,
+              "status": "valid_candidate",
+              "score": -6055.692418339669
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "original_source": "antrag_early_stop_v2/decoder/iterative.py",
+  "identical_function_AST": {
+    "_integer_moments": true,
+    "_fourier_moments": true,
+    "_extrinsic": true
+  },
+  "float_likelihood_module_bit_identical": true,
+  "max_rounds": 20,
+  "damping": 0.5,
+  "top_fraction_bits": 6,
+  "stable_threshold": 1e-07,
+  "stable_count": 3,
+  "new_factor_for_copies": "product of independent bit-read likelihoods of observed, separately stored byte copies; one bin measure only",
+  "oracle_inputs": []
+}

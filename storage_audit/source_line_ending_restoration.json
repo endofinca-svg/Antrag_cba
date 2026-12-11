@@ -1,0 +1,147 @@
+[
+  {
+    "path": "mitaka_c/Makefile",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "96d42d693f542a0106aa22b5ad33489107033bac"
+  },
+  {
+    "path": "mitaka_c/api.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "634225f9f35995af28fb807b18083092e84b226d"
+  },
+  {
+    "path": "mitaka_c/benchmarks.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "b687155e35cc06b02ca2e51ce9e272e4c3e3d0d4"
+  },
+  {
+    "path": "mitaka_c/benchmarks.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "fa57454c114d3f0592c6ab1b0460d49938940223"
+  },
+  {
+    "path": "mitaka_c/fft.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "a3b47e8fdff0b0d8a7aca851985f5eb9b3ed24e2"
+  },
+  {
+    "path": "mitaka_c/fips202.c",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "7e06baf5e8b01b6fa0c9f1d5a429c70d38fd89df"
+  },
+  {
+    "path": "mitaka_c/fips202.h",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "7f5218db50e80ef0b78f7f433593d0e519e63027"
+  },
+  {
+    "path": "mitaka_c/fpr.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "3c6806b3c3ce7a299affa5ea65c467912c7cd814"
+  },
+  {
+    "path": "mitaka_c/fpr.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "c7ab1b88b87a508fe608a9a40a8488c557b147cc"
+  },
+  {
+    "path": "mitaka_c/inner.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "bc4bc1dd644b3c820e721f1334a87d3b67c9c237"
+  },
+  {
+    "path": "mitaka_c/main.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "ddbea15c412e83254b2d6d677e064cead284f411"
+  },
+  {
+    "path": "mitaka_c/normaldist.c",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "63ff7a76542316c76cdf4e0bd676deb9eba7c9ed"
+  },
+  {
+    "path": "mitaka_c/normaldist.h",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "e2cbd03f1e099de307fab6eb5a1b6fdb9f7c69cc"
+  },
+  {
+    "path": "mitaka_c/param.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "c1cdfec7e95fea18135bc29f6d82eb211b9eca4a"
+  },
+  {
+    "path": "mitaka_c/poly.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "ef828790ae217e2bad51dd0de3d86897a7cfc7a3"
+  },
+  {
+    "path": "mitaka_c/poly.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "cd795d095122d73a0e832b0ccc4fff354df5a91a"
+  },
+  {
+    "path": "mitaka_c/precomp.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "f71dc600db315dc7adb416e99c7f474508660ec5"
+  },
+  {
+    "path": "mitaka_c/precomp.h",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "fa9623e96e42b4443053c1b6d0c12be049d47933"
+  },
+  {
+    "path": "mitaka_c/randombytes.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "c48ee275d606d1a45cd625c668c212f5930dd11a"
+  },
+  {
+    "path": "mitaka_c/randombytes.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "549139317883bdb8ae954dd12dc354c0f42fb7dc"
+  },
+  {
+    "path": "mitaka_c/rng.c",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "e07fb4514ab36d13651b35b30a001ab597f8d8f0"
+  },
+  {
+    "path": "mitaka_c/samplerZ.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "b0e5d5c6e1db048cbfb4e11ea6ae67af48d9ac7f"
+  },
+  {
+    "path": "mitaka_c/samplerZ.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "83be908cdb87be2517dce7448ff207501fbfc8d0"
+  },
+  {
+    "path": "mitaka_c/sign.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "f69261298c936427743e8ff8e80d123fe29847f4"
+  },
+  {
+    "path": "mitaka_c/test_dist.c",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "e452c7fec3032a65ef0b8a3d3b197d3b79045c79"
+  },
+  {
+    "path": "mitaka_c/test_dist.h",
+    "restoration": "CRLF, added final newline removed",
+    "git_blob_verified": "494a0a1188570033c496224f2c71357e80c3a165"
+  },
+  {
+    "path": "utility_scripts/keygen_parallel.sage",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "3b591cb73d6554a40ec470e5bb0c53dcbe250dc3"
+  },
+  {
+    "path": "utility_scripts/keygen_serial.sage",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "fafa682b60b2bfb889f31ae25f2da75cd1efab6e"
+  },
+  {
+    "path": "utility_scripts/mitaka_autoparam.py",
+    "restoration": "LF, added final newline removed",
+    "git_blob_verified": "19c93e09b6acf34f6013f7abedf2ab52de81a941"
+  }
+]

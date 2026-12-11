@@ -1,0 +1,32 @@
+{
+  "status": "design_only_not_full_key_recovery_results",
+  "scheme": "Mitaka unmasked floating point hybrid sampler",
+  "repository": "https://github.com/espitau/Mitaka-EC22",
+  "commit": "7429ff97fe8054fc2289acbe497104f82c1790ab",
+  "primary_dimension": 512,
+  "extension_dimension": 1024,
+  "q": 12289,
+  "storage": "14 polynomial arrays of n binary64 words; FFT packing",
+  "noise": {
+    "p10_definition": "P(observed 0 | original 1)",
+    "p01_definition": "P(observed 1 | original 0)",
+    "development_p10": [0.01, 0.03, 0.05, 0.07, 0.10],
+    "development_p01": [0.0001, 0.001],
+    "independent_bit_model": true,
+    "noise_seeds_per_key_and_point": 3
+  },
+  "development": {"independent_keys": 20, "time_limit_seconds": 60},
+  "holdout": {
+    "independent_keys": 100,
+    "noise_points": "Freeze three points after development: recoverable, transition and difficult regimes",
+    "time_limit_seconds": 600,
+    "split_by_key": true,
+    "confidence_interval_unit": "key cluster"
+  },
+  "observations": ["all_14_arrays", "active_10_arrays", "basis_4_arrays", "equal_observed_bit_budget"],
+  "ablation": ["independent_words", "exact_duplicates", "scaled_beta2", "nonlinear_caches", "adaptive_precision", "optional_lattice_postprocessing"],
+  "required_results": ["candidate_truth_coverage", "candidate_rank", "exact_fg", "equivalent_fg", "usable_trapdoor", "original_basis", "node_count", "peak_memory", "wall_time", "timeout_and_failure_reason"],
+  "decoder_must_not_receive": ["clean_key", "noise_mask", "true_prefix", "ground_truth_tiebreak"],
+  "known_fixture_caveat": "Public 512 benchmark alpha=2.048977790076 exceeds Sage threshold 2.04; do not apply threshold2.04 to that fixture",
+  "required_gate": "Generate independent full keys with Sage, validate h and fG-gF=q, expand via pinned C, pass zero-noise recovery before full trials"
+}

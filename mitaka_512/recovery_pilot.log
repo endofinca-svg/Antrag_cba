@@ -1,0 +1,4 @@
+{"case": "mitaka_512_k000_r0_integer_fft", "status": "accepted", "round": 1, "seconds": 6.474720382997475, "completion_seconds": 5.687639265997859}
+{"case": "mitaka_512_k000_r1_integer_fft", "status": "accepted", "round": 2, "seconds": 6.503257959000621, "completion_seconds": 5.367738531000214}
+{"case": "mitaka_512_k000_r2_integer_fft", "status": "accepted", "round": 3, "seconds": 7.861671405000379, "completion_seconds": 5.848895438000909}
+{"run_complete": true, "cases_in_catalog": 3, "wall_seconds": 23.89437641599943, "workers": 1}

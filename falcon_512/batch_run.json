@@ -1,0 +1,10 @@
+{
+  "workers": 4,
+  "blas_threads_per_worker": 1,
+  "wall_seconds": 46.958745805000035,
+  "counts": {
+    "finished": 300,
+    "skipped": 0,
+    "accepted": 300
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "algorithm": "duplicate + beta2 upper32 radius2 candidates with coordinate integrality-byte refinement",
+  "K": 12,
+  "no_byte": true,
+  "integrality_weight": 20.0,
+  "passes": 3,
+  "train_split": [
+    0,
+    100
+  ],
+  "train_sha256": "7d601be16518daf53c68789f60374d3ea8c33d006ddec0e44a3bcf25b71b2876",
+  "dataset_sha256": "7d601be16518daf53c68789f60374d3ea8c33d006ddec0e44a3bcf25b71b2876",
+  "split": [
+    100,
+    200
+  ],
+  "noise_seed": 2026120217,
+  "threads": 4,
+  "summary": [
+    {
+      "p10": 0.01,
+      "p01": 0.001,
+      "keys": 100,
+      "exact_fg_keys": 100,
+      "pk_verified_keys": 100,
+      "coefficient_accuracy": 1.0,
+      "median_errors": 0.0,
+      "max_errors": 0,
+      "candidate_seconds": 1.3638535360005335,
+      "total_seconds": 4.634995353000704,
+      "seconds_per_key": 0.046349953530007044,
+      "error_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p10": 0.05,
+      "p01": 0.001,
+      "keys": 100,
+      "exact_fg_keys": 51,
+      "pk_verified_keys": 51,
+      "coefficient_accuracy": 0.871962890625,
+      "median_errors": 0.0,
+      "max_errors": 519,
+      "candidate_seconds": 0.9548713659987698,
+      "total_seconds": 5.607566714999848,
+      "seconds_per_key": 0.05607566714999848,
+      "error_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        252.25,
+        289.20000000000005,
+        501.18000000000006,
+        519.0
+      ]
+    },
+    {
+      "p10": 0.1,
+      "p01": 0.001,
+      "keys": 100,
+      "exact_fg_keys": 14,
+      "pk_verified_keys": 14,
+      "coefficient_accuracy": 0.70755859375,
+      "median_errors": 292.0,
+      "max_errors": 619,
+      "candidate_seconds": 0.9258221710006183,
+      "total_seconds": 7.279509354000766,
+      "seconds_per_key": 0.07279509354000765,
+      "error_quantiles": [
+        0.0,
+        244.25,
+        292.0,
+        420.5,
+        520.2,
+        598.2100000000002,
+        619.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "p10": 0.01,
+    "mode": "baseline",
+    "threshold": 0.9,
+    "mean_selected": 1000.97,
+    "mean_errors": 15.85,
+    "all_correct": 0,
+    "false_rate": 0.01583464039881315,
+    "mean_pseudo_predicted_errors": 15.986842060033423
+  },
+  {
+    "p10": 0.01,
+    "mode": "baseline",
+    "threshold": 0.99,
+    "mean_selected": 243.32,
+    "mean_errors": 0.99,
+    "all_correct": 37,
+    "false_rate": 0.00406871609403255,
+    "mean_pseudo_predicted_errors": 1.0701949274437634
+  },
+  {
+    "p10": 0.01,
+    "mode": "baseline",
+    "threshold": 0.999,
+    "mean_selected": 0.0,
+    "mean_errors": 0.0,
+    "all_correct": 100,
+    "false_rate": 0.0,
+    "mean_pseudo_predicted_errors": 0.0
+  },
+  {
+    "p10": 0.01,
+    "mode": "hinge",
+    "threshold": 0.9,
+    "mean_selected": 1014.45,
+    "mean_errors": 14.13,
+    "all_correct": 0,
+    "false_rate": 0.01392872985361526,
+    "mean_pseudo_predicted_errors": 11.860629648315783
+  },
+  {
+    "p10": 0.01,
+    "mode": "hinge",
+    "threshold": 0.99,
+    "mean_selected": 592.86,
+    "mean_errors": 3.3,
+    "all_correct": 5,
+    "false_rate": 0.0055662382349964575,
+    "mean_pseudo_predicted_errors": 2.9803963991972053
+  },
+  {
+    "p10": 0.01,
+    "mode": "hinge",
+    "threshold": 0.999,
+    "mean_selected": 37.63,
+    "mean_errors": 0.05,
+    "all_correct": 95,
+    "false_rate": 0.0013287270794578793,
+    "mean_pseudo_predicted_errors": 0.02576302623322174
+  },
+  {
+    "p10": 0.01,
+    "mode": "center",
+    "threshold": 0.9,
+    "mean_selected": 1016.49,
+    "mean_errors": 11.28,
+    "all_correct": 0,
+    "false_rate": 0.011097010300150518,
+    "mean_pseudo_predicted_errors": 8.944537880991565
+  },
+  {
+    "p10": 0.01,
+    "mode": "center",
+    "threshold": 0.99,
+    "mean_selected": 734.97,
+    "mean_errors": 2.3,
+    "all_correct": 7,
+    "false_rate": 0.0031293794304529435,
+    "mean_pseudo_predicted_errors": 3.303496626505418
+  },
+  {
+    "p10": 0.01,
+    "mode": "center",
+    "threshold": 0.999,
+    "mean_selected": 62.59,
+    "mean_errors": 0.06,
+    "all_correct": 94,
+    "false_rate": 0.0009586195877935772,
+    "mean_pseudo_predicted_errors": 0.04258353546618461
+  },
+  {
+    "p10": 0.05,
+    "mode": "baseline",
+    "threshold": 0.9,
+    "mean_selected": 693.81,
+    "mean_errors": 29.19,
+    "all_correct": 0,
+    "false_rate": 0.04207203701301509,
+    "mean_pseudo_predicted_errors": 28.36490382786857
+  },
+  {
+    "p10": 0.05,
+    "mode": "baseline",
+    "threshold": 0.99,
+    "mean_selected": 102.56,
+    "mean_errors": 0.36,
+    "all_correct": 68,
+    "false_rate": 0.0035101404056162248,
+    "mean_pseudo_predicted_errors": 0.32778993268656476
+  },
+  {
+    "p10": 0.05,
+    "mode": "baseline",
+    "threshold": 0.999,
+    "mean_selected": 0.0,
+    "mean_errors": 0.0,
+    "all_correct": 100,
+    "false_rate": 0.0,
+    "mean_pseudo_predicted_errors": 0.0
+  },
+  {
+    "p10": 0.05,
+    "mode": "hinge",
+    "threshold": 0.9,
+    "mean_selected": 919.67,
+    "mean_errors": 48.3,
+    "all_correct": 0,
+    "false_rate": 0.052518838278947884,
+    "mean_pseudo_predicted_errors": 23.78271335349696
+  },
+  {
+    "p10": 0.05,
+    "mode": "hinge",
+    "threshold": 0.99,
+    "mean_selected": 334.85,
+    "mean_errors": 6.06,
+    "all_correct": 2,
+    "false_rate": 0.01809765566671644,
+    "mean_pseudo_predicted_errors": 0.9951448946811354
+  },
+  {
+    "p10": 0.05,
+    "mode": "hinge",
+    "threshold": 0.999,
+    "mean_selected": 91.32,
+    "mean_errors": 0.81,
+    "all_correct": 58,
+    "false_rate": 0.008869908015768726,
+    "mean_pseudo_predicted_errors": 0.05223973955004272
+  },
+  {
+    "p10": 0.05,
+    "mode": "center",
+    "threshold": 0.9,
+    "mean_selected": 887.15,
+    "mean_errors": 29.4,
+    "all_correct": 0,
+    "false_rate": 0.03313982979203066,
+    "mean_pseudo_predicted_errors": 26.314566817989594
+  },
+  {
+    "p10": 0.05,
+    "mode": "center",
+    "threshold": 0.99,
+    "mean_selected": 275.1,
+    "mean_errors": 1.33,
+    "all_correct": 20,
+    "false_rate": 0.004834605597964376,
+    "mean_pseudo_predicted_errors": 0.9370695349366467
+  },
+  {
+    "p10": 0.05,
+    "mode": "center",
+    "threshold": 0.999,
+    "mean_selected": 51.99,
+    "mean_errors": 0.06,
+    "all_correct": 94,
+    "false_rate": 0.001154068090017311,
+    "mean_pseudo_predicted_errors": 0.03229884913790865
+  },
+  {
+    "p10": 0.1,
+    "mode": "baseline",
+    "threshold": 0.9,
+    "mean_selected": 224.66,
+    "mean_errors": 6.06,
+    "all_correct": 0,
+    "false_rate": 0.02697409418677112,
+    "mean_pseudo_predicted_errors": 5.7798124321517355
+  },
+  {
+    "p10": 0.1,
+    "mode": "baseline",
+    "threshold": 0.99,
+    "mean_selected": 72.05,
+    "mean_errors": 0.13,
+    "all_correct": 88,
+    "false_rate": 0.0018043025676613463,
+    "mean_pseudo_predicted_errors": 0.17353970927828322
+  },
+  {
+    "p10": 0.1,
+    "mode": "baseline",
+    "threshold": 0.999,
+    "mean_selected": 0.0,
+    "mean_errors": 0.0,
+    "all_correct": 100,
+    "false_rate": 0.0,
+    "mean_pseudo_predicted_errors": 0.0
+  },
+  {
+    "p10": 0.1,
+    "mode": "hinge",
+    "threshold": 0.9,
+    "mean_selected": 532.16,
+    "mean_errors": 29.75,
+    "all_correct": 0,
+    "false_rate": 0.05590423932651834,
+    "mean_pseudo_predicted_errors": 25.92284670278553
+  },
+  {
+    "p10": 0.1,
+    "mode": "hinge",
+    "threshold": 0.99,
+    "mean_selected": 125.67,
+    "mean_errors": 0.77,
+    "all_correct": 39,
+    "false_rate": 0.006127158430810854,
+    "mean_pseudo_predicted_errors": 0.4575900860017771
+  },
+  {
+    "p10": 0.1,
+    "mode": "hinge",
+    "threshold": 0.999,
+    "mean_selected": 8.35,
+    "mean_errors": 0.01,
+    "all_correct": 99,
+    "false_rate": 0.0011976047904191617,
+    "mean_pseudo_predicted_errors": 0.006764881228586468
+  },
+  {
+    "p10": 0.1,
+    "mode": "center",
+    "threshold": 0.9,
+    "mean_selected": 665.22,
+    "mean_errors": 39.23,
+    "all_correct": 0,
+    "false_rate": 0.05897297134782478,
+    "mean_pseudo_predicted_errors": 25.70240117896619
+  },
+  {
+    "p10": 0.1,
+    "mode": "center",
+    "threshold": 0.99,
+    "mean_selected": 188.52,
+    "mean_errors": 2.1,
+    "all_correct": 10,
+    "false_rate": 0.011139401654996817,
+    "mean_pseudo_predicted_errors": 0.6128498870389032
+  },
+  {
+    "p10": 0.1,
+    "mode": "center",
+    "threshold": 0.999,
+    "mean_selected": 39.48,
+    "mean_errors": 0.26,
+    "all_correct": 82,
+    "false_rate": 0.006585612968591692,
+    "mean_pseudo_predicted_errors": 0.023875702976124367
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "upstream_files": [
+    {
+      "path": "mitaka_c/Makefile",
+      "git_blob": "96d42d693f542a0106aa22b5ad33489107033bac"
+    },
+    {
+      "path": "mitaka_c/api.h",
+      "git_blob": "634225f9f35995af28fb807b18083092e84b226d"
+    },
+    {
+      "path": "mitaka_c/benchmarks.c",
+      "git_blob": "b687155e35cc06b02ca2e51ce9e272e4c3e3d0d4"
+    },
+    {
+      "path": "mitaka_c/benchmarks.h",
+      "git_blob": "fa57454c114d3f0592c6ab1b0460d49938940223"
+    },
+    {
+      "path": "mitaka_c/fft.c",
+      "git_blob": "a3b47e8fdff0b0d8a7aca851985f5eb9b3ed24e2"
+    },
+    {
+      "path": "mitaka_c/fips202.c",
+      "git_blob": "7e06baf5e8b01b6fa0c9f1d5a429c70d38fd89df"
+    },
+    {
+      "path": "mitaka_c/fips202.h",
+      "git_blob": "7f5218db50e80ef0b78f7f433593d0e519e63027"
+    },
+    {
+      "path": "mitaka_c/fpr.c",
+      "git_blob": "3c6806b3c3ce7a299affa5ea65c467912c7cd814"
+    },
+    {
+      "path": "mitaka_c/fpr.h",
+      "git_blob": "c7ab1b88b87a508fe608a9a40a8488c557b147cc"
+    },
+    {
+      "path": "mitaka_c/inner.h",
+      "git_blob": "bc4bc1dd644b3c820e721f1334a87d3b67c9c237"
+    },
+    {
+      "path": "mitaka_c/main.c",
+      "git_blob": "ddbea15c412e83254b2d6d677e064cead284f411"
+    },
+    {
+      "path": "mitaka_c/normaldist.c",
+      "git_blob": "63ff7a76542316c76cdf4e0bd676deb9eba7c9ed"
+    },
+    {
+      "path": "mitaka_c/normaldist.h",
+      "git_blob": "e2cbd03f1e099de307fab6eb5a1b6fdb9f7c69cc"
+    },
+    {
+      "path": "mitaka_c/param.h",
+      "git_blob": "c1cdfec7e95fea18135bc29f6d82eb211b9eca4a"
+    },
+    {
+      "path": "mitaka_c/poly.c",
+      "git_blob": "ef828790ae217e2bad51dd0de3d86897a7cfc7a3"
+    },
+    {
+      "path": "mitaka_c/poly.h",
+      "git_blob": "cd795d095122d73a0e832b0ccc4fff354df5a91a"
+    },
+    {
+      "path": "mitaka_c/precomp.c",
+      "git_blob": "f71dc600db315dc7adb416e99c7f474508660ec5"
+    },
+    {
+      "path": "mitaka_c/precomp.h",
+      "git_blob": "fa9623e96e42b4443053c1b6d0c12be049d47933"
+    },
+    {
+      "path": "mitaka_c/randombytes.c",
+      "git_blob": "c48ee275d606d1a45cd625c668c212f5930dd11a"
+    },
+    {
+      "path": "mitaka_c/randombytes.h",
+      "git_blob": "549139317883bdb8ae954dd12dc354c0f42fb7dc"
+    },
+    {
+      "path": "mitaka_c/rng.c",
+      "git_blob": "e07fb4514ab36d13651b35b30a001ab597f8d8f0"
+    },
+    {
+      "path": "mitaka_c/samplerZ.c",
+      "git_blob": "b0e5d5c6e1db048cbfb4e11ea6ae67af48d9ac7f"
+    },
+    {
+      "path": "mitaka_c/samplerZ.h",
+      "git_blob": "83be908cdb87be2517dce7448ff207501fbfc8d0"
+    },
+    {
+      "path": "mitaka_c/sign.c",
+      "git_blob": "f69261298c936427743e8ff8e80d123fe29847f4"
+    },
+    {
+      "path": "mitaka_c/test_dist.c",
+      "git_blob": "e452c7fec3032a65ef0b8a3d3b197d3b79045c79"
+    },
+    {
+      "path": "mitaka_c/test_dist.h",
+      "git_blob": "494a0a1188570033c496224f2c71357e80c3a165"
+    },
+    {
+      "path": "utility_scripts/keygen_parallel.sage",
+      "git_blob": "3b591cb73d6554a40ec470e5bb0c53dcbe250dc3"
+    },
+    {
+      "path": "utility_scripts/keygen_serial.sage",
+      "git_blob": "fafa682b60b2bfb889f31ae25f2da75cd1efab6e"
+    },
+    {
+      "path": "utility_scripts/mitaka_autoparam.py",
+      "git_blob": "19c93e09b6acf34f6013f7abedf2ab52de81a941"
+    }
+  ],
+  "keygen_sha256": "3824dfd50a0170df8cf6c9b550482d8c9244bd00af8a56f9a991f0fe8678bc07",
+  "all_100_keys_match_source": true
+}

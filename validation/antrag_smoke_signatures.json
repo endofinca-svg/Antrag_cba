@@ -1,0 +1,84 @@
+{
+  "source_result": "replayed_main_results.json",
+  "source_result_sha256": "c102fc0c660f30de41b00246078012a210dabdf53bf3f0141285d26e479b0a8b",
+  "message_hex": "bcec5609cdfccd936b9591008112940c5dfca3cad61fee81ca9533db72d6813d",
+  "checks": [
+    {
+      "scenario": "native_iid",
+      "setting": 0,
+      "key": 20,
+      "method": "public",
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "a3b4e81068a01537d14cdeac9718a6b4ecef98e1f3a36556a7ea693e2c7c9bae",
+      "signature_norm_squared": 29871446.999999866,
+      "object_sha256": "068b01ef5b4610dc606139ff09c34cecaacd005349ed5e82445cb171396ce439"
+    },
+    {
+      "scenario": "native_iid",
+      "setting": 0,
+      "key": 20,
+      "method": "structure",
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "9a0db5096edc8caf2fcffe225633c5e602a0bdcd98496a63f5c68413e2421c21",
+      "signature_norm_squared": 30529768.00000004,
+      "object_sha256": "068b01ef5b4610dc606139ff09c34cecaacd005349ed5e82445cb171396ce439"
+    },
+    {
+      "scenario": "native_iid",
+      "setting": 1,
+      "key": 20,
+      "method": "public",
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "5533255fe9dc88648d0a2d47bc9bcb26aef321937d949ce310860bd0aec5ad8d",
+      "signature_norm_squared": 28454100.00000011,
+      "object_sha256": "068b01ef5b4610dc606139ff09c34cecaacd005349ed5e82445cb171396ce439"
+    },
+    {
+      "scenario": "native_iid",
+      "setting": 1,
+      "key": 20,
+      "method": "structure",
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "82d3a8c06bc49f44b4ce269c9a36eb1be06f312844679aebf3b3c5e7642c6039",
+      "signature_norm_squared": 26534887.000000082,
+      "object_sha256": "068b01ef5b4610dc606139ff09c34cecaacd005349ed5e82445cb171396ce439"
+    },
+    {
+      "scenario": "native_iid",
+      "setting": 2,
+      "key": 20,
+      "method": "public",
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "097441006c391e50e442182c05f19b064f2a6ce935fea25866d1de8b8d40e804",
+      "signature_norm_squared": 30461994.9999998,
+      "object_sha256": "068b01ef5b4610dc606139ff09c34cecaacd005349ed5e82445cb171396ce439"
+    },
+    {
+      "scenario": "native_iid",
+      "setting": 2,
+      "key": 20,
+      "method": "structure",
+      "verified": true,
+      "changed_message_rejected": true,
+      "oversized_signature_rejected": true,
+      "signature_sha256": "6bbef504db9b848a98d3fb6edb929e5f72db5877479ae2bd194cede1946a5832",
+      "signature_norm_squared": 29476110.000000108,
+      "object_sha256": "068b01ef5b4610dc606139ff09c34cecaacd005349ed5e82445cb171396ce439"
+    }
+  ],
+  "attempted": 6,
+  "verified": 6,
+  "changed_message_rejected": 6,
+  "oversized_signature_rejected": 6,
+  "note": "Post-decoding original sign/verify; only public h is loaded from the source dataset."
+}

@@ -1,0 +1,37 @@
+global complete 12
+global complete 16
+{
+  "global_summary": [
+    {
+      "d": 12,
+      "trials": 100,
+      "successes": 100,
+      "norm_cap_active": 0,
+      "minimum_cap": 9325.202499999998,
+      "maximum_cap": 10657.202499999998,
+      "all_node_counts_identical": true,
+      "total_nodes": 394712
+    },
+    {
+      "d": 16,
+      "trials": 100,
+      "successes": 59,
+      "norm_cap_active": 0,
+      "minimum_cap": 9333.202499999998,
+      "maximum_cap": 10631.202499999998,
+      "all_node_counts_identical": true,
+      "total_nodes": 5480542
+    }
+  ],
+  "serial_summary": {
+    "keys": 10,
+    "common_successes": 8,
+    "plain_successes": 8,
+    "pruned_successes": 10,
+    "all_node_counts_identical": true,
+    "common_time_ratio": 4.885645628385911,
+    "common_node_ratio": 4.93922793177751,
+    "all_plain_seconds": 6.034360329002084,
+    "all_pruned_seconds": 1.4544791190019168
+  }
+}

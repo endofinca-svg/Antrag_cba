@@ -1,0 +1,14 @@
+{
+  "integer": {
+    "zeros": 5356,
+    "ones": 4892,
+    "flips01": 4,
+    "flips10": 53
+  },
+  "expanded": {
+    "zeros": 225121,
+    "ones": 233695,
+    "flips01": 209,
+    "flips10": 2267
+  }
+}

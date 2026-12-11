@@ -1,0 +1,6 @@
+{
+  "decoder.py": "6ad5b53a1e7befa2e7073b296222ea464337ccac2dbfc062096899139f0aca87",
+  "core/moments.py": "e86d494355f72fd8eba6c01ed563cd641261e9176063284e45ecac02ba5ff22d",
+  "core/float_posterior.py": "e4fd2f4c6e4fa06a0a6970ac0ae291fbfb45ce6ec50bc3abd0342df65b54d489",
+  "core/float_multi.py": "8cef09cc24f96ee073335e20dcb3abd9c727e78a3e02080ca7339e6852129056"
+}

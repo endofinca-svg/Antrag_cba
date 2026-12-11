@@ -1,0 +1,11 @@
+{
+  "key_id": 0,
+  "checks": {
+    "coefficients": true,
+    "public_h": true,
+    "source_sha256": true,
+    "settings": true,
+    "outer_attempts": true
+  },
+  "passed": true
+}

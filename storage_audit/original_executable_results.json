@@ -1,0 +1,76 @@
+[
+  {
+    "n": 512,
+    "original_main_unchanged": true,
+    "probe_linked": false,
+    "build_command": [
+      "cc",
+      "-Wall",
+      "-Wextra",
+      "-march=native",
+      "-O2",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/benchmarks.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/fft.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/fips202.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/fpr.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/main.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/normaldist.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/poly.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/precomp.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/randombytes.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/rng.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/samplerZ.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/sign.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/test_dist.c",
+      "-lm",
+      "-o",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_original_main_512"
+    ],
+    "build_stderr": "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_512_source/main.c:28:13: warning: \u2018print_sk\u2019 defined but not used [-Wunused-function]\n   28 | static void print_sk(secret_key* sk){\n      |             ^~~~~~~~\n",
+    "four_arrays_in_initialized_data_section": true,
+    "symbols": [
+      "00000000000100a0 0000000000001000 D precomp_b10",
+      "000000000000f0a0 0000000000001000 D precomp_b11",
+      "000000000000e0a0 0000000000001000 D precomp_b20",
+      "000000000000d0a0 0000000000001000 D precomp_b21"
+    ],
+    "run": false
+  },
+  {
+    "n": 1024,
+    "original_main_unchanged": true,
+    "probe_linked": false,
+    "build_command": [
+      "cc",
+      "-Wall",
+      "-Wextra",
+      "-march=native",
+      "-O2",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/benchmarks.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/fft.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/fips202.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/fpr.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/main.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/normaldist.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/poly.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/precomp.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/randombytes.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/rng.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/samplerZ.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/sign.c",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/test_dist.c",
+      "-lm",
+      "-o",
+      "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_original_main_1024"
+    ],
+    "build_stderr": "/workspace/scratch/03491686939b/storage_audit_v2/build/mitaka_1024_source/main.c:28:13: warning: \u2018print_sk\u2019 defined but not used [-Wunused-function]\n   28 | static void print_sk(secret_key* sk){\n      |             ^~~~~~~~\n",
+    "four_arrays_in_initialized_data_section": true,
+    "symbols": [
+      "00000000000140a0 0000000000002000 D precomp_b10",
+      "00000000000120a0 0000000000002000 D precomp_b11",
+      "00000000000100a0 0000000000002000 D precomp_b20",
+      "000000000000e0a0 0000000000002000 D precomp_b21"
+    ],
+    "run": false
+  }
+]

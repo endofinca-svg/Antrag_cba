@@ -1,0 +1,3002 @@
+[
+  {
+    "case": "mitaka_512_k000_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 0,
+    "evaluation_key": 0
+  },
+  {
+    "case": "mitaka_512_k000_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 0,
+    "evaluation_key": 0
+  },
+  {
+    "case": "mitaka_512_k000_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 0,
+    "evaluation_key": 0
+  },
+  {
+    "case": "mitaka_512_k001_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 1,
+    "evaluation_key": 1
+  },
+  {
+    "case": "mitaka_512_k001_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 1,
+    "evaluation_key": 1
+  },
+  {
+    "case": "mitaka_512_k001_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 1,
+    "evaluation_key": 1
+  },
+  {
+    "case": "mitaka_512_k002_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 2,
+    "evaluation_key": 2
+  },
+  {
+    "case": "mitaka_512_k002_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 2,
+    "evaluation_key": 2
+  },
+  {
+    "case": "mitaka_512_k002_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 2,
+    "evaluation_key": 2
+  },
+  {
+    "case": "mitaka_512_k003_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 3,
+    "evaluation_key": 3
+  },
+  {
+    "case": "mitaka_512_k003_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 3,
+    "evaluation_key": 3
+  },
+  {
+    "case": "mitaka_512_k003_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 3,
+    "evaluation_key": 3
+  },
+  {
+    "case": "mitaka_512_k004_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 4,
+    "evaluation_key": 4
+  },
+  {
+    "case": "mitaka_512_k004_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 4,
+    "evaluation_key": 4
+  },
+  {
+    "case": "mitaka_512_k004_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 4,
+    "evaluation_key": 4
+  },
+  {
+    "case": "mitaka_512_k005_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 5,
+    "evaluation_key": 5
+  },
+  {
+    "case": "mitaka_512_k005_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 5,
+    "evaluation_key": 5
+  },
+  {
+    "case": "mitaka_512_k005_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 5,
+    "evaluation_key": 5
+  },
+  {
+    "case": "mitaka_512_k006_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 6,
+    "evaluation_key": 6
+  },
+  {
+    "case": "mitaka_512_k006_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 6,
+    "evaluation_key": 6
+  },
+  {
+    "case": "mitaka_512_k006_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 6,
+    "evaluation_key": 6
+  },
+  {
+    "case": "mitaka_512_k007_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 7,
+    "evaluation_key": 7
+  },
+  {
+    "case": "mitaka_512_k007_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 7,
+    "evaluation_key": 7
+  },
+  {
+    "case": "mitaka_512_k007_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 7,
+    "evaluation_key": 7
+  },
+  {
+    "case": "mitaka_512_k008_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 8,
+    "evaluation_key": 8
+  },
+  {
+    "case": "mitaka_512_k008_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 8,
+    "evaluation_key": 8
+  },
+  {
+    "case": "mitaka_512_k008_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 8,
+    "evaluation_key": 8
+  },
+  {
+    "case": "mitaka_512_k009_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 9,
+    "evaluation_key": 9
+  },
+  {
+    "case": "mitaka_512_k009_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 9,
+    "evaluation_key": 9
+  },
+  {
+    "case": "mitaka_512_k009_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 9,
+    "evaluation_key": 9
+  },
+  {
+    "case": "mitaka_512_k010_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 10,
+    "evaluation_key": 10
+  },
+  {
+    "case": "mitaka_512_k010_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 10,
+    "evaluation_key": 10
+  },
+  {
+    "case": "mitaka_512_k010_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 10,
+    "evaluation_key": 10
+  },
+  {
+    "case": "mitaka_512_k011_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 11,
+    "evaluation_key": 11
+  },
+  {
+    "case": "mitaka_512_k011_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 11,
+    "evaluation_key": 11
+  },
+  {
+    "case": "mitaka_512_k011_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 11,
+    "evaluation_key": 11
+  },
+  {
+    "case": "mitaka_512_k012_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 12,
+    "evaluation_key": 12
+  },
+  {
+    "case": "mitaka_512_k012_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 12,
+    "evaluation_key": 12
+  },
+  {
+    "case": "mitaka_512_k012_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 12,
+    "evaluation_key": 12
+  },
+  {
+    "case": "mitaka_512_k013_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 13,
+    "evaluation_key": 13
+  },
+  {
+    "case": "mitaka_512_k013_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 13,
+    "evaluation_key": 13
+  },
+  {
+    "case": "mitaka_512_k013_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 13,
+    "evaluation_key": 13
+  },
+  {
+    "case": "mitaka_512_k014_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 14,
+    "evaluation_key": 14
+  },
+  {
+    "case": "mitaka_512_k014_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 14,
+    "evaluation_key": 14
+  },
+  {
+    "case": "mitaka_512_k014_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 14,
+    "evaluation_key": 14
+  },
+  {
+    "case": "mitaka_512_k015_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 15,
+    "evaluation_key": 15
+  },
+  {
+    "case": "mitaka_512_k015_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 15,
+    "evaluation_key": 15
+  },
+  {
+    "case": "mitaka_512_k015_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 15,
+    "evaluation_key": 15
+  },
+  {
+    "case": "mitaka_512_k016_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 16,
+    "evaluation_key": 16
+  },
+  {
+    "case": "mitaka_512_k016_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 16,
+    "evaluation_key": 16
+  },
+  {
+    "case": "mitaka_512_k016_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 16,
+    "evaluation_key": 16
+  },
+  {
+    "case": "mitaka_512_k017_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 17,
+    "evaluation_key": 17
+  },
+  {
+    "case": "mitaka_512_k017_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 17,
+    "evaluation_key": 17
+  },
+  {
+    "case": "mitaka_512_k017_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 17,
+    "evaluation_key": 17
+  },
+  {
+    "case": "mitaka_512_k018_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 18,
+    "evaluation_key": 18
+  },
+  {
+    "case": "mitaka_512_k018_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 18,
+    "evaluation_key": 18
+  },
+  {
+    "case": "mitaka_512_k018_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 18,
+    "evaluation_key": 18
+  },
+  {
+    "case": "mitaka_512_k019_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 19,
+    "evaluation_key": 19
+  },
+  {
+    "case": "mitaka_512_k019_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 19,
+    "evaluation_key": 19
+  },
+  {
+    "case": "mitaka_512_k019_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 19,
+    "evaluation_key": 19
+  },
+  {
+    "case": "mitaka_512_k020_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 20,
+    "evaluation_key": 20
+  },
+  {
+    "case": "mitaka_512_k020_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 20,
+    "evaluation_key": 20
+  },
+  {
+    "case": "mitaka_512_k020_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 20,
+    "evaluation_key": 20
+  },
+  {
+    "case": "mitaka_512_k021_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 21,
+    "evaluation_key": 21
+  },
+  {
+    "case": "mitaka_512_k021_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 21,
+    "evaluation_key": 21
+  },
+  {
+    "case": "mitaka_512_k021_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 21,
+    "evaluation_key": 21
+  },
+  {
+    "case": "mitaka_512_k022_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 22,
+    "evaluation_key": 22
+  },
+  {
+    "case": "mitaka_512_k022_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 22,
+    "evaluation_key": 22
+  },
+  {
+    "case": "mitaka_512_k022_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 22,
+    "evaluation_key": 22
+  },
+  {
+    "case": "mitaka_512_k023_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 23,
+    "evaluation_key": 23
+  },
+  {
+    "case": "mitaka_512_k023_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 23,
+    "evaluation_key": 23
+  },
+  {
+    "case": "mitaka_512_k023_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 23,
+    "evaluation_key": 23
+  },
+  {
+    "case": "mitaka_512_k024_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 24,
+    "evaluation_key": 24
+  },
+  {
+    "case": "mitaka_512_k024_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 24,
+    "evaluation_key": 24
+  },
+  {
+    "case": "mitaka_512_k024_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 24,
+    "evaluation_key": 24
+  },
+  {
+    "case": "mitaka_512_k025_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 25,
+    "evaluation_key": 25
+  },
+  {
+    "case": "mitaka_512_k025_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 25,
+    "evaluation_key": 25
+  },
+  {
+    "case": "mitaka_512_k025_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 25,
+    "evaluation_key": 25
+  },
+  {
+    "case": "mitaka_512_k026_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 26,
+    "evaluation_key": 26
+  },
+  {
+    "case": "mitaka_512_k026_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 26,
+    "evaluation_key": 26
+  },
+  {
+    "case": "mitaka_512_k026_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 26,
+    "evaluation_key": 26
+  },
+  {
+    "case": "mitaka_512_k027_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 27,
+    "evaluation_key": 27
+  },
+  {
+    "case": "mitaka_512_k027_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 27,
+    "evaluation_key": 27
+  },
+  {
+    "case": "mitaka_512_k027_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 27,
+    "evaluation_key": 27
+  },
+  {
+    "case": "mitaka_512_k028_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 28,
+    "evaluation_key": 28
+  },
+  {
+    "case": "mitaka_512_k028_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 28,
+    "evaluation_key": 28
+  },
+  {
+    "case": "mitaka_512_k028_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 28,
+    "evaluation_key": 28
+  },
+  {
+    "case": "mitaka_512_k029_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 29,
+    "evaluation_key": 29
+  },
+  {
+    "case": "mitaka_512_k029_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 29,
+    "evaluation_key": 29
+  },
+  {
+    "case": "mitaka_512_k029_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 29,
+    "evaluation_key": 29
+  },
+  {
+    "case": "mitaka_512_k030_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 30,
+    "evaluation_key": 30
+  },
+  {
+    "case": "mitaka_512_k030_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 30,
+    "evaluation_key": 30
+  },
+  {
+    "case": "mitaka_512_k030_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 30,
+    "evaluation_key": 30
+  },
+  {
+    "case": "mitaka_512_k031_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 31,
+    "evaluation_key": 31
+  },
+  {
+    "case": "mitaka_512_k031_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 31,
+    "evaluation_key": 31
+  },
+  {
+    "case": "mitaka_512_k031_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 31,
+    "evaluation_key": 31
+  },
+  {
+    "case": "mitaka_512_k032_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 32,
+    "evaluation_key": 32
+  },
+  {
+    "case": "mitaka_512_k032_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 32,
+    "evaluation_key": 32
+  },
+  {
+    "case": "mitaka_512_k032_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 32,
+    "evaluation_key": 32
+  },
+  {
+    "case": "mitaka_512_k033_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 33,
+    "evaluation_key": 33
+  },
+  {
+    "case": "mitaka_512_k033_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 33,
+    "evaluation_key": 33
+  },
+  {
+    "case": "mitaka_512_k033_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 33,
+    "evaluation_key": 33
+  },
+  {
+    "case": "mitaka_512_k034_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 34,
+    "evaluation_key": 34
+  },
+  {
+    "case": "mitaka_512_k034_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 34,
+    "evaluation_key": 34
+  },
+  {
+    "case": "mitaka_512_k034_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 34,
+    "evaluation_key": 34
+  },
+  {
+    "case": "mitaka_512_k035_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 35,
+    "evaluation_key": 35
+  },
+  {
+    "case": "mitaka_512_k035_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 35,
+    "evaluation_key": 35
+  },
+  {
+    "case": "mitaka_512_k035_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 35,
+    "evaluation_key": 35
+  },
+  {
+    "case": "mitaka_512_k036_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 36,
+    "evaluation_key": 36
+  },
+  {
+    "case": "mitaka_512_k036_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 36,
+    "evaluation_key": 36
+  },
+  {
+    "case": "mitaka_512_k036_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 36,
+    "evaluation_key": 36
+  },
+  {
+    "case": "mitaka_512_k037_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 37,
+    "evaluation_key": 37
+  },
+  {
+    "case": "mitaka_512_k037_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 37,
+    "evaluation_key": 37
+  },
+  {
+    "case": "mitaka_512_k037_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 37,
+    "evaluation_key": 37
+  },
+  {
+    "case": "mitaka_512_k038_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 38,
+    "evaluation_key": 38
+  },
+  {
+    "case": "mitaka_512_k038_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 38,
+    "evaluation_key": 38
+  },
+  {
+    "case": "mitaka_512_k038_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 38,
+    "evaluation_key": 38
+  },
+  {
+    "case": "mitaka_512_k039_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 39,
+    "evaluation_key": 39
+  },
+  {
+    "case": "mitaka_512_k039_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 39,
+    "evaluation_key": 39
+  },
+  {
+    "case": "mitaka_512_k039_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 39,
+    "evaluation_key": 39
+  },
+  {
+    "case": "mitaka_512_k040_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 40,
+    "evaluation_key": 40
+  },
+  {
+    "case": "mitaka_512_k040_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 40,
+    "evaluation_key": 40
+  },
+  {
+    "case": "mitaka_512_k040_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 40,
+    "evaluation_key": 40
+  },
+  {
+    "case": "mitaka_512_k041_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 41,
+    "evaluation_key": 41
+  },
+  {
+    "case": "mitaka_512_k041_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 41,
+    "evaluation_key": 41
+  },
+  {
+    "case": "mitaka_512_k041_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 41,
+    "evaluation_key": 41
+  },
+  {
+    "case": "mitaka_512_k042_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 42,
+    "evaluation_key": 42
+  },
+  {
+    "case": "mitaka_512_k042_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 42,
+    "evaluation_key": 42
+  },
+  {
+    "case": "mitaka_512_k042_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 42,
+    "evaluation_key": 42
+  },
+  {
+    "case": "mitaka_512_k043_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 43,
+    "evaluation_key": 43
+  },
+  {
+    "case": "mitaka_512_k043_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 43,
+    "evaluation_key": 43
+  },
+  {
+    "case": "mitaka_512_k043_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 43,
+    "evaluation_key": 43
+  },
+  {
+    "case": "mitaka_512_k044_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 44,
+    "evaluation_key": 44
+  },
+  {
+    "case": "mitaka_512_k044_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 44,
+    "evaluation_key": 44
+  },
+  {
+    "case": "mitaka_512_k044_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 44,
+    "evaluation_key": 44
+  },
+  {
+    "case": "mitaka_512_k045_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 45,
+    "evaluation_key": 45
+  },
+  {
+    "case": "mitaka_512_k045_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 45,
+    "evaluation_key": 45
+  },
+  {
+    "case": "mitaka_512_k045_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 45,
+    "evaluation_key": 45
+  },
+  {
+    "case": "mitaka_512_k046_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 46,
+    "evaluation_key": 46
+  },
+  {
+    "case": "mitaka_512_k046_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 46,
+    "evaluation_key": 46
+  },
+  {
+    "case": "mitaka_512_k046_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 46,
+    "evaluation_key": 46
+  },
+  {
+    "case": "mitaka_512_k047_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 47,
+    "evaluation_key": 47
+  },
+  {
+    "case": "mitaka_512_k047_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 47,
+    "evaluation_key": 47
+  },
+  {
+    "case": "mitaka_512_k047_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 47,
+    "evaluation_key": 47
+  },
+  {
+    "case": "mitaka_512_k048_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 48,
+    "evaluation_key": 48
+  },
+  {
+    "case": "mitaka_512_k048_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 48,
+    "evaluation_key": 48
+  },
+  {
+    "case": "mitaka_512_k048_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 48,
+    "evaluation_key": 48
+  },
+  {
+    "case": "mitaka_512_k049_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 49,
+    "evaluation_key": 49
+  },
+  {
+    "case": "mitaka_512_k049_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 49,
+    "evaluation_key": 49
+  },
+  {
+    "case": "mitaka_512_k049_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 49,
+    "evaluation_key": 49
+  },
+  {
+    "case": "mitaka_512_k050_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 50,
+    "evaluation_key": 50
+  },
+  {
+    "case": "mitaka_512_k050_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 50,
+    "evaluation_key": 50
+  },
+  {
+    "case": "mitaka_512_k050_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 50,
+    "evaluation_key": 50
+  },
+  {
+    "case": "mitaka_512_k051_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 51,
+    "evaluation_key": 51
+  },
+  {
+    "case": "mitaka_512_k051_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 51,
+    "evaluation_key": 51
+  },
+  {
+    "case": "mitaka_512_k051_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 51,
+    "evaluation_key": 51
+  },
+  {
+    "case": "mitaka_512_k052_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 52,
+    "evaluation_key": 52
+  },
+  {
+    "case": "mitaka_512_k052_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 52,
+    "evaluation_key": 52
+  },
+  {
+    "case": "mitaka_512_k052_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 52,
+    "evaluation_key": 52
+  },
+  {
+    "case": "mitaka_512_k053_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 53,
+    "evaluation_key": 53
+  },
+  {
+    "case": "mitaka_512_k053_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 53,
+    "evaluation_key": 53
+  },
+  {
+    "case": "mitaka_512_k053_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 53,
+    "evaluation_key": 53
+  },
+  {
+    "case": "mitaka_512_k054_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 54,
+    "evaluation_key": 54
+  },
+  {
+    "case": "mitaka_512_k054_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 54,
+    "evaluation_key": 54
+  },
+  {
+    "case": "mitaka_512_k054_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 54,
+    "evaluation_key": 54
+  },
+  {
+    "case": "mitaka_512_k055_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 55,
+    "evaluation_key": 55
+  },
+  {
+    "case": "mitaka_512_k055_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 55,
+    "evaluation_key": 55
+  },
+  {
+    "case": "mitaka_512_k055_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 55,
+    "evaluation_key": 55
+  },
+  {
+    "case": "mitaka_512_k056_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 56,
+    "evaluation_key": 56
+  },
+  {
+    "case": "mitaka_512_k056_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 56,
+    "evaluation_key": 56
+  },
+  {
+    "case": "mitaka_512_k056_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 56,
+    "evaluation_key": 56
+  },
+  {
+    "case": "mitaka_512_k057_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 57,
+    "evaluation_key": 57
+  },
+  {
+    "case": "mitaka_512_k057_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 57,
+    "evaluation_key": 57
+  },
+  {
+    "case": "mitaka_512_k057_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 57,
+    "evaluation_key": 57
+  },
+  {
+    "case": "mitaka_512_k058_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 58,
+    "evaluation_key": 58
+  },
+  {
+    "case": "mitaka_512_k058_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 58,
+    "evaluation_key": 58
+  },
+  {
+    "case": "mitaka_512_k058_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 58,
+    "evaluation_key": 58
+  },
+  {
+    "case": "mitaka_512_k059_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 59,
+    "evaluation_key": 59
+  },
+  {
+    "case": "mitaka_512_k059_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 59,
+    "evaluation_key": 59
+  },
+  {
+    "case": "mitaka_512_k059_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 59,
+    "evaluation_key": 59
+  },
+  {
+    "case": "mitaka_512_k060_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 60,
+    "evaluation_key": 60
+  },
+  {
+    "case": "mitaka_512_k060_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 60,
+    "evaluation_key": 60
+  },
+  {
+    "case": "mitaka_512_k060_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 60,
+    "evaluation_key": 60
+  },
+  {
+    "case": "mitaka_512_k061_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 61,
+    "evaluation_key": 61
+  },
+  {
+    "case": "mitaka_512_k061_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 61,
+    "evaluation_key": 61
+  },
+  {
+    "case": "mitaka_512_k061_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 61,
+    "evaluation_key": 61
+  },
+  {
+    "case": "mitaka_512_k062_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 62,
+    "evaluation_key": 62
+  },
+  {
+    "case": "mitaka_512_k062_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 62,
+    "evaluation_key": 62
+  },
+  {
+    "case": "mitaka_512_k062_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 62,
+    "evaluation_key": 62
+  },
+  {
+    "case": "mitaka_512_k063_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 63,
+    "evaluation_key": 63
+  },
+  {
+    "case": "mitaka_512_k063_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 63,
+    "evaluation_key": 63
+  },
+  {
+    "case": "mitaka_512_k063_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 63,
+    "evaluation_key": 63
+  },
+  {
+    "case": "mitaka_512_k064_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 64,
+    "evaluation_key": 64
+  },
+  {
+    "case": "mitaka_512_k064_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 64,
+    "evaluation_key": 64
+  },
+  {
+    "case": "mitaka_512_k064_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 64,
+    "evaluation_key": 64
+  },
+  {
+    "case": "mitaka_512_k065_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 65,
+    "evaluation_key": 65
+  },
+  {
+    "case": "mitaka_512_k065_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 65,
+    "evaluation_key": 65
+  },
+  {
+    "case": "mitaka_512_k065_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 65,
+    "evaluation_key": 65
+  },
+  {
+    "case": "mitaka_512_k066_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 66,
+    "evaluation_key": 66
+  },
+  {
+    "case": "mitaka_512_k066_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 66,
+    "evaluation_key": 66
+  },
+  {
+    "case": "mitaka_512_k066_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 66,
+    "evaluation_key": 66
+  },
+  {
+    "case": "mitaka_512_k067_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 67,
+    "evaluation_key": 67
+  },
+  {
+    "case": "mitaka_512_k067_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 67,
+    "evaluation_key": 67
+  },
+  {
+    "case": "mitaka_512_k067_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 67,
+    "evaluation_key": 67
+  },
+  {
+    "case": "mitaka_512_k068_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 68,
+    "evaluation_key": 68
+  },
+  {
+    "case": "mitaka_512_k068_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 68,
+    "evaluation_key": 68
+  },
+  {
+    "case": "mitaka_512_k068_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 68,
+    "evaluation_key": 68
+  },
+  {
+    "case": "mitaka_512_k069_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 69,
+    "evaluation_key": 69
+  },
+  {
+    "case": "mitaka_512_k069_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 69,
+    "evaluation_key": 69
+  },
+  {
+    "case": "mitaka_512_k069_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 69,
+    "evaluation_key": 69
+  },
+  {
+    "case": "mitaka_512_k070_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 70,
+    "evaluation_key": 70
+  },
+  {
+    "case": "mitaka_512_k070_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 70,
+    "evaluation_key": 70
+  },
+  {
+    "case": "mitaka_512_k070_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 70,
+    "evaluation_key": 70
+  },
+  {
+    "case": "mitaka_512_k071_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 71,
+    "evaluation_key": 71
+  },
+  {
+    "case": "mitaka_512_k071_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 71,
+    "evaluation_key": 71
+  },
+  {
+    "case": "mitaka_512_k071_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 71,
+    "evaluation_key": 71
+  },
+  {
+    "case": "mitaka_512_k072_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 72,
+    "evaluation_key": 72
+  },
+  {
+    "case": "mitaka_512_k072_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 72,
+    "evaluation_key": 72
+  },
+  {
+    "case": "mitaka_512_k072_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 72,
+    "evaluation_key": 72
+  },
+  {
+    "case": "mitaka_512_k073_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 73,
+    "evaluation_key": 73
+  },
+  {
+    "case": "mitaka_512_k073_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 73,
+    "evaluation_key": 73
+  },
+  {
+    "case": "mitaka_512_k073_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 73,
+    "evaluation_key": 73
+  },
+  {
+    "case": "mitaka_512_k074_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 74,
+    "evaluation_key": 74
+  },
+  {
+    "case": "mitaka_512_k074_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 74,
+    "evaluation_key": 74
+  },
+  {
+    "case": "mitaka_512_k074_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 74,
+    "evaluation_key": 74
+  },
+  {
+    "case": "mitaka_512_k075_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 75,
+    "evaluation_key": 75
+  },
+  {
+    "case": "mitaka_512_k075_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 75,
+    "evaluation_key": 75
+  },
+  {
+    "case": "mitaka_512_k075_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 75,
+    "evaluation_key": 75
+  },
+  {
+    "case": "mitaka_512_k076_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 76,
+    "evaluation_key": 76
+  },
+  {
+    "case": "mitaka_512_k076_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 76,
+    "evaluation_key": 76
+  },
+  {
+    "case": "mitaka_512_k076_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 76,
+    "evaluation_key": 76
+  },
+  {
+    "case": "mitaka_512_k077_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 77,
+    "evaluation_key": 77
+  },
+  {
+    "case": "mitaka_512_k077_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 77,
+    "evaluation_key": 77
+  },
+  {
+    "case": "mitaka_512_k077_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 77,
+    "evaluation_key": 77
+  },
+  {
+    "case": "mitaka_512_k078_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 78,
+    "evaluation_key": 78
+  },
+  {
+    "case": "mitaka_512_k078_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 78,
+    "evaluation_key": 78
+  },
+  {
+    "case": "mitaka_512_k078_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 78,
+    "evaluation_key": 78
+  },
+  {
+    "case": "mitaka_512_k079_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 79,
+    "evaluation_key": 79
+  },
+  {
+    "case": "mitaka_512_k079_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 79,
+    "evaluation_key": 79
+  },
+  {
+    "case": "mitaka_512_k079_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 79,
+    "evaluation_key": 79
+  },
+  {
+    "case": "mitaka_512_k080_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 80,
+    "evaluation_key": 80
+  },
+  {
+    "case": "mitaka_512_k080_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 80,
+    "evaluation_key": 80
+  },
+  {
+    "case": "mitaka_512_k080_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 80,
+    "evaluation_key": 80
+  },
+  {
+    "case": "mitaka_512_k081_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 81,
+    "evaluation_key": 81
+  },
+  {
+    "case": "mitaka_512_k081_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 81,
+    "evaluation_key": 81
+  },
+  {
+    "case": "mitaka_512_k081_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 81,
+    "evaluation_key": 81
+  },
+  {
+    "case": "mitaka_512_k082_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 82,
+    "evaluation_key": 82
+  },
+  {
+    "case": "mitaka_512_k082_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 82,
+    "evaluation_key": 82
+  },
+  {
+    "case": "mitaka_512_k082_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 82,
+    "evaluation_key": 82
+  },
+  {
+    "case": "mitaka_512_k083_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 83,
+    "evaluation_key": 83
+  },
+  {
+    "case": "mitaka_512_k083_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 83,
+    "evaluation_key": 83
+  },
+  {
+    "case": "mitaka_512_k083_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 83,
+    "evaluation_key": 83
+  },
+  {
+    "case": "mitaka_512_k084_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 84,
+    "evaluation_key": 84
+  },
+  {
+    "case": "mitaka_512_k084_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 84,
+    "evaluation_key": 84
+  },
+  {
+    "case": "mitaka_512_k084_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 84,
+    "evaluation_key": 84
+  },
+  {
+    "case": "mitaka_512_k085_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 85,
+    "evaluation_key": 85
+  },
+  {
+    "case": "mitaka_512_k085_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 85,
+    "evaluation_key": 85
+  },
+  {
+    "case": "mitaka_512_k085_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 85,
+    "evaluation_key": 85
+  },
+  {
+    "case": "mitaka_512_k086_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 86,
+    "evaluation_key": 86
+  },
+  {
+    "case": "mitaka_512_k086_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 86,
+    "evaluation_key": 86
+  },
+  {
+    "case": "mitaka_512_k086_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 86,
+    "evaluation_key": 86
+  },
+  {
+    "case": "mitaka_512_k087_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 87,
+    "evaluation_key": 87
+  },
+  {
+    "case": "mitaka_512_k087_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 87,
+    "evaluation_key": 87
+  },
+  {
+    "case": "mitaka_512_k087_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 87,
+    "evaluation_key": 87
+  },
+  {
+    "case": "mitaka_512_k088_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 88,
+    "evaluation_key": 88
+  },
+  {
+    "case": "mitaka_512_k088_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 88,
+    "evaluation_key": 88
+  },
+  {
+    "case": "mitaka_512_k088_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 88,
+    "evaluation_key": 88
+  },
+  {
+    "case": "mitaka_512_k089_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 89,
+    "evaluation_key": 89
+  },
+  {
+    "case": "mitaka_512_k089_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 89,
+    "evaluation_key": 89
+  },
+  {
+    "case": "mitaka_512_k089_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 89,
+    "evaluation_key": 89
+  },
+  {
+    "case": "mitaka_512_k090_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 90,
+    "evaluation_key": 90
+  },
+  {
+    "case": "mitaka_512_k090_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 90,
+    "evaluation_key": 90
+  },
+  {
+    "case": "mitaka_512_k090_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 90,
+    "evaluation_key": 90
+  },
+  {
+    "case": "mitaka_512_k091_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 91,
+    "evaluation_key": 91
+  },
+  {
+    "case": "mitaka_512_k091_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 91,
+    "evaluation_key": 91
+  },
+  {
+    "case": "mitaka_512_k091_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 91,
+    "evaluation_key": 91
+  },
+  {
+    "case": "mitaka_512_k092_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 92,
+    "evaluation_key": 92
+  },
+  {
+    "case": "mitaka_512_k092_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 92,
+    "evaluation_key": 92
+  },
+  {
+    "case": "mitaka_512_k092_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 92,
+    "evaluation_key": 92
+  },
+  {
+    "case": "mitaka_512_k093_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 93,
+    "evaluation_key": 93
+  },
+  {
+    "case": "mitaka_512_k093_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 93,
+    "evaluation_key": 93
+  },
+  {
+    "case": "mitaka_512_k093_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 93,
+    "evaluation_key": 93
+  },
+  {
+    "case": "mitaka_512_k094_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 94,
+    "evaluation_key": 94
+  },
+  {
+    "case": "mitaka_512_k094_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 94,
+    "evaluation_key": 94
+  },
+  {
+    "case": "mitaka_512_k094_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 94,
+    "evaluation_key": 94
+  },
+  {
+    "case": "mitaka_512_k095_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 95,
+    "evaluation_key": 95
+  },
+  {
+    "case": "mitaka_512_k095_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 95,
+    "evaluation_key": 95
+  },
+  {
+    "case": "mitaka_512_k095_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 95,
+    "evaluation_key": 95
+  },
+  {
+    "case": "mitaka_512_k096_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 96,
+    "evaluation_key": 96
+  },
+  {
+    "case": "mitaka_512_k096_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 96,
+    "evaluation_key": 96
+  },
+  {
+    "case": "mitaka_512_k096_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 96,
+    "evaluation_key": 96
+  },
+  {
+    "case": "mitaka_512_k097_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 97,
+    "evaluation_key": 97
+  },
+  {
+    "case": "mitaka_512_k097_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 97,
+    "evaluation_key": 97
+  },
+  {
+    "case": "mitaka_512_k097_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 97,
+    "evaluation_key": 97
+  },
+  {
+    "case": "mitaka_512_k098_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 98,
+    "evaluation_key": 98
+  },
+  {
+    "case": "mitaka_512_k098_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 98,
+    "evaluation_key": 98
+  },
+  {
+    "case": "mitaka_512_k098_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 98,
+    "evaluation_key": 98
+  },
+  {
+    "case": "mitaka_512_k099_r0_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.01,
+    "sample": 99,
+    "evaluation_key": 99
+  },
+  {
+    "case": "mitaka_512_k099_r1_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.05,
+    "sample": 99,
+    "evaluation_key": 99
+  },
+  {
+    "case": "mitaka_512_k099_r2_integer_fft",
+    "scheme": "mitaka",
+    "n": 512,
+    "mode": "integer_fft",
+    "p01": 0.001,
+    "p10": 0.1,
+    "sample": 99,
+    "evaluation_key": 99
+  }
+]
