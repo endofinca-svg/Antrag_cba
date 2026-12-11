@@ -5,11 +5,15 @@ on:
     branches: [main]
     paths:
       - "antrag_probability_mismatch_model_bias/run_experiment.py"
-      - ".github/workflows/antrag-probability-mismatch.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+# Serialize runs that write the same result directory on main.
+concurrency:
+  group: antrag-probability-mismatch-main
+  cancel-in-progress: false
 
 jobs:
   run-mismatch:
@@ -54,6 +58,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
           git add antrag_probability_mismatch_model_bias/results/
-          git commit -m "Add Antrag-512 probability mismatch results"
-          git push
+          if git diff --cached --quiet; then
+            echo "No result changes to commit."
+          else
+            git commit -m "Add Antrag-512 probability mismatch results"
+            git push origin HEAD:main
+          fi
