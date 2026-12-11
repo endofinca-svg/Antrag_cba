@@ -84,6 +84,8 @@ def evaluate(task):
             "f_errors": ferr, "g_errors": gerr,
             "four_exact": allerr == 0,
             "usable": bool(recovered.get("usable", True)),
+            "recovered_fg": coeff[:2].tolist(),
+            "recovered_four": coeff.tolist(),
             "completion_diagnostics": inferred["completion_diagnostics"][method]
         }
     output["seconds"] = float(inferred["seconds"])
