@@ -1,0 +1,882 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "started_at_utc": "2026-12-14T13:46:14.942211+00:00",
+  "invocation": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "audit/antrag_review/run_representation.py",
+    "--output",
+    "audit/antrag_review/representation"
+  ],
+  "errors": [],
+  "scope": "Stage 3: original type metadata and public scalar encoding checks.",
+  "upstream_commit": "aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8",
+  "simulation_reference_commit": "9425fae095ebab48c79df9fb67734fa32d4e96c0",
+  "input_hashes": {
+    "SOURCE.json": "558b037dee2fcfa0b3c3e035a0c3a5bb80d3e5ee97e10d6e34a2ddcceac1a83e",
+    "simulation_representation.json": "d9beb826b22fe260f5a1db1ea2409fed28e55df37c65a98291bb234aeadc8c6d",
+    "representation_probe.c": "9333bfe21ef0ff20106fdbbe5f646ea75e05380ca5624e79185bac05e88987d0",
+    "run_representation.py": "82cc151cefe644f0fdeea24d51232b7f2c0c624303179fe204c5dcb26ebf8efa",
+    "run_baseline.py": "70aaa8d2eb8bf6d0d771c32ff77a9e46d2bde921ae165a37fa50f684d02c26a0"
+  },
+  "baseline_reference": {
+    "passed": true,
+    "checks": {
+      "recorded_status_passed": true,
+      "source_manifest_matches": true,
+      "baseline_runner_matches": true,
+      "artifact:build.log": true,
+      "artifact:build_source_after.json": true,
+      "artifact:environment.json": true,
+      "artifact:run.log": true,
+      "artifact:source_after.json": true,
+      "artifact:source_before.json": true
+    },
+    "sha256": {
+      "baseline.json": "fb18efc95317e52234870f9d6b3cc3638785b1ee185a50fa584a060f803a3ce1",
+      "build.log": "6ebf70592461d1d7cf4fde41efc2c0f95d9137d34ae7fde68f3aea46cd7b6c03",
+      "build_source_after.json": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25",
+      "environment.json": "167b702408fcc9189bc2229f054a414de87bab2a137767bb468e7d6b5e6bd267",
+      "run.log": "4b0c194f2348cf56fbb21b51b8fe4699a087a408832fc11e2efbf4f58dac3ea7",
+      "source_after.json": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25",
+      "source_before.json": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25"
+    }
+  },
+  "baseline_environment_comparison": {
+    "all_compared_items_equal": true,
+    "checks": {
+      "system": true,
+      "machine": true,
+      "libc": true,
+      "gcc_version": true,
+      "gcc_target": true,
+      "cpu_model": true,
+      "cpu_features_for_march_native": true
+    },
+    "note": "An environment difference is reported separately; representation results apply to the recorded current environment."
+  },
+  "build_configuration": {
+    "compiler": [
+      "gcc"
+    ],
+    "cflags": [
+      "-Wall",
+      "-Wextra",
+      "-march=native",
+      "-O3"
+    ],
+    "libraries": [
+      "-lm"
+    ],
+    "origin": "audit/antrag/Makefile"
+  },
+  "build": {
+    "argv": [
+      "gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=native",
+      "-O3",
+      "-I",
+      "/workspace/scratch/59506564e9f2/Antrag_cba/audit/antrag",
+      "/workspace/scratch/59506564e9f2/Antrag_cba/audit/antrag_review/representation_probe.c",
+      "-lm",
+      "-o",
+      "/tmp/antrag-representation-bmq819iu/representation_probe"
+    ],
+    "cwd": "/tmp/antrag-representation-bmq819iu",
+    "started_at_utc": "2026-12-14T13:46:14.953834+00:00",
+    "timeout_seconds": 120,
+    "log": "build.log",
+    "timed_out": false,
+    "exit_code": 0,
+    "elapsed_seconds": 0.164242,
+    "finished_at_utc": "2026-12-14T13:46:15.118129+00:00",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "executable": {
+    "sha256": "eb5b1c4d37175567bd21e40e575a2f0d8263d977a74bccddb5a43fecd45e648c",
+    "size_bytes": 16016
+  },
+  "run": {
+    "argv": [
+      "/tmp/antrag-representation-bmq819iu/representation_probe"
+    ],
+    "cwd": "/tmp/antrag-representation-bmq819iu",
+    "started_at_utc": "2026-12-14T13:46:15.118375+00:00",
+    "timeout_seconds": 30,
+    "log": "run.log",
+    "timed_out": false,
+    "exit_code": 0,
+    "elapsed_seconds": 0.00158,
+    "finished_at_utc": "2026-12-14T13:46:15.120002+00:00",
+    "log_sha256": "22914e66e5e6fefe27c745abfab30a2d47114b68b9e3cf13724603df020a76ce"
+  },
+  "representation_validation": {
+    "passed": true,
+    "check_count": 87,
+    "checks": [
+      {
+        "name": "schema",
+        "category": "type_and_representation",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "degree",
+        "category": "type_and_representation",
+        "actual": 512,
+        "expected": 512,
+        "passed": true
+      },
+      {
+        "name": "modulus",
+        "category": "type_and_representation",
+        "actual": 12289,
+        "expected": 12289,
+        "passed": true
+      },
+      {
+        "name": "char_bit",
+        "category": "type_and_representation",
+        "actual": 8,
+        "expected": 8,
+        "passed": true
+      },
+      {
+        "name": "int8_min",
+        "category": "type_and_representation",
+        "actual": -128,
+        "expected": -128,
+        "passed": true
+      },
+      {
+        "name": "int8_max",
+        "category": "type_and_representation",
+        "actual": 127,
+        "expected": 127,
+        "passed": true
+      },
+      {
+        "name": "int8_size",
+        "category": "type_and_representation",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "ctypes_int8_size",
+        "category": "type_and_representation",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "ctypes_int8_alignment",
+        "category": "type_and_representation",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "double_size",
+        "category": "type_and_representation",
+        "actual": 8,
+        "expected": 8,
+        "passed": true
+      },
+      {
+        "name": "ctypes_double_size",
+        "category": "type_and_representation",
+        "actual": 8,
+        "expected": 8,
+        "passed": true
+      },
+      {
+        "name": "ctypes_double_alignment",
+        "category": "type_and_representation",
+        "actual": 8,
+        "expected": 8,
+        "passed": true
+      },
+      {
+        "name": "floating_radix",
+        "category": "type_and_representation",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "floating_significand_bits",
+        "category": "type_and_representation",
+        "actual": 53,
+        "expected": 53,
+        "passed": true
+      },
+      {
+        "name": "floating_min_exp",
+        "category": "type_and_representation",
+        "actual": -1021,
+        "expected": -1021,
+        "passed": true
+      },
+      {
+        "name": "floating_max_exp",
+        "category": "type_and_representation",
+        "actual": 1024,
+        "expected": 1024,
+        "passed": true
+      },
+      {
+        "name": "array_length:f",
+        "category": "type_and_representation",
+        "actual": 512,
+        "expected": 512,
+        "passed": true
+      },
+      {
+        "name": "array_length:g",
+        "category": "type_and_representation",
+        "actual": 512,
+        "expected": 512,
+        "passed": true
+      },
+      {
+        "name": "array_length:F",
+        "category": "type_and_representation",
+        "actual": 512,
+        "expected": 512,
+        "passed": true
+      },
+      {
+        "name": "array_length:G",
+        "category": "type_and_representation",
+        "actual": 512,
+        "expected": 512,
+        "passed": true
+      },
+      {
+        "name": "array_length:poly_coeffs",
+        "category": "type_and_representation",
+        "actual": 512,
+        "expected": 512,
+        "passed": true
+      },
+      {
+        "name": "integer_field_count",
+        "category": "type_and_representation",
+        "actual": 4,
+        "expected": 4,
+        "passed": true
+      },
+      {
+        "name": "floating_field_count",
+        "category": "type_and_representation",
+        "actual": 14,
+        "expected": 14,
+        "passed": true
+      },
+      {
+        "name": "member_type_checks",
+        "category": "type_and_representation",
+        "actual": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "name": "fpr_wrapper_size",
+        "category": "type_and_representation",
+        "actual": 8,
+        "expected": 8,
+        "passed": true
+      },
+      {
+        "name": "poly_array_size",
+        "category": "type_and_representation",
+        "actual": 4096,
+        "expected": 4096,
+        "passed": true
+      },
+      {
+        "name": "integer_members_size",
+        "category": "type_and_representation",
+        "actual": 2048,
+        "expected": 2048,
+        "passed": true
+      },
+      {
+        "name": "floating_members_size",
+        "category": "type_and_representation",
+        "actual": 57344,
+        "expected": 57344,
+        "passed": true
+      },
+      {
+        "name": "member_sum",
+        "category": "type_and_representation",
+        "actual": 59392,
+        "expected": 59392,
+        "passed": true
+      },
+      {
+        "name": "object_size",
+        "category": "type_and_representation",
+        "actual": 59392,
+        "expected": 59392,
+        "passed": true
+      },
+      {
+        "name": "padding_accounting",
+        "category": "type_and_representation",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "no_fpr_wrapper_padding",
+        "category": "type_and_representation",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "no_poly_wrapper_padding",
+        "category": "type_and_representation",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "no_outer_structure_padding",
+        "category": "type_and_representation",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "alignment_valid:int8_t",
+        "category": "type_and_representation",
+        "actual": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "name": "alignment_valid:double",
+        "category": "type_and_representation",
+        "actual": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "name": "alignment_valid:fpr",
+        "category": "type_and_representation",
+        "actual": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "name": "alignment_valid:poly",
+        "category": "type_and_representation",
+        "actual": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "name": "alignment_valid:secret_key",
+        "category": "type_and_representation",
+        "actual": true,
+        "expected": true,
+        "passed": true
+      },
+      {
+        "name": "C_and_Python_integer_byte_order",
+        "category": "byte_order",
+        "actual": "little",
+        "expected": "little",
+        "passed": true
+      },
+      {
+        "name": "integer_fixture_set",
+        "category": "public_fixtures",
+        "actual": [
+          -128,
+          -1,
+          0,
+          1,
+          127
+        ],
+        "expected": [
+          -128,
+          -1,
+          0,
+          1,
+          127
+        ],
+        "passed": true
+      },
+      {
+        "name": "integer_C_numpy:-128",
+        "category": "public_fixtures",
+        "actual": "80",
+        "expected": "80",
+        "passed": true
+      },
+      {
+        "name": "integer_numpy_struct:-128",
+        "category": "public_fixtures",
+        "actual": "80",
+        "expected": "80",
+        "passed": true
+      },
+      {
+        "name": "integer_C_numpy:-1",
+        "category": "public_fixtures",
+        "actual": "ff",
+        "expected": "ff",
+        "passed": true
+      },
+      {
+        "name": "integer_numpy_struct:-1",
+        "category": "public_fixtures",
+        "actual": "ff",
+        "expected": "ff",
+        "passed": true
+      },
+      {
+        "name": "integer_C_numpy:0",
+        "category": "public_fixtures",
+        "actual": "00",
+        "expected": "00",
+        "passed": true
+      },
+      {
+        "name": "integer_numpy_struct:0",
+        "category": "public_fixtures",
+        "actual": "00",
+        "expected": "00",
+        "passed": true
+      },
+      {
+        "name": "integer_C_numpy:1",
+        "category": "public_fixtures",
+        "actual": "01",
+        "expected": "01",
+        "passed": true
+      },
+      {
+        "name": "integer_numpy_struct:1",
+        "category": "public_fixtures",
+        "actual": "01",
+        "expected": "01",
+        "passed": true
+      },
+      {
+        "name": "integer_C_numpy:127",
+        "category": "public_fixtures",
+        "actual": "7f",
+        "expected": "7f",
+        "passed": true
+      },
+      {
+        "name": "integer_numpy_struct:127",
+        "category": "public_fixtures",
+        "actual": "7f",
+        "expected": "7f",
+        "passed": true
+      },
+      {
+        "name": "double_fixture_set",
+        "category": "public_fixtures",
+        "actual": [
+          "positive_zero",
+          "negative_zero",
+          "one",
+          "minus_one",
+          "half"
+        ],
+        "expected": [
+          "positive_zero",
+          "negative_zero",
+          "one",
+          "minus_one",
+          "half"
+        ],
+        "passed": true
+      },
+      {
+        "name": "double_C_native_numpy:positive_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000000",
+        "expected": "0000000000000000",
+        "passed": true
+      },
+      {
+        "name": "double_native_numpy_struct:positive_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000000",
+        "expected": "0000000000000000",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_numpy_struct:positive_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000000",
+        "expected": "0000000000000000",
+        "passed": true
+      },
+      {
+        "name": "double_native_uint64_view:positive_zero",
+        "category": "public_fixtures",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_bytes:positive_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000000",
+        "expected": "0000000000000000",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_view:positive_zero",
+        "category": "public_fixtures",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "double_C_direct_little_bytes:positive_zero",
+        "category": "current_host_direct_little_endian_compatibility",
+        "actual": "0000000000000000",
+        "expected": "0000000000000000",
+        "passed": true
+      },
+      {
+        "name": "double_C_native_numpy:negative_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000080",
+        "expected": "0000000000000080",
+        "passed": true
+      },
+      {
+        "name": "double_native_numpy_struct:negative_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000080",
+        "expected": "0000000000000080",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_numpy_struct:negative_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000080",
+        "expected": "0000000000000080",
+        "passed": true
+      },
+      {
+        "name": "double_native_uint64_view:negative_zero",
+        "category": "public_fixtures",
+        "actual": 9223372036854775808,
+        "expected": 9223372036854775808,
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_bytes:negative_zero",
+        "category": "public_fixtures",
+        "actual": "0000000000000080",
+        "expected": "0000000000000080",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_view:negative_zero",
+        "category": "public_fixtures",
+        "actual": 9223372036854775808,
+        "expected": 9223372036854775808,
+        "passed": true
+      },
+      {
+        "name": "double_C_direct_little_bytes:negative_zero",
+        "category": "current_host_direct_little_endian_compatibility",
+        "actual": "0000000000000080",
+        "expected": "0000000000000080",
+        "passed": true
+      },
+      {
+        "name": "double_C_native_numpy:one",
+        "category": "public_fixtures",
+        "actual": "000000000000f03f",
+        "expected": "000000000000f03f",
+        "passed": true
+      },
+      {
+        "name": "double_native_numpy_struct:one",
+        "category": "public_fixtures",
+        "actual": "000000000000f03f",
+        "expected": "000000000000f03f",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_numpy_struct:one",
+        "category": "public_fixtures",
+        "actual": "000000000000f03f",
+        "expected": "000000000000f03f",
+        "passed": true
+      },
+      {
+        "name": "double_native_uint64_view:one",
+        "category": "public_fixtures",
+        "actual": 4607182418800017408,
+        "expected": 4607182418800017408,
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_bytes:one",
+        "category": "public_fixtures",
+        "actual": "000000000000f03f",
+        "expected": "000000000000f03f",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_view:one",
+        "category": "public_fixtures",
+        "actual": 4607182418800017408,
+        "expected": 4607182418800017408,
+        "passed": true
+      },
+      {
+        "name": "double_C_direct_little_bytes:one",
+        "category": "current_host_direct_little_endian_compatibility",
+        "actual": "000000000000f03f",
+        "expected": "000000000000f03f",
+        "passed": true
+      },
+      {
+        "name": "double_C_native_numpy:minus_one",
+        "category": "public_fixtures",
+        "actual": "000000000000f0bf",
+        "expected": "000000000000f0bf",
+        "passed": true
+      },
+      {
+        "name": "double_native_numpy_struct:minus_one",
+        "category": "public_fixtures",
+        "actual": "000000000000f0bf",
+        "expected": "000000000000f0bf",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_numpy_struct:minus_one",
+        "category": "public_fixtures",
+        "actual": "000000000000f0bf",
+        "expected": "000000000000f0bf",
+        "passed": true
+      },
+      {
+        "name": "double_native_uint64_view:minus_one",
+        "category": "public_fixtures",
+        "actual": 13830554455654793216,
+        "expected": 13830554455654793216,
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_bytes:minus_one",
+        "category": "public_fixtures",
+        "actual": "000000000000f0bf",
+        "expected": "000000000000f0bf",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_view:minus_one",
+        "category": "public_fixtures",
+        "actual": 13830554455654793216,
+        "expected": 13830554455654793216,
+        "passed": true
+      },
+      {
+        "name": "double_C_direct_little_bytes:minus_one",
+        "category": "current_host_direct_little_endian_compatibility",
+        "actual": "000000000000f0bf",
+        "expected": "000000000000f0bf",
+        "passed": true
+      },
+      {
+        "name": "double_C_native_numpy:half",
+        "category": "public_fixtures",
+        "actual": "000000000000e03f",
+        "expected": "000000000000e03f",
+        "passed": true
+      },
+      {
+        "name": "double_native_numpy_struct:half",
+        "category": "public_fixtures",
+        "actual": "000000000000e03f",
+        "expected": "000000000000e03f",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_numpy_struct:half",
+        "category": "public_fixtures",
+        "actual": "000000000000e03f",
+        "expected": "000000000000e03f",
+        "passed": true
+      },
+      {
+        "name": "double_native_uint64_view:half",
+        "category": "public_fixtures",
+        "actual": 4602678819172646912,
+        "expected": 4602678819172646912,
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_bytes:half",
+        "category": "public_fixtures",
+        "actual": "000000000000e03f",
+        "expected": "000000000000e03f",
+        "passed": true
+      },
+      {
+        "name": "double_explicit_little_uint64_view:half",
+        "category": "public_fixtures",
+        "actual": 4602678819172646912,
+        "expected": 4602678819172646912,
+        "passed": true
+      },
+      {
+        "name": "double_C_direct_little_bytes:half",
+        "category": "current_host_direct_little_endian_compatibility",
+        "actual": "000000000000e03f",
+        "expected": "000000000000e03f",
+        "passed": true
+      }
+    ],
+    "numpy_version": "2.3.5",
+    "python_byte_order": "little",
+    "numpy_dtypes": {
+      "int8": {
+        "str": "|i1",
+        "byteorder": "|",
+        "itemsize": 1
+      },
+      "float64": {
+        "str": "<f8",
+        "byteorder": "=",
+        "itemsize": 8
+      },
+      "uint64": {
+        "str": "<u8",
+        "byteorder": "=",
+        "itemsize": 8
+      },
+      "explicit_little_float64": {
+        "str": "<f8",
+        "byteorder": "=",
+        "itemsize": 8
+      },
+      "explicit_little_uint64": {
+        "str": "<u8",
+        "byteorder": "=",
+        "itemsize": 8
+      }
+    },
+    "public_integer_fixtures": [
+      {
+        "value": -128,
+        "C_hex": "80",
+        "numpy_hex": "80",
+        "struct_hex": "80"
+      },
+      {
+        "value": -1,
+        "C_hex": "ff",
+        "numpy_hex": "ff",
+        "struct_hex": "ff"
+      },
+      {
+        "value": 0,
+        "C_hex": "00",
+        "numpy_hex": "00",
+        "struct_hex": "00"
+      },
+      {
+        "value": 1,
+        "C_hex": "01",
+        "numpy_hex": "01",
+        "struct_hex": "01"
+      },
+      {
+        "value": 127,
+        "C_hex": "7f",
+        "numpy_hex": "7f",
+        "struct_hex": "7f"
+      }
+    ],
+    "public_double_fixtures": [
+      {
+        "label": "positive_zero",
+        "C_hex": "0000000000000000",
+        "numpy_native_hex": "0000000000000000",
+        "numpy_little_hex": "0000000000000000",
+        "struct_native_hex": "0000000000000000",
+        "struct_little_hex": "0000000000000000",
+        "numpy_native_uint64": 0,
+        "numpy_little_uint64_hex": "0000000000000000",
+        "numpy_little_uint64_decoded": 0
+      },
+      {
+        "label": "negative_zero",
+        "C_hex": "0000000000000080",
+        "numpy_native_hex": "0000000000000080",
+        "numpy_little_hex": "0000000000000080",
+        "struct_native_hex": "0000000000000080",
+        "struct_little_hex": "0000000000000080",
+        "numpy_native_uint64": 9223372036854775808,
+        "numpy_little_uint64_hex": "0000000000000080",
+        "numpy_little_uint64_decoded": 9223372036854775808
+      },
+      {
+        "label": "one",
+        "C_hex": "000000000000f03f",
+        "numpy_native_hex": "000000000000f03f",
+        "numpy_little_hex": "000000000000f03f",
+        "struct_native_hex": "000000000000f03f",
+        "struct_little_hex": "000000000000f03f",
+        "numpy_native_uint64": 4607182418800017408,
+        "numpy_little_uint64_hex": "000000000000f03f",
+        "numpy_little_uint64_decoded": 4607182418800017408
+      },
+      {
+        "label": "minus_one",
+        "C_hex": "000000000000f0bf",
+        "numpy_native_hex": "000000000000f0bf",
+        "numpy_little_hex": "000000000000f0bf",
+        "struct_native_hex": "000000000000f0bf",
+        "struct_little_hex": "000000000000f0bf",
+        "numpy_native_uint64": 13830554455654793216,
+        "numpy_little_uint64_hex": "000000000000f0bf",
+        "numpy_little_uint64_decoded": 13830554455654793216
+      },
+      {
+        "label": "half",
+        "C_hex": "000000000000e03f",
+        "numpy_native_hex": "000000000000e03f",
+        "numpy_little_hex": "000000000000e03f",
+        "struct_native_hex": "000000000000e03f",
+        "struct_little_hex": "000000000000e03f",
+        "numpy_native_uint64": 4602678819172646912,
+        "numpy_little_uint64_hex": "000000000000e03f",
+        "numpy_little_uint64_decoded": 4602678819172646912
+      }
+    ],
+    "scope": "Current-host type/size compatibility and the listed public scalar encodings only.",
+    "not_checked": [
+      "all possible floating encodings or NaN payloads",
+      "existing NPZ files or key data",
+      "whole-object byte ordering or FFT slot ordering",
+      "runtime key residency",
+      "physical readback"
+    ]
+  },
+  "source_integrity_passed": true,
+  "finished_at_utc": "2026-12-14T13:46:15.185609+00:00"
+}

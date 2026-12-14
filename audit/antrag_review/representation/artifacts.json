@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "files": {
+    "build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    "checks.json": {
+      "sha256": "631befbe8d86dc25756eb1f62164dc74542af4ac1fe6e5b33714ee2a9078a90e",
+      "size_bytes": 25081
+    },
+    "environment.json": {
+      "sha256": "a41cc966bbb10d638503b58012be403d51c0f18154f4b40c5353eb9125257bc9",
+      "size_bytes": 3708
+    },
+    "profile.json": {
+      "sha256": "bd5467319a6e636b1feb18859be743470067bfac6a9a22583fd960ac571c00dd",
+      "size_bytes": 2089
+    },
+    "run.log": {
+      "sha256": "22914e66e5e6fefe27c745abfab30a2d47114b68b9e3cf13724603df020a76ce",
+      "size_bytes": 1667
+    },
+    "source_integrity.json": {
+      "sha256": "4f8abe34575efcfec6622487ef3b4a32890dc55b1662054b803891da8cb2b0f7",
+      "size_bytes": 24630
+    }
+  }
+}

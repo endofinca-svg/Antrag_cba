@@ -1,4 +1,4 @@
-# Antrag-512：步骤 0、1、2 验收记录
+# Antrag-512：步骤 0、1、2、3 验收记录
 
 本轮将 `audit/antrag` 从孤立的 gitlink 改为主仓库直接跟踪的完整源码快照，并为该快照建立原始构建、正常签名验签和静态源码审计记录。
 
@@ -9,6 +9,9 @@
 | 0：独立源码与固定版本 | 通过 | [`SOURCE.json`](SOURCE.json)：全部 34 个文件与固定上游逐字节一致 |
 | 1：未插桩原始程序基线 | 通过 | [`baseline/baseline.json`](baseline/baseline.json)、[`build.log`](baseline/build.log)、[`run.log`](baseline/run.log) |
 | 2：源码结构与生命周期 | 静态审计完成 | [`source_review.md`](source_review.md) |
+| 3：编译环境下的类型与存储表示 | 通过 | [`representation_report.md`](representation_report.md)、[`representation/checks.json`](representation/checks.json) |
+
+阶段 3 的实际结果为：私钥类型大小 59,392 字节，整数成员共 2,048 字节，浮点成员共 57,344 字节，总填充为 0；87 项类型与公开固定标量编码检查通过。当前环境中的原生 NumPy 编码与所查小端序列化约定相符，详细范围见阶段 3 报告。复跑入口为 `python audit/antrag_review/run_representation.py`，默认结果存入独立的 `representation_results/`。
 
 源码来自 [`mti/antrag`](https://github.com/mti/antrag/tree/aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8)，固定提交为 `aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8`。本轮复用了项目中 `antrag_512/key_generation/source` 已保存的同一份完整源码，并重新与上游的全部 34 个 Git blob 比对；没有改动这些源文件。来源目录、提交、Git tree、逐文件 Git blob SHA 与 SHA-256 均保存在版本清单中。
 

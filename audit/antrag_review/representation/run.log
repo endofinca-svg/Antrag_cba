@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "parameters": {"n": 512, "q": 12289},
+  "types": {
+    "int8_t": {"size_bytes": 1, "alignment_bytes": 1},
+    "double": {"size_bytes": 8, "alignment_bytes": 8},
+    "fpr": {"size_bytes": 8, "alignment_bytes": 8},
+    "poly": {"size_bytes": 4096, "alignment_bytes": 8},
+    "secret_key": {"size_bytes": 59392, "alignment_bytes": 8}
+  },
+  "numeric_profile": {
+    "char_bit": 8, "int8_min": -128, "int8_max": 127,
+    "flt_radix": 2, "dbl_mant_dig": 53,
+    "dbl_min_exp": -1021, "dbl_max_exp": 1024,
+    "iec_559_macro": true,
+    "stdc_version": 201710
+  },
+  "array_lengths": {
+    "f": 512, "g": 512, "F": 512, "G": 512,
+    "poly_coeffs": 512
+  },
+  "structure": {
+    "integer_field_count": 4, "float_field_count": 14,
+    "integer_members_bytes": 2048, "float_members_bytes": 57344,
+    "member_bytes_sum": 59392, "object_bytes": 59392,
+    "total_padding_bytes": 0,
+    "double_wrapping_padding_bytes": 0,
+    "poly_array_padding_bytes": 0,
+    "member_type_checks_passed": true
+  },
+  "encoding": {
+    "integer_byte_order": "little",
+    "integer_fixtures": [
+      {"label": "-128", "value": -128, "hex": "80"},
+      {"label": "-1", "value": -1, "hex": "ff"},
+      {"label": "0", "value": 0, "hex": "00"},
+      {"label": "1", "value": 1, "hex": "01"},
+      {"label": "127", "value": 127, "hex": "7f"}
+    ],
+    "double_fixtures": [
+      {"label": "positive_zero", "hex": "0000000000000000"},
+      {"label": "negative_zero", "hex": "0000000000000080"},
+      {"label": "one", "hex": "000000000000f03f"},
+      {"label": "minus_one", "hex": "000000000000f0bf"},
+      {"label": "half", "hex": "000000000000e03f"}
+    ]
+  }
+}

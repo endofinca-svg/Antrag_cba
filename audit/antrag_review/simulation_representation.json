@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/endofinca-svg/Antrag_cba",
+  "commit": "9425fae095ebab48c79df9fb67734fa32d4e96c0",
+  "scope": {
+    "kind": "static_format_and_serialization_review",
+    "selected_file_count": 4,
+    "programs_executed_or_imported": false,
+    "datasets_opened": false,
+    "description": "Review of selected type, array-shape, byte-order and serialization declarations only. This is not an audit of recovery logic or runtime private-key residency."
+  },
+  "files": [
+    {
+      "path": "antrag_512/experiment.py",
+      "git_blob_sha1": "07c1a100d755a09dbcf4847db24901ea28e38740",
+      "sha256": "e0dc8ab0edd54b8265201b90fbce98bf5a2882f512cbb23298952bc65f76f93e",
+      "size_bytes": 9218,
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/9425fae095ebab48c79df9fb67734fa32d4e96c0/antrag_512/experiment.py",
+      "evidence": [
+        {
+          "start_line": 17,
+          "end_line": 17,
+          "claim": "The polynomial degree is explicitly 512.",
+          "snippet": "N = 512"
+        },
+        {
+          "start_line": 45,
+          "end_line": 52,
+          "claim": "The numerical wrappers create native NumPy float64 arrays and pass their data through ctypes double pointers.",
+          "snippet": "dtype=np.float64"
+        },
+        {
+          "start_line": 56,
+          "end_line": 58,
+          "claim": "Integer input is cast to signed int8, while floating input is cast to native float64 before viewing bytes.",
+          "snippet": "dtype=np.int8"
+        },
+        {
+          "start_line": 56,
+          "end_line": 58,
+          "claim": "The little bitorder argument controls bit order within bytes; it does not select the byte order of the native float64 dtype.",
+          "snippet": "bitorder=\"little\""
+        },
+        {
+          "start_line": 64,
+          "end_line": 65,
+          "claim": "A raw floating word view uses native uint64 rather than an explicitly endian-qualified dtype.",
+          "snippet": "view(np.uint64)"
+        }
+      ]
+    },
+    {
+      "path": "antrag_512/channel_models.py",
+      "git_blob_sha1": "ef2248382624e61b31115f0b9c8df54c9258a055",
+      "sha256": "29378ae62550e69f89f776a5c5f58c0ca67e7cd9d45c84fe6f38ccd2793b01ea",
+      "size_bytes": 10250,
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/9425fae095ebab48c79df9fb67734fa32d4e96c0/antrag_512/channel_models.py",
+      "evidence": [
+        {
+          "start_line": 10,
+          "end_line": 16,
+          "claim": "The serializer contract has degree 512, four integer arrays and fourteen arrays with eight-byte floating/word elements.",
+          "snippet": "TOTAL_BYTES = INTEGER_BYTES + 14 * N * 8"
+        },
+        {
+          "start_line": 37,
+          "end_line": 39,
+          "claim": "The integer representation is a contiguous signed int8 array of shape (4,512).",
+          "snippet": "dtype=np.int8"
+        },
+        {
+          "start_line": 40,
+          "end_line": 42,
+          "claim": "The cache representation must have shape (14,512).",
+          "snippet": "if x.shape != (14, N):"
+        },
+        {
+          "start_line": 43,
+          "end_line": 44,
+          "claim": "The raw-word serialization branch explicitly selects little-endian unsigned 64-bit words.",
+          "snippet": "dtype=\"<u8\""
+        },
+        {
+          "start_line": 45,
+          "end_line": 46,
+          "claim": "The numerical floating serialization branch explicitly selects little-endian float64.",
+          "snippet": "dtype=\"<f8\""
+        },
+        {
+          "start_line": 47,
+          "end_line": 48,
+          "claim": "The serializer concatenates flattened array bytes without inserting compiler ABI padding.",
+          "snippet": "assert raw.shape == (TOTAL_BYTES,)"
+        },
+        {
+          "start_line": 57,
+          "end_line": 58,
+          "claim": "The floating-word deserialization view is also explicitly little endian.",
+          "snippet": ".view(\"<u8\").reshape(14, N)"
+        },
+        {
+          "start_line": 201,
+          "end_line": 201,
+          "claim": "A later diagnostic reinterprets words using native float64, so the selected file is not uniformly endian-qualified.",
+          "snippet": ".view(np.float64)"
+        }
+      ]
+    },
+    {
+      "path": "antrag_512/key_generation/generate.py",
+      "git_blob_sha1": "65b0bfb038030cd88d36ccad6b82e59ffc8ab909",
+      "sha256": "9bb1630739bd7865c992019f3251ff0d07b03f214dbbecfefbfdadfa915c149a",
+      "size_bytes": 6816,
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/9425fae095ebab48c79df9fb67734fa32d4e96c0/antrag_512/key_generation/generate.py",
+      "evidence": [
+        {
+          "start_line": 23,
+          "end_line": 24,
+          "claim": "The adapter interface uses ctypes signed 8-bit integer and C double element pointers.",
+          "snippet": "ct.POINTER(ct.c_int8), ct.POINTER(ct.c_double)"
+        },
+        {
+          "start_line": 64,
+          "end_line": 64,
+          "claim": "Generated coefficient arrays are allocated as signed int8 with per-key shape (4,512).",
+          "snippet": "coeff=np.empty((args.keys,4,512),dtype=np.int8)"
+        },
+        {
+          "start_line": 65,
+          "end_line": 65,
+          "claim": "Generated cache arrays are allocated as native float64 with per-key shape (14,512).",
+          "snippet": "cache=np.empty((args.keys,14,512),dtype=np.float64)"
+        },
+        {
+          "start_line": 106,
+          "end_line": 108,
+          "claim": "The generated dataset is an NPZ archive of named arrays, not an unqualified raw C object image.",
+          "snippet": "np.savez_compressed"
+        }
+      ]
+    },
+    {
+      "path": "antrag_512/key_generation/adapter.c",
+      "git_blob_sha1": "a1891ece7092da0479e3ea2ee60c715529899c9e",
+      "sha256": "0df1e3586f0eb733e74e66120ea292649c174e36f1610a18d12dd0439618a998",
+      "size_bytes": 1877,
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/9425fae095ebab48c79df9fb67734fa32d4e96c0/antrag_512/key_generation/adapter.c",
+      "evidence": [
+        {
+          "start_line": 12,
+          "end_line": 16,
+          "claim": "The adapter output API declares coefficient elements as int8_t and cache elements as double. Function array parameters adjust to pointers; these declarations do not establish the private-key struct layout.",
+          "snippet": "int8_t coefficients[4 * ANTRAG_D],"
+        },
+        {
+          "start_line": 12,
+          "end_line": 16,
+          "claim": "The cache output element type is native C double.",
+          "snippet": "double cache[14 * ANTRAG_D],"
+        },
+        {
+          "start_line": 52,
+          "end_line": 54,
+          "claim": "The adapter exposes type size and parameter queries, which are separate from the generated array dataset format.",
+          "snippet": "sizeof(secret_key)"
+        }
+      ]
+    }
+  ],
+  "requirements": {
+    "n": 512,
+    "integer_dtype": "int8",
+    "integer_bits": 8,
+    "integer_signed": true,
+    "floating_dtype": "float64",
+    "floating_bits": 64,
+    "integer_field_count": 4,
+    "floating_field_count": 14,
+    "coefficients_per_polynomial": 512,
+    "computation_byte_order": "native",
+    "serialized_byte_order": "profile_specific",
+    "byte_order_profiles": {
+      "experiment_encode_bits": {
+        "source": "antrag_512/experiment.py",
+        "integer_dtype": "int8",
+        "floating_dtype": "float64",
+        "raw_word_dtype": "uint64",
+        "floating_byte_order": "native",
+        "bit_order_within_byte": "little"
+      },
+      "full_key_channel_serialization": {
+        "source": "antrag_512/channel_models.py",
+        "integer_dtype": "int8",
+        "floating_dtype": "<f8",
+        "raw_word_dtype": "<u8",
+        "floating_byte_order": "little",
+        "integer_shape": [
+          4,
+          512
+        ],
+        "floating_shape": [
+          14,
+          512
+        ],
+        "array_order": "C-contiguous",
+        "padding_policy": "Concatenated array bytes; no ABI padding is inserted."
+      },
+      "generated_npz_arrays": {
+        "source": "antrag_512/key_generation/generate.py",
+        "integer_dtype": "int8",
+        "floating_dtype": "float64",
+        "floating_byte_order_at_array_creation": "native",
+        "integer_shape_per_key": [
+          4,
+          512
+        ],
+        "floating_shape_per_key": [
+          14,
+          512
+        ],
+        "container": "numpy.savez_compressed named arrays",
+        "existing_archive_dtype_headers_inspected": false
+      }
+    },
+    "requested_public_fixture_profiles": [
+      "NumPy int8 native bytes",
+      "NumPy float64 native bytes",
+      "NumPy <f8 bytes",
+      "NumPy uint64 native word view",
+      "NumPy <u8 word view"
+    ]
+  },
+  "conclusions": [
+    "The selected simulation code uses signed 8-bit coefficients and 64-bit floating arrays of degree 512.",
+    "Native computation and explicit little-endian full-key channel serialization are different contracts. Equality on a little-endian host does not prove portability to a different byte order.",
+    "The channel serializer omits ABI padding; correspondence with the compiled object's aggregate representation must be checked independently.",
+    "The generation adapter populates separate experiment output arrays. The NPZ container should not itself be described as a raw memory image of the original private-key object."
+  ],
+  "limitations": [
+    "Only the four listed source files and the identified representation expressions were reviewed; no claim is made that all simulation or recovery paths were audited.",
+    "No source program was imported or executed, and no generated key dataset was read.",
+    "The byte-order headers of existing NPZ files were not inspected; the generation source establishes native array creation, not a separately verified archive instance.",
+    "The explicit little-endian channel serializer coexists with native uint64/float64 views, including a diagnostic native float64 view in channel_models.py. Cross-endian portability is not established.",
+    "bitorder='little' in NumPy packbits/unpackbits concerns bit ordering within bytes and must not be used as evidence of floating byte ordering.",
+    "Finite public scalar fixture comparisons validate those examples and the stated environment; they do not prove all floating encodings or physical memory acquisition."
+  ]
+}
