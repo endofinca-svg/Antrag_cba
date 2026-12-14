@@ -1,0 +1,19 @@
+gcc -Wall -Wextra -march=native -O3   -c -o main.o main.c
+gcc -Wall -Wextra -march=native -O3   -c -o benchmarks.o benchmarks.c
+gcc -Wall -Wextra -march=native -O3   -c -o codec.o codec.c
+gcc -Wall -Wextra -march=native -O3   -c -o common.o common.c
+gcc -Wall -Wextra -march=native -O3   -c -o cpucycles.o cpucycles.c
+gcc -Wall -Wextra -march=native -O3   -c -o falcon_keygen.o falcon_keygen.c
+gcc -Wall -Wextra -march=native -O3   -c -o fft.o fft.c
+gcc -Wall -Wextra -march=native -O3   -c -o fips202.o fips202.c
+gcc -Wall -Wextra -march=native -O3   -c -o fpr.o fpr.c
+gcc -Wall -Wextra -march=native -O3   -c -o keygen.o keygen.c
+gcc -Wall -Wextra -march=native -O3   -c -o normaldist.o normaldist.c
+gcc -Wall -Wextra -march=native -O3   -c -o poly.o poly.c
+gcc -Wall -Wextra -march=native -O3   -c -o randombytes.o randombytes.c
+gcc -Wall -Wextra -march=native -O3   -c -o rng.o rng.c
+gcc -Wall -Wextra -march=native -O3   -c -o samplerZ.o samplerZ.c
+gcc -Wall -Wextra -march=native -O3   -c -o shake.o shake.c
+gcc -Wall -Wextra -march=native -O3   -c -o sign.o sign.c
+gcc -Wall -Wextra -march=native -O3   -c -o vrfy.o vrfy.c
+gcc   main.o benchmarks.o codec.o common.o cpucycles.o falcon_keygen.o fft.o fips202.o fpr.o keygen.o normaldist.o poly.o randombytes.o rng.o samplerZ.o shake.o sign.o vrfy.o  -lm -o main

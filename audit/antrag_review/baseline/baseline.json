@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "started_at_utc": "2026-12-14T12:44:33.254900+00:00",
+  "source_directory": "/workspace/scratch/59506564e9f2/Antrag_cba/audit/antrag",
+  "manifest": "/workspace/scratch/59506564e9f2/Antrag_cba/audit/antrag_review/SOURCE.json",
+  "invocation": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "audit/antrag_review/run_baseline.py",
+    "--output",
+    "audit/antrag_review/baseline"
+  ],
+  "runner_sha256": "70aaa8d2eb8bf6d0d771c32ff77a9e46d2bde921ae165a37fa50f684d02c26a0",
+  "purpose": "Unmodified upstream build and normal signing/verification baseline; no runtime memory or key extraction.",
+  "errors": [],
+  "manifest_sha256": "558b037dee2fcfa0b3c3e035a0c3a5bb80d3e5ee97e10d6e34a2ddcceac1a83e",
+  "source_identity": {
+    "schema_version": 1,
+    "repository": "https://github.com/mti/antrag",
+    "commit": "aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8",
+    "source_directory": "audit/antrag",
+    "source_tree": "d8bd1c371089eff2b9689bfc3346bbd584d4a290",
+    "copied_from_repository": "https://github.com/endofinca-svg/Antrag_cba",
+    "copied_from_commit": "f4d55b7e0113e822c8e4fefb9b7844b9fa36ffd4",
+    "copied_from_path": "antrag_512/key_generation/source",
+    "file_count": 34,
+    "comparison": "Every Git blob compared with the pinned upstream tree; no missing, extra, or modified source files."
+  },
+  "source_test_counts": {
+    "SIGNVERIF_TESTS": 10000,
+    "KEYGEN_TESTS": 1000
+  },
+  "temporary_copy_matches_manifest": true,
+  "build": {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/tmp/antrag-baseline-5cbij192/source",
+    "started_at_utc": "2026-12-14T12:44:33.274338+00:00",
+    "timeout_seconds": 120,
+    "log": "build.log",
+    "timed_out": false,
+    "exit_code": 0,
+    "elapsed_seconds": 9.152904,
+    "finished_at_utc": "2026-12-14T12:44:42.427348+00:00",
+    "log_sha256": "6ebf70592461d1d7cf4fde41efc2c0f95d9137d34ae7fde68f3aea46cd7b6c03"
+  },
+  "executable": {
+    "name": "main",
+    "sha256": "71268d14e0c5e42ddeb6f40a4177a9954554cdba2c71bf2a4ca3d8a5d1410242",
+    "size_bytes": 248536
+  },
+  "run": {
+    "argv": [
+      "./main"
+    ],
+    "cwd": "/tmp/antrag-baseline-5cbij192/source",
+    "started_at_utc": "2026-12-14T12:44:42.428497+00:00",
+    "timeout_seconds": 600,
+    "log": "run.log",
+    "timed_out": false,
+    "exit_code": 0,
+    "elapsed_seconds": 13.181166,
+    "finished_at_utc": "2026-12-14T12:44:55.609893+00:00",
+    "log_sha256": "4b0c194f2348cf56fbb21b51b8fe4699a087a408832fc11e2efbf4f58dac3ea7"
+  },
+  "signature_check": {
+    "passed": true,
+    "expected_signatures": 10000,
+    "observations": [
+      {
+        "verified": 10000,
+        "attempted": 10000,
+        "label": "ok"
+      }
+    ],
+    "error_marker_present": false,
+    "correctness_keys": 1,
+    "scope": "The correctness loop signs repeatedly with one freshly generated key pair. Later key-generation benchmarks are not per-key signature correctness trials."
+  },
+  "build_source_unchanged": true,
+  "original_source_unchanged": true,
+  "finished_at_utc": "2026-12-14T12:44:55.624678+00:00",
+  "artifacts": {
+    "build.log": {
+      "sha256": "6ebf70592461d1d7cf4fde41efc2c0f95d9137d34ae7fde68f3aea46cd7b6c03",
+      "size_bytes": 1318
+    },
+    "build_source_after.json": {
+      "sha256": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25",
+      "size_bytes": 9410
+    },
+    "environment.json": {
+      "sha256": "167b702408fcc9189bc2229f054a414de87bab2a137767bb468e7d6b5e6bd267",
+      "size_bytes": 3624
+    },
+    "run.log": {
+      "sha256": "4b0c194f2348cf56fbb21b51b8fe4699a087a408832fc11e2efbf4f58dac3ea7",
+      "size_bytes": 1053
+    },
+    "source_after.json": {
+      "sha256": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25",
+      "size_bytes": 9410
+    },
+    "source_before.json": {
+      "sha256": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25",
+      "size_bytes": 9410
+    }
+  }
+}

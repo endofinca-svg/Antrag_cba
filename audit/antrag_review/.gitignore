@@ -1,0 +1,3 @@
+# Default output for local baseline reruns; committed evidence lives in baseline/.
+/results/
+__pycache__/

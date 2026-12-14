@@ -1,0 +1,28 @@
+Hello world, signature is Antrag-512
+
+* Generate initial key pair.
+  ...done.
+
+* Test correctness of the scheme.
+  10000/10000 correct signatures. (ok).
+
+* Test keygen repetitions (alpha=1.15, xi=0.333, tests=1000).
+
+                       min  lowq  med.  uppq   max  avg.
+----------------------------------------------------------
+keygen_fg repetitions    1     1     2     3    14  2.67
+keygen repetitions       1     1     2     4    18  2.95
+----------------------------------------------------------
+
+* Benchmarking the scheme.
+
+                       min  lowq  med.  uppq   max  avg.
+----------------------------------------------------------
+keygen Mcycles        10.9  11.5  11.9  12.5  22.5  12.4
+keygen speed (ms)      4.2   4.4   4.6   4.8   8.7   4.8
+sign   kcycles         316   327   332   393 25282   413
+sign   speed (us)      122   126   128   152  9740   159
+verif  kcycles          24    24    24    24  2940    27
+verif  speed (us)        9     9     9    10  1135    10
+----------------------------------------------------------
+
