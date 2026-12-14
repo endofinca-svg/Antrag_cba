@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-14T14:24:36.988548+00:00",
+  "checker_sha256": "867fd463f0beea6f233ecd3bd5d618d5b4d7fca6c8fe9113299522b5b8bee56e",
+  "status": "passed",
+  "scope": "Saved evidence identity and public-transcript parser checks; no cryptographic rerun.",
+  "errors": [],
+  "controls": [
+    {
+      "name": "missing_after_sign_event",
+      "rejected": true,
+      "reason": "wrong total record count"
+    },
+    {
+      "name": "missing_integer_group",
+      "rejected": true,
+      "reason": "case 1, call 1, after_sign versus before_sign: wrong fields"
+    },
+    {
+      "name": "failed_relation_with_success_summary",
+      "rejected": true,
+      "reason": "case 1, call 1, after_sign checks: not all booleans true"
+    },
+    {
+      "name": "changed_integer_group_with_success_summary",
+      "rejected": true,
+      "reason": "case 1, call 1, after_sign versus before_sign: not all booleans true"
+    },
+    {
+      "name": "failed_verification_with_success_summary",
+      "rejected": true,
+      "reason": "case 1, call 1, after_verify: verification failed"
+    },
+    {
+      "name": "events_in_wrong_order",
+      "rejected": true,
+      "reason": "case 1, call 1, before_sign: wrong event"
+    },
+    {
+      "name": "numeric_one_instead_of_boolean",
+      "rejected": true,
+      "reason": "case 1, call 1, after_sign checks: not all booleans true"
+    },
+    {
+      "name": "nonfinite_json_value",
+      "rejected": true,
+      "reason": "case 1, call 1, after_sign checks: not all booleans true"
+    },
+    {
+      "name": "incorrect_summary_count",
+      "rejected": true,
+      "reason": "summary differs from complete successful execution"
+    },
+    {
+      "name": "repeated_key_flag",
+      "rejected": true,
+      "reason": "case 1, call 0, generated: key repetition"
+    },
+    {
+      "name": "altered_predeclared_tolerance",
+      "rejected": true,
+      "reason": "configuration differs from protocol"
+    },
+    {
+      "name": "duplicate_json_member",
+      "rejected": true,
+      "reason": "duplicate JSON object member"
+    },
+    {
+      "name": "unexpected_output_field",
+      "rejected": true,
+      "reason": "case 1, call 1, after_sign: wrong state fields"
+    }
+  ],
+  "artifact_identity": {
+    "build_source_after.json": {
+      "sha256": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25",
+      "size_bytes": 9410
+    },
+    "checks.json": {
+      "sha256": "2efa2cdb0c0b44ad6ea7a5114af6ae96c75ab4b644d81b13b4f69555cbbf0e4a",
+      "size_bytes": 7279
+    },
+    "cohort.jsonl": {
+      "sha256": "f0c33ee05316dde96579d7e255777e37f527c4f5b2d6e4651177474fbe1babbe",
+      "size_bytes": 46302
+    },
+    "environment.json": {
+      "sha256": "ef78db6439bd6bfcc1b61924ce268bce2ba29fb397e8ad7b913533490df41be3",
+      "size_bytes": 3666
+    },
+    "object_identity.json": {
+      "sha256": "6413a2807c87bd46069ae7aa04e5617ddd99c9bcf74ceec9d3e5c0d17113c3b1",
+      "size_bytes": 5434
+    },
+    "observer_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    "observer_link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    "original_build.log": {
+      "sha256": "6ebf70592461d1d7cf4fde41efc2c0f95d9137d34ae7fde68f3aea46cd7b6c03",
+      "size_bytes": 1318
+    },
+    "pilot.jsonl": {
+      "sha256": "17da137ec50e7026bc830dec43e08707993d97b48ece4efc93db37488ff7942c",
+      "size_bytes": 2125
+    },
+    "source_integrity.json": {
+      "sha256": "9261e2c25d6590852a098109bf839e53c5c15c062488cc5968f129aa566536f6",
+      "size_bytes": 28341
+    }
+  },
+  "input_identity": {
+    "SOURCE.json": "558b037dee2fcfa0b3c3e035a0c3a5bb80d3e5ee97e10d6e34a2ddcceac1a83e",
+    "lifecycle_protocol.json": "3c92ae08bd57324b797443229aedfe5a6eba48b6cd9d31c0d35cbbc705e9559b",
+    "lifecycle_probe.c": "299763462573000490f3e3fb62cf98bac00ef9f0e7a40e313b3235c36c91117b",
+    "run_lifecycle.py": "b1f776bba4e59b5456ec391bbe09bc3499c13a64faea83cbbc7d3dc813292530",
+    "run_baseline.py": "70aaa8d2eb8bf6d0d771c32ff77a9e46d2bde921ae165a37fa50f684d02c26a0",
+    "run_representation.py": "82cc151cefe644f0fdeea24d51232b7f2c0c624303179fe204c5dcb26ebf8efa"
+  },
+  "runs": {
+    "pilot": {
+      "passed": true,
+      "keys": 1,
+      "signatures_per_key": 1,
+      "signatures_verified": 1,
+      "state_records": 4,
+      "relation_checks_per_state": 9,
+      "relation_boolean_results": 36,
+      "generated_comparison_group_results": 15,
+      "before_sign_comparison_group_results": 10,
+      "within_process_key_non_repetition": true,
+      "scope": "Boolean consistency and boundary fingerprint equality; no acquisition or recovery experiment."
+    },
+    "cohort": {
+      "passed": true,
+      "keys": 10,
+      "signatures_per_key": 3,
+      "signatures_verified": 30,
+      "state_records": 100,
+      "relation_checks_per_state": 9,
+      "relation_boolean_results": 900,
+      "generated_comparison_group_results": 450,
+      "before_sign_comparison_group_results": 300,
+      "within_process_key_non_repetition": true,
+      "scope": "Boolean consistency and boundary fingerprint equality; no acquisition or recovery experiment."
+    }
+  }
+}

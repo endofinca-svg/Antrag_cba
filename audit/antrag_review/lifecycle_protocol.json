@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "stage": 4,
+  "reference_commit": "8c2f9eee9d4ce92ca979e7f996342b9a86cfd467",
+  "degree": 512,
+  "runs": [
+    {"name": "pilot", "keys": 1, "signatures_per_key": 1},
+    {"name": "cohort", "keys": 10, "signatures_per_key": 3}
+  ],
+  "relation_tolerance": {"absolute": 1e-10, "relative": 1e-11},
+  "comparison_rule": "abs(actual-expected) <= absolute + relative * max(abs(actual), abs(expected))",
+  "basis_and_public_fft_rule": "All finite; exact double equality after recomputation with the pinned FFT implementation.",
+  "boundary_state_rule": "Internal SHAKE256-256 fingerprints per field; report only group equality booleans, not fingerprints.",
+  "rng_policy": "Call the unchanged upstream seed_rng once per process; generate successive complete test keys with its continuing PRNG state. Check within-process non-repetition using internal integer-key fingerprints. No claim of independently sourced system entropy or proven statistical independence.",
+  "build_policy": "Build the complete unmodified upstream program with its Makefile. Compile only the additional observation driver, then link it with those same original object files except main.o. No LTO or altered upstream flags.",
+  "execution_order": "Validate the pilot transcript before starting the cohort. Preserve failure evidence and stop on any failed gate. Do not tune tolerances after seeing results.",
+  "logging_policy": "Only public configuration, case/call indexes, lifecycle events, booleans, and counts. No key values, key fingerprints, addresses, offsets, or process-memory output.",
+  "scope": "Functional lifecycle and internal-consistency checking of self-generated test keys, combined with a separately scoped review of the original optimized build.",
+  "not_established": [
+    "Physical DRAM residence or remanence",
+    "Acquisition or identification of noisy unknown memory",
+    "Continuous state invariance from boundary observations alone",
+    "Behavior of other compiler configurations or platforms",
+    "Key recovery or physical acquisition success probabilities"
+  ]
+}

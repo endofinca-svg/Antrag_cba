@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "files": {
+    "build_source_after.json": {
+      "sha256": "c56b727f8a6fa20c755e26ec420128c9e184ecc47cb8a39ca95300d0ea81bf25",
+      "size_bytes": 9410
+    },
+    "checks.json": {
+      "sha256": "2efa2cdb0c0b44ad6ea7a5114af6ae96c75ab4b644d81b13b4f69555cbbf0e4a",
+      "size_bytes": 7279
+    },
+    "cohort.jsonl": {
+      "sha256": "f0c33ee05316dde96579d7e255777e37f527c4f5b2d6e4651177474fbe1babbe",
+      "size_bytes": 46302
+    },
+    "environment.json": {
+      "sha256": "ef78db6439bd6bfcc1b61924ce268bce2ba29fb397e8ad7b913533490df41be3",
+      "size_bytes": 3666
+    },
+    "object_identity.json": {
+      "sha256": "6413a2807c87bd46069ae7aa04e5617ddd99c9bcf74ceec9d3e5c0d17113c3b1",
+      "size_bytes": 5434
+    },
+    "observer_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    "observer_link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    "original_build.log": {
+      "sha256": "6ebf70592461d1d7cf4fde41efc2c0f95d9137d34ae7fde68f3aea46cd7b6c03",
+      "size_bytes": 1318
+    },
+    "pilot.jsonl": {
+      "sha256": "17da137ec50e7026bc830dec43e08707993d97b48ece4efc93db37488ff7942c",
+      "size_bytes": 2125
+    },
+    "source_integrity.json": {
+      "sha256": "9261e2c25d6590852a098109bf839e53c5c15c062488cc5968f129aa566536f6",
+      "size_bytes": 28341
+    }
+  }
+}

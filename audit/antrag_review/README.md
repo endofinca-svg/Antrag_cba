@@ -1,4 +1,4 @@
-# Antrag-512：步骤 0、1、2、3 验收记录
+# Antrag-512：步骤 0–4 验收记录
 
 本轮将 `audit/antrag` 从孤立的 gitlink 改为主仓库直接跟踪的完整源码快照，并为该快照建立原始构建、正常签名验签和静态源码审计记录。
 
@@ -10,12 +10,29 @@
 | 1：未插桩原始程序基线 | 通过 | [`baseline/baseline.json`](baseline/baseline.json)、[`build.log`](baseline/build.log)、[`run.log`](baseline/run.log) |
 | 2：源码结构与生命周期 | 静态审计完成 | [`source_review.md`](source_review.md) |
 | 3：编译环境下的类型与存储表示 | 通过 | [`representation_report.md`](representation_report.md)、[`representation/checks.json`](representation/checks.json) |
+| 4：正常签名生命周期与状态一致性 | 观察构建检查通过；原始优化构建限定范围静态审阅完成 | [`lifecycle_report.md`](lifecycle_report.md)、[`lifecycle/checks.json`](lifecycle/checks.json)、[`lifecycle_original_review.md`](lifecycle_original_review.md) |
+
+## 阶段 4 的最新结果
+
+预检完成 1 次完整生成、1 次签名验签。正式检查完成 10 次完整生成、每把 3 次签名，30 次验签通过；100 个生命周期事件的 900 个内部一致性布尔结果全部通过，相对生成完成状态的 450 项五组比较及相对签名前的 300 项五组比较均未检出改变。10 次生成在本进程内未检出重复；原版 PRNG 使用时钟初始化，本阶段没有证明样本严格统计独立。
+
+观察驱动链接同次原始构建的 17 个目标文件，排除 `main.o`；18 个原始目标文件全部保持不变。原版重建二进制与阶段 1 基线身份相同，本轮没有重新运行原版 10,000 次正确性循环。另行完成原始源码和机器码的静态读写路径审阅，并通过 13 项公开日志验收负对照。
+
+原始进程逐时刻动态状态、物理 DRAM 驻留及断电读回仍未测量。详细方法、范围与缺口见 [`lifecycle_report.md`](lifecycle_report.md)。新增复现入口：
+
+```bash
+python audit/antrag_review/run_lifecycle.py
+```
+
+它使用独立的默认输出目录 `lifecycle_results/`，拒绝覆盖旧结果。仅复核已保存结果可运行 `python audit/antrag_review/check_lifecycle_evidence.py`，该命令不会生成密钥或签名。
+
+## 阶段 0–3 的既有记录
 
 阶段 3 的实际结果为：私钥类型大小 59,392 字节，整数成员共 2,048 字节，浮点成员共 57,344 字节，总填充为 0；87 项类型与公开固定标量编码检查通过。当前环境中的原生 NumPy 编码与所查小端序列化约定相符，详细范围见阶段 3 报告。复跑入口为 `python audit/antrag_review/run_representation.py`，默认结果存入独立的 `representation_results/`。
 
 源码来自 [`mti/antrag`](https://github.com/mti/antrag/tree/aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8)，固定提交为 `aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8`。本轮复用了项目中 `antrag_512/key_generation/source` 已保存的同一份完整源码，并重新与上游的全部 34 个 Git blob 比对；没有改动这些源文件。来源目录、提交、Git tree、逐文件 Git blob SHA 与 SHA-256 均保存在版本清单中。
 
-## 本次实际运行
+## 阶段 1 既有基线运行
 
 运行日期为 2026-12-14；日志时间使用 UTC。本次环境为 Linux x86_64、GCC 14.2.0、GNU Make 4.4.1、glibc 2.41；CPU 与构建环境变量见 [`environment.json`](baseline/environment.json)。
 

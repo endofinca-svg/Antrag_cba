@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "stage": 4,
+  "status": "passed",
+  "errors": [],
+  "started_at_utc": "2026-12-14T14:22:27.515954+00:00",
+  "invocation": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "audit/antrag_review/run_lifecycle.py",
+    "--output",
+    "audit/antrag_review/lifecycle"
+  ],
+  "runs": {
+    "pilot": {
+      "execution": {
+        "argv": [
+          "./lifecycle_probe",
+          "--keys",
+          "1",
+          "--signatures",
+          "1"
+        ],
+        "cwd": "/tmp/antrag-lifecycle-c4tig83r/source",
+        "started_at_utc": "2026-12-14T14:22:37.478512+00:00",
+        "timeout_seconds": 120,
+        "log": "pilot.jsonl",
+        "timed_out": false,
+        "exit_code": 0,
+        "elapsed_seconds": 0.015754,
+        "finished_at_utc": "2026-12-14T14:22:37.494295+00:00",
+        "log_sha256": "17da137ec50e7026bc830dec43e08707993d97b48ece4efc93db37488ff7942c"
+      },
+      "validation": {
+        "passed": true,
+        "keys": 1,
+        "signatures_per_key": 1,
+        "signatures_verified": 1,
+        "state_records": 4,
+        "relation_checks_per_state": 9,
+        "relation_boolean_results": 36,
+        "generated_comparison_group_results": 15,
+        "before_sign_comparison_group_results": 10,
+        "within_process_key_non_repetition": true,
+        "scope": "Boolean consistency and boundary fingerprint equality; no acquisition or recovery experiment."
+      }
+    },
+    "cohort": {
+      "execution": {
+        "argv": [
+          "./lifecycle_probe",
+          "--keys",
+          "10",
+          "--signatures",
+          "3"
+        ],
+        "cwd": "/tmp/antrag-lifecycle-c4tig83r/source",
+        "started_at_utc": "2026-12-14T14:22:37.494958+00:00",
+        "timeout_seconds": 120,
+        "log": "cohort.jsonl",
+        "timed_out": false,
+        "exit_code": 0,
+        "elapsed_seconds": 0.164534,
+        "finished_at_utc": "2026-12-14T14:22:37.659522+00:00",
+        "log_sha256": "f0c33ee05316dde96579d7e255777e37f527c4f5b2d6e4651177474fbe1babbe"
+      },
+      "validation": {
+        "passed": true,
+        "keys": 10,
+        "signatures_per_key": 3,
+        "signatures_verified": 30,
+        "state_records": 100,
+        "relation_checks_per_state": 9,
+        "relation_boolean_results": 900,
+        "generated_comparison_group_results": 450,
+        "before_sign_comparison_group_results": 300,
+        "within_process_key_non_repetition": true,
+        "scope": "Boolean consistency and boundary fingerprint equality; no acquisition or recovery experiment."
+      }
+    }
+  },
+  "original_program_executed_this_run": false,
+  "scope": "Observed self-generated-key lifecycle checks; original-build review is documented separately.",
+  "reference_commit": "8c2f9eee9d4ce92ca979e7f996342b9a86cfd467",
+  "input_sha256": {
+    "SOURCE.json": "558b037dee2fcfa0b3c3e035a0c3a5bb80d3e5ee97e10d6e34a2ddcceac1a83e",
+    "lifecycle_protocol.json": "3c92ae08bd57324b797443229aedfe5a6eba48b6cd9d31c0d35cbbc705e9559b",
+    "lifecycle_probe.c": "299763462573000490f3e3fb62cf98bac00ef9f0e7a40e313b3235c36c91117b",
+    "run_lifecycle.py": "b1f776bba4e59b5456ec391bbe09bc3499c13a64faea83cbbc7d3dc813292530",
+    "run_baseline.py": "70aaa8d2eb8bf6d0d771c32ff77a9e46d2bde921ae165a37fa50f684d02c26a0",
+    "run_representation.py": "82cc151cefe644f0fdeea24d51232b7f2c0c624303179fe204c5dcb26ebf8efa"
+  },
+  "upstream_commit": "aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8",
+  "baseline_environment_comparison": {
+    "all_compared_items_equal": true,
+    "checks": {
+      "system": true,
+      "machine": true,
+      "libc": true,
+      "gcc_version": true,
+      "gcc_target": true,
+      "cpu_model": true,
+      "cpu_features_for_march_native": true
+    },
+    "note": "An environment difference is reported separately; representation results apply to the recorded current environment."
+  },
+  "build_configuration": {
+    "compiler": [
+      "gcc"
+    ],
+    "cflags": [
+      "-Wall",
+      "-Wextra",
+      "-march=native",
+      "-O3"
+    ],
+    "ldflags": [],
+    "libraries": [
+      "-lm"
+    ],
+    "observation_change": "new driver, same original object files except main.o"
+  },
+  "original_build": {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/tmp/antrag-lifecycle-c4tig83r/source",
+    "started_at_utc": "2026-12-14T14:22:27.539667+00:00",
+    "timeout_seconds": 120,
+    "log": "original_build.log",
+    "timed_out": false,
+    "exit_code": 0,
+    "elapsed_seconds": 9.353943,
+    "finished_at_utc": "2026-12-14T14:22:36.893733+00:00",
+    "log_sha256": "6ebf70592461d1d7cf4fde41efc2c0f95d9137d34ae7fde68f3aea46cd7b6c03"
+  },
+  "original_executable": {
+    "sha256": "71268d14e0c5e42ddeb6f40a4177a9954554cdba2c71bf2a4ca3d8a5d1410242",
+    "size_bytes": 248536
+  },
+  "original_binary_identical_to_baseline": true,
+  "original_functional_baseline": {
+    "method": "reuse of previously executed, byte-identical binary baseline",
+    "baseline_sha256": "fb18efc95317e52234870f9d6b3cc3638785b1ee185a50fa584a060f803a3ce1",
+    "original_run_log_sha256": "4b0c194f2348cf56fbb21b51b8fe4699a087a408832fc11e2efbf4f58dac3ea7",
+    "passed": true
+  },
+  "observer_compile": {
+    "argv": [
+      "gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=native",
+      "-O3",
+      "-I",
+      "/tmp/antrag-lifecycle-c4tig83r/source",
+      "-c",
+      "/workspace/scratch/59506564e9f2/Antrag_cba/audit/antrag_review/lifecycle_probe.c",
+      "-o",
+      "lifecycle_probe.o"
+    ],
+    "cwd": "/tmp/antrag-lifecycle-c4tig83r/source",
+    "started_at_utc": "2026-12-14T14:22:36.895684+00:00",
+    "timeout_seconds": 120,
+    "log": "observer_compile.log",
+    "timed_out": false,
+    "exit_code": 0,
+    "elapsed_seconds": 0.516164,
+    "finished_at_utc": "2026-12-14T14:22:37.411877+00:00",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "observer_link": {
+    "argv": [
+      "gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=native",
+      "-O3",
+      "lifecycle_probe.o",
+      "benchmarks.o",
+      "codec.o",
+      "common.o",
+      "cpucycles.o",
+      "falcon_keygen.o",
+      "fft.o",
+      "fips202.o",
+      "fpr.o",
+      "keygen.o",
+      "normaldist.o",
+      "poly.o",
+      "randombytes.o",
+      "rng.o",
+      "samplerZ.o",
+      "shake.o",
+      "sign.o",
+      "vrfy.o",
+      "-lm",
+      "-o",
+      "lifecycle_probe"
+    ],
+    "cwd": "/tmp/antrag-lifecycle-c4tig83r/source",
+    "started_at_utc": "2026-12-14T14:22:37.412003+00:00",
+    "timeout_seconds": 120,
+    "log": "observer_link.log",
+    "timed_out": false,
+    "exit_code": 0,
+    "elapsed_seconds": 0.065147,
+    "finished_at_utc": "2026-12-14T14:22:37.477309+00:00",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "observer_executable": {
+    "sha256": "89ea362a153b119686b26e98ad5e493b06827dc320b634ea1c7a43c6180c6401",
+    "size_bytes": 257224
+  },
+  "source_integrity_passed": true,
+  "finished_at_utc": "2026-12-14T14:22:37.669344+00:00",
+  "not_established": [
+    "physical DRAM residence/remanence/readback",
+    "continuous invariance from boundary observations alone",
+    "statistical independence of generated keys",
+    "exact equality without a fingerprint-collision assumption"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "all_original_objects_before": {
+    "benchmarks.o": {
+      "sha256": "f241416c9554935611216924dc80afd18bf2f8314646bf05d4f7ef54416df997",
+      "size_bytes": 6176
+    },
+    "codec.o": {
+      "sha256": "c1b19f42bc5357b0234630df264ece80685d5ee16b10cc1af3cf328ecd8d7d6b",
+      "size_bytes": 7544
+    },
+    "common.o": {
+      "sha256": "ab77e24fbcb32f4a3257f07bebc50da267b28ab56804240f37ff3f3f90c4776a",
+      "size_bytes": 3352
+    },
+    "cpucycles.o": {
+      "sha256": "7586eb7a98d05e43f87da35e9554f8ba566837ddbbb55a135e00f34b18044506",
+      "size_bytes": 1096
+    },
+    "falcon_keygen.o": {
+      "sha256": "3876bfd6f32b01c94ea757a8bb7aa64b265de413878374a1359c422e14cd02ac",
+      "size_bytes": 121848
+    },
+    "fft.o": {
+      "sha256": "4cbebb00109817e5892e4a825eba9aec1bef791e07d8b48e739fbd09e1d61abc",
+      "size_bytes": 22224
+    },
+    "fips202.o": {
+      "sha256": "43eb9e7ec820d5bbb87666a2ee741c4ea9eaf95f22eeea022ebd7a10464da0ad",
+      "size_bytes": 16000
+    },
+    "fpr.o": {
+      "sha256": "bc14d5a06c08f3a376800a7ff4c82054733a057ee718c7947fe3916f8ecb9804",
+      "size_bytes": 17424
+    },
+    "keygen.o": {
+      "sha256": "1e8262e520962059e9c83452998d8ce1fa03d80b85b469920891b74532fc4a26",
+      "size_bytes": 10304
+    },
+    "main.o": {
+      "sha256": "21cf787173d40281f1096009fe8ae0432ef5e8a9530655681e934a1acf012c3a",
+      "size_bytes": 10512
+    },
+    "normaldist.o": {
+      "sha256": "3a5b3c48c3e35fb2ea36c723f99dd122993d2b166a6f2b2112b682df7bd3d4fa",
+      "size_bytes": 2504
+    },
+    "poly.o": {
+      "sha256": "5c8bd62f6f13675945b29c3d2d9c640cbc5b022eacbe14edd8bf5a029e92eb02",
+      "size_bytes": 4376
+    },
+    "randombytes.o": {
+      "sha256": "138d39957cc5e61fe4537343060f99f7aa93ebf427a22cce667f9645b70828b7",
+      "size_bytes": 2480
+    },
+    "rng.o": {
+      "sha256": "deecd62e30ec03fdd1979b2f1fea98560fcffe14743618f3b4a65d154595b53f",
+      "size_bytes": 3584
+    },
+    "samplerZ.o": {
+      "sha256": "e0ca6aa87e63220f6bb1c9bcbe7e7b82af04e33cf62ba5864a790d96ced8ca68",
+      "size_bytes": 3184
+    },
+    "shake.o": {
+      "sha256": "fac456bd655247d616ba527026935360319fcb3a7f9b3844ab12960d80494a1a",
+      "size_bytes": 5432
+    },
+    "sign.o": {
+      "sha256": "604964c02408a26832f2c861ffe054ee4834f881f1ccb7edfd412f9fb1534f31",
+      "size_bytes": 5904
+    },
+    "vrfy.o": {
+      "sha256": "7ae046a558722ab1e1a8c2b92786691a88380fc68d4d91257aa9324656734862",
+      "size_bytes": 40696
+    }
+  },
+  "all_original_objects_after": {
+    "benchmarks.o": {
+      "sha256": "f241416c9554935611216924dc80afd18bf2f8314646bf05d4f7ef54416df997",
+      "size_bytes": 6176
+    },
+    "codec.o": {
+      "sha256": "c1b19f42bc5357b0234630df264ece80685d5ee16b10cc1af3cf328ecd8d7d6b",
+      "size_bytes": 7544
+    },
+    "common.o": {
+      "sha256": "ab77e24fbcb32f4a3257f07bebc50da267b28ab56804240f37ff3f3f90c4776a",
+      "size_bytes": 3352
+    },
+    "cpucycles.o": {
+      "sha256": "7586eb7a98d05e43f87da35e9554f8ba566837ddbbb55a135e00f34b18044506",
+      "size_bytes": 1096
+    },
+    "falcon_keygen.o": {
+      "sha256": "3876bfd6f32b01c94ea757a8bb7aa64b265de413878374a1359c422e14cd02ac",
+      "size_bytes": 121848
+    },
+    "fft.o": {
+      "sha256": "4cbebb00109817e5892e4a825eba9aec1bef791e07d8b48e739fbd09e1d61abc",
+      "size_bytes": 22224
+    },
+    "fips202.o": {
+      "sha256": "43eb9e7ec820d5bbb87666a2ee741c4ea9eaf95f22eeea022ebd7a10464da0ad",
+      "size_bytes": 16000
+    },
+    "fpr.o": {
+      "sha256": "bc14d5a06c08f3a376800a7ff4c82054733a057ee718c7947fe3916f8ecb9804",
+      "size_bytes": 17424
+    },
+    "keygen.o": {
+      "sha256": "1e8262e520962059e9c83452998d8ce1fa03d80b85b469920891b74532fc4a26",
+      "size_bytes": 10304
+    },
+    "main.o": {
+      "sha256": "21cf787173d40281f1096009fe8ae0432ef5e8a9530655681e934a1acf012c3a",
+      "size_bytes": 10512
+    },
+    "normaldist.o": {
+      "sha256": "3a5b3c48c3e35fb2ea36c723f99dd122993d2b166a6f2b2112b682df7bd3d4fa",
+      "size_bytes": 2504
+    },
+    "poly.o": {
+      "sha256": "5c8bd62f6f13675945b29c3d2d9c640cbc5b022eacbe14edd8bf5a029e92eb02",
+      "size_bytes": 4376
+    },
+    "randombytes.o": {
+      "sha256": "138d39957cc5e61fe4537343060f99f7aa93ebf427a22cce667f9645b70828b7",
+      "size_bytes": 2480
+    },
+    "rng.o": {
+      "sha256": "deecd62e30ec03fdd1979b2f1fea98560fcffe14743618f3b4a65d154595b53f",
+      "size_bytes": 3584
+    },
+    "samplerZ.o": {
+      "sha256": "e0ca6aa87e63220f6bb1c9bcbe7e7b82af04e33cf62ba5864a790d96ced8ca68",
+      "size_bytes": 3184
+    },
+    "shake.o": {
+      "sha256": "fac456bd655247d616ba527026935360319fcb3a7f9b3844ab12960d80494a1a",
+      "size_bytes": 5432
+    },
+    "sign.o": {
+      "sha256": "604964c02408a26832f2c861ffe054ee4834f881f1ccb7edfd412f9fb1534f31",
+      "size_bytes": 5904
+    },
+    "vrfy.o": {
+      "sha256": "7ae046a558722ab1e1a8c2b92786691a88380fc68d4d91257aa9324656734862",
+      "size_bytes": 40696
+    }
+  },
+  "observer_linked_original_objects": [
+    "benchmarks.o",
+    "codec.o",
+    "common.o",
+    "cpucycles.o",
+    "falcon_keygen.o",
+    "fft.o",
+    "fips202.o",
+    "fpr.o",
+    "keygen.o",
+    "normaldist.o",
+    "poly.o",
+    "randombytes.o",
+    "rng.o",
+    "samplerZ.o",
+    "shake.o",
+    "sign.o",
+    "vrfy.o"
+  ],
+  "excluded_original_object": "main.o",
+  "all_objects_unchanged": true,
+  "note": "Same relocatable objects; final executables have different drivers and link relocations."
+}

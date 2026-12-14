@@ -5,10 +5,12 @@
 ## Antrag-512
 
 - [`antrag/`](antrag/)：`mti/antrag` 固定提交 `aeab8d4d914647ba1ccf81fb41e98ecd0bd2f6b8` 的全部 34 个原始文件，作为普通 Git 文件跟踪。
-- [`antrag_review/`](antrag_review/)：步骤 0、1、2、3 的版本清单、原始构建基线、源码审计，以及类型与存储表示核验。
+- [`antrag_review/`](antrag_review/)：步骤 0–4 的版本清单、原始构建基线、源码审计、类型与存储表示核验，以及正常签名生命周期检查。
+
+阶段 4 已完成 1×1 预检、10×3 正式签名验签及全部指定边界的内部一致性检查；同时完成指定原始优化构建的静态读写路径审阅。完整结果和未验证事项见 [`lifecycle_report.md`](antrag_review/lifecycle_report.md)。本次软件审计没有进行物理驻留或断电读回实验。
 
 从主仓库取得 Antrag 源码不需要初始化子模块。来源和逐文件哈希见 [`SOURCE.json`](antrag_review/SOURCE.json)。本目录的 `.gitattributes` 使该源码快照保留上游字节与换行格式。
 
 ## 其他方案
 
-本轮只完成 Antrag 的准备与静态审计。`falcon` 和 `mitaka` 保留原有 gitlink；它们尚不能被视为已在本目录收录完整普通源码或完成本轮基线。
+本目录当前的步骤 0–4 只覆盖 Antrag。`falcon` 和 `mitaka` 保留原有 gitlink；它们尚不能被视为已在本目录收录完整普通源码或完成本轮基线。

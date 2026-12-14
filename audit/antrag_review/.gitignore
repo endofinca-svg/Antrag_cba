@@ -1,4 +1,6 @@
 # Default output for local baseline reruns; committed evidence lives in baseline/.
 /results/
 /representation_results/
+/lifecycle_results/
+/lifecycle_validation_results.json
 __pycache__/
