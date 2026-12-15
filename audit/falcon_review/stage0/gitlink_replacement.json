@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "base_commit": "fc8a9827ad1279d2c522249803b34275ed0cd844",
+  "former_gitlink": {
+    "path": "audit/falcon",
+    "mode": "160000",
+    "commit": "96dd66301a5f6befc2840cb6c73fc2ba9fe47361",
+    "submodule_git_url": null,
+    "upstream_origin_resolved": false,
+    "identity_with_materialized_snapshot": "unresolved",
+    "action": "Replace the orphan gitlink with a separately verified official source snapshot; not a claim of restoring the old commit"
+  },
+  "contents_api_observation": {
+    "type": "submodule",
+    "sha": "96dd66301a5f6befc2840cb6c73fc2ba9fe47361",
+    "submodule_git_url": null,
+    "html_url": null,
+    "git_url": null
+  },
+  "source_identity_resolution": "The old gitlink origin remains unresolved. No equivalence to the official snapshot is asserted.",
+  "repair_basis": "The official archive was independently downloaded, pinned by SHA-256, and all 18 source files were matched against the preexisting vendor Git blobs and local bytes.",
+  "source_modifications": false,
+  "new_runtime_experiments_performed": false
+}

@@ -1,121 +1,185 @@
 {
-  "schema_version": 1,
-  "recorded_date": "2026-12-15",
+  "schema_version": 2,
+  "recorded_at_utc": "2026-12-15T02:29:31.901637+00:00",
   "repository": "endofinca-svg/Antrag_cba",
-  "repository_commit": "e9efeb390b8d73161b3359664e5f958b93ce19b9",
-  "source_directory": "falcon_512/vendor/falcon",
-  "source_tree_sha": "f3a5e6bee60902893e1a5bca1f5a20c9d5c6958a",
-  "implementation": "Classic Falcon reference C implementation; not PQClean",
-  "readme_version": "2020-09-30",
+  "parent_commit": "fc8a9827ad1279d2c522249803b34275ed0cd844",
+  "implementation": "Classic Falcon reference C implementation, not PQClean",
+  "materialized_snapshot": {
+    "directory": "audit/falcon",
+    "git_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c",
+    "regular_file_count": 18,
+    "total_bytes": 781883,
+    "unmodified_upstream_files": true,
+    "all_file_modes": "100644"
+  },
   "upstream_archive": {
     "url": "https://falcon-sign.info/Falcon-impl-20211101.zip",
-    "sha256_reported_in_existing_manifest": "d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595",
-    "independently_downloaded_and_reverified_this_phase": false
+    "size_bytes": 244324,
+    "sha256": "d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595",
+    "downloaded_and_hash_verified_this_phase": true,
+    "readme_internal_version": "2020-09-30"
   },
-  "existing_audit_gitlink": {
+  "preexisting_vendor_comparison": {
+    "directory": "falcon_512/vendor/falcon",
+    "commit": "fc8a9827ad1279d2c522249803b34275ed0cd844",
+    "original_files_compared": 18,
+    "git_blobs_all_match": true,
+    "local_bytes_all_match": true,
+    "UPSTREAM_json": "Provenance metadata only; not copied into the upstream source directory"
+  },
+  "former_gitlink": {
     "path": "audit/falcon",
     "mode": "160000",
     "commit": "96dd66301a5f6befc2840cb6c73fc2ba9fe47361",
-    "origin_resolved": false,
-    "identity_with_selected_snapshot_proven": false,
-    "modified": false
+    "submodule_git_url": null,
+    "upstream_origin_resolved": false,
+    "identity_with_materialized_snapshot": "unresolved",
+    "action": "Replace the orphan gitlink with a separately verified official source snapshot; not a claim of restoring the old commit"
   },
-  "scope": "Source pre-review and prospective lifecycle protocol. No new build, signature, runtime retention or memory-address measurement in this phase.",
+  "active_route": {
+    "degree": 512,
+    "logn": 9,
+    "caller_file": "audit/falcon/test_falcon.c",
+    "caller_function": "test_external_API_inner",
+    "iteration": 0,
+    "signature_type": "FALCON_SIG_COMPRESSED",
+    "sequence": [
+      "falcon_keygen_make",
+      "falcon_make_public and public-key comparison",
+      "falcon_get_logn check",
+      "falcon_sign_dyn",
+      "falcon_verify with the correct message"
+    ],
+    "workspace_policy": "Separate original caller workspaces for generation, make-public, dynamic signing and verification",
+    "expanded_key_state_in_selected_window": "Allocated by caller but not yet initialized for the current key",
+    "runtime_status": "not_run"
+  },
   "files": [
     {
-      "path": "falcon_512/vendor/falcon/Makefile",
+      "filename": "Makefile",
+      "archive_path": "Falcon-impl-20211101/Makefile",
+      "size_bytes": 3553,
       "git_blob_sha": "238f5df7f7131e79612c51c109ee8dfe1486a6fa",
-      "size_bytes": 3553
+      "sha256": "4440d82fe2b4607754bc176aedd76de0c361ec151bf7316422c15111a2d4f1b0"
     },
     {
-      "path": "falcon_512/vendor/falcon/README.txt",
+      "filename": "README.txt",
+      "archive_path": "Falcon-impl-20211101/README.txt",
+      "size_bytes": 5311,
       "git_blob_sha": "ae4c65164234bff910b37f29c49f001792c50cf5",
-      "size_bytes": 5311
+      "sha256": "60e6a228ef813a943d7fe24ccc169ee1029819bf9ae18d199978f94d3be231c8"
     },
     {
-      "path": "falcon_512/vendor/falcon/UPSTREAM.json",
-      "git_blob_sha": "8b9da43c171067c1e5bed74cca79656362db152d",
-      "size_bytes": 436
-    },
-    {
-      "path": "falcon_512/vendor/falcon/codec.c",
+      "filename": "codec.c",
+      "archive_path": "Falcon-impl-20211101/codec.c",
+      "size_bytes": 12077,
       "git_blob_sha": "bfd8b3cb8d4fa046da5b3137b98fd22fe401c273",
-      "size_bytes": 12077
+      "sha256": "01c33a46d0b53bbc532a052ca243e9d995cae88a358b9c9b88917f2a863c8f2c"
     },
     {
-      "path": "falcon_512/vendor/falcon/common.c",
+      "filename": "common.c",
+      "archive_path": "Falcon-impl-20211101/common.c",
+      "size_bytes": 7620,
       "git_blob_sha": "d0c1a40a09d7c0c819ce6e5bcbcc223c56a0fdae",
-      "size_bytes": 7620
+      "sha256": "5e0bd5caa0e4029c3d154ac816e03a12ad61910baa4ddc999d6f9f63507f17fa"
     },
     {
-      "path": "falcon_512/vendor/falcon/config.h",
+      "filename": "config.h",
+      "archive_path": "Falcon-impl-20211101/config.h",
+      "size_bytes": 8239,
       "git_blob_sha": "8fc0eb2ed604406df5ddc2f76bb20e59e53b85b2",
-      "size_bytes": 8239
+      "sha256": "2d0a02fe1727b4cf36347b85cd06554c8418fa287ca6568a325cc5a173958c72"
     },
     {
-      "path": "falcon_512/vendor/falcon/falcon.c",
+      "filename": "falcon.c",
+      "archive_path": "Falcon-impl-20211101/falcon.c",
+      "size_bytes": 19803,
       "git_blob_sha": "4c38130945c57c789858a797dd7e70bca6e44858",
-      "size_bytes": 19803
+      "sha256": "71963824bb7ffe12dd24c2477f3a7b5bd6bb7c54637a975ab31eab7da082a0fd"
     },
     {
-      "path": "falcon_512/vendor/falcon/falcon.h",
+      "filename": "falcon.h",
+      "archive_path": "Falcon-impl-20211101/falcon.h",
+      "size_bytes": 32163,
       "git_blob_sha": "de984d015ed59e2b2bf21d6d451642c688d1a8dd",
-      "size_bytes": 32163
+      "sha256": "dad8ed7c0dd2a69128d3f70df6fdd1775e89199de3f1f5dc972fbab5954d35f1"
     },
     {
-      "path": "falcon_512/vendor/falcon/fft.c",
+      "filename": "fft.c",
+      "archive_path": "Falcon-impl-20211101/fft.c",
+      "size_bytes": 35299,
       "git_blob_sha": "b1904b24cf1d9d955e7ba77fe0498bcc0460a1f8",
-      "size_bytes": 35299
+      "sha256": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a"
     },
     {
-      "path": "falcon_512/vendor/falcon/fpr.c",
+      "filename": "fpr.c",
+      "archive_path": "Falcon-impl-20211101/fpr.c",
+      "size_bytes": 159352,
       "git_blob_sha": "eb23a44b04865f382c5683d6e393d877cb5cf7fa",
-      "size_bytes": 159352
+      "sha256": "6b9cd10b6a849ecc4cfc1f2f159d147fc94df4545f571618f7ef8e78a2d26c48"
     },
     {
-      "path": "falcon_512/vendor/falcon/fpr.h",
+      "filename": "fpr.h",
+      "archive_path": "Falcon-impl-20211101/fpr.h",
+      "size_bytes": 27569,
       "git_blob_sha": "c55b9563c6344b4ec7ee7ef3d800748b59a3f12f",
-      "size_bytes": 27569
+      "sha256": "f1d04e17b8c99ae6c649406d0379721b24db428d047c9bea3b26686806deca72"
     },
     {
-      "path": "falcon_512/vendor/falcon/inner.h",
+      "filename": "inner.h",
+      "archive_path": "Falcon-impl-20211101/inner.h",
+      "size_bytes": 37073,
       "git_blob_sha": "88a84487d6f6e8f37912d2d1e37ff5f60a449928",
-      "size_bytes": 37073
+      "sha256": "ca4787ce08073ba3724515e0b856960c9abde5aec76fee0de1b862aa474e71c9"
     },
     {
-      "path": "falcon_512/vendor/falcon/keygen.c",
+      "filename": "keygen.c",
+      "archive_path": "Falcon-impl-20211101/keygen.c",
+      "size_bytes": 123292,
       "git_blob_sha": "cf7de008cde2887abc81a6dd14afb86a093f3da0",
-      "size_bytes": 123292
+      "sha256": "1a172953aef52c8dbdc24d1cf96b5f39a4771d10fe38e4aaa04d2721fa2172c9"
     },
     {
-      "path": "falcon_512/vendor/falcon/rng.c",
+      "filename": "rng.c",
+      "archive_path": "Falcon-impl-20211101/rng.c",
+      "size_bytes": 9321,
       "git_blob_sha": "d2ecb7af7e5689bb509737338555506e3245ba68",
-      "size_bytes": 9321
+      "sha256": "7968e4049a747cea06f3fca468894a6d3066681c347ee2b2921c211576e76c08"
     },
     {
-      "path": "falcon_512/vendor/falcon/shake.c",
+      "filename": "shake.c",
+      "archive_path": "Falcon-impl-20211101/shake.c",
+      "size_bytes": 29103,
       "git_blob_sha": "cfddc818c05cab75615fbc08c186b05b35fa6d00",
-      "size_bytes": 29103
+      "sha256": "3c7201d3ec42d37a2c5c3ef12994b8f88067d1038ee2a99fc40e616c58e1c6ad"
     },
     {
-      "path": "falcon_512/vendor/falcon/sign.c",
+      "filename": "sign.c",
+      "archive_path": "Falcon-impl-20211101/sign.c",
+      "size_bytes": 40910,
       "git_blob_sha": "24fa8d677f749aa194d994a393a2539e68025b13",
-      "size_bytes": 40910
+      "sha256": "79ed0e185b757459ffc8292aed1e79d71efd6a082600d8ba0984850eb039ed9a"
     },
     {
-      "path": "falcon_512/vendor/falcon/speed.c",
+      "filename": "speed.c",
+      "archive_path": "Falcon-impl-20211101/speed.c",
+      "size_bytes": 8723,
       "git_blob_sha": "7b7f28ab25557b395650957f79a59ca78f0be032",
-      "size_bytes": 8723
+      "sha256": "fa569072177a021951b3e38e2ae4ab862e17fed1d841bdcea0b5a167986e1605"
     },
     {
-      "path": "falcon_512/vendor/falcon/test_falcon.c",
+      "filename": "test_falcon.c",
+      "archive_path": "Falcon-impl-20211101/test_falcon.c",
+      "size_bytes": 194522,
       "git_blob_sha": "2af88bfd19c5c90aac8c59adca883f50f06f9882",
-      "size_bytes": 194522
+      "sha256": "a1c5772cc6a6227c37f385313e020bc296243295e24a57f7b35e7b3241c64bdd"
     },
     {
-      "path": "falcon_512/vendor/falcon/vrfy.c",
+      "filename": "vrfy.c",
+      "archive_path": "Falcon-impl-20211101/vrfy.c",
+      "size_bytes": 27953,
       "git_blob_sha": "c74a3dd3b9ca829d055a9ce4b922bf9ad9a6e117",
-      "size_bytes": 27953
+      "sha256": "a7232f888c87f21a26ea612abc7c86a09236d28f148c9e8caa6c5f9a5744a77a"
     }
   ]
 }

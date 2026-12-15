@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "scope": "Public source identity only; no build, signature, retention or address observation",
+  "status": "passed",
+  "file_count": 18,
+  "source_entry_set_matches": true,
+  "source_tree_matches": true,
+  "computed_source_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c",
+  "files": [
+    {
+      "file": "Makefile",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "README.txt",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "codec.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "common.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "config.h",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "falcon.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "falcon.h",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "fft.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "fpr.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "fpr.h",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "inner.h",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "keygen.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "rng.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "shake.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "sign.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "speed.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "test_falcon.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    },
+    {
+      "file": "vrfy.c",
+      "regular_file": true,
+      "size_matches": true,
+      "git_blob_matches": true,
+      "sha256_matches": true,
+      "passed": true
+    }
+  ],
+  "git": {
+    "requested": false
+  },
+  "failures": []
+}

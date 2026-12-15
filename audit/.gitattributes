@@ -1,2 +1,3 @@
 # Preserve the upstream snapshot byte-for-byte, including original line endings.
 antrag/** -text
+falcon/** -text

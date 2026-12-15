@@ -1,75 +1,52 @@
-# Falcon 源码预审：整数保留问题
+# Falcon 源码审计：当前优先动态路径
 
-## 证据范围
+## 版本与范围
 
-本轮读取固定主仓库提交 `e9efeb390b8d73161b3359664e5f958b93ce19b9` 的经典参考实现。尚未运行新的实验。下面的函数级结论仅适用于该快照以及所注明的正常成功调用路径；接口参数不别名的常规调用仍需由所选调用者核实。
+本报告对应 audit/falcon 中物化的 18 个官方经典参考实现文件。它们与上一轮审阅的 vendor 快照原始文件逐字节一致，完整身份见 SOURCE.json。
 
-## 1. 四种表示不能混为一谈
+当前主路径已改为从原始密钥生成开始的动态签名。树签名仅作接口背景，后续实验暂缓。本文为静态审阅，运行时保留尚未测试。
 
-| 表示 | 源码含义 | 对实验的影响 |
-|---|---|---|
-| 编码私钥 | API 编码输出包含 f、g、F | 仍持有编码私钥，不等于内存中仍有四个解码整数数组 |
-| 解码整数基 | 动态签名或展开时解码并补出 G | 这是待核对的原始整数表示 |
-| 持久展开私钥 | FFT 基底及 LDL 树 | 供树签名使用 |
-| 动态浮点工作区 | 动态签名计算所需的临时表示 | 会被改写，不能当作持久展开私钥 |
+## 表示与入口
 
-参考：[falcon.c](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/falcon.c)、[inner.h](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/inner.h)、[sign.c](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/sign.c)。签名中的消息映射和输出向量也可能采用整数类型；它们不是原始整数私钥。
+| 表示 | 来源与意义 |
+|---|---|
+| 编码私钥 | falcon_keygen_make 的序列化输出包含 f、g、F；不能当作四个完整解码数组 |
+| 解码整数基 | 动态签名或展开时解码并补出 G |
+| 动态浮点工作区 | 动态签名形成和改写的中间数据，不是持久展开对象 |
+| 持久展开私钥 | falcon_expand_privkey 生成，供 falcon_sign_tree 使用 |
 
-## 2. 生成与签名路径
+参考：[falcon.c](../falcon/falcon.c)、[inner.h](../falcon/inner.h)、[sign.c](../falcon/sign.c)。
 
-### 生成
+动态路径的公开入口是 falcon_keygen_make、falcon_sign_dyn、falcon_verify。签名包装进入 falcon_sign_dyn_finish，解码并补全整数基后调用内部动态签名。原始 keygen 外层没有请求向其返回 G，因此生成返回时不能默认四整数基已经完整物化。
 
-`falcon_keygen_make()` 输出编码私钥。外层编码 f、g、F，未请求生成器向外层返回 G。因此“生成返回”不能直接标成四个整数多项式完整保留。
+另一条公开路径是 falcon_expand_privkey 后调用 falcon_sign_tree；后者不要求重新解码原始整数。当前不把它的持久展开对象与动态签名的整数证据拼接。
 
-### 动态签名
+## 工作区的所有权与有效期
 
-`falcon_sign_dyn()` 经 `falcon_sign_dyn_finish()` 解码私钥并补全整数基，再调用内部动态签名。
+[falcon.h](../falcon/falcon.h) 将 tmp 的分配与清理交给调用者，也允许跨操作复用。因此，公共签名函数返回本身不等于调用者工作区生命周期结束。
 
-这些整数处于调用者提供的工作区中。源码正常成功返回路径未见针对它们的显式清零；它们是否保持原内容、返回后是否继续存活，仍须结合写入路径和调用者的复用、清理、释放行为判断。
+正常动态签名返回路径未见针对解码整数的显式清零，但这不单独证明内容保持完整。仍需核对下层写入、调用者复用和实际观察结果。
 
-`do_sign_dyn()` 会将浮点基底工作区用于其他中间表示，随后重算基底并继续复用。因此不能声称动态签名始终保存完整 FFT 基底和预展开 LDL 树。
+[sign.c](../falcon/sign.c) 的 do_sign_dyn 会改写浮点工作区并在后续重新计算基底。不能描述成它在整个签名期间始终持有完整预展开密钥。
 
-### 展开及树签名
+## 当前选择：原版公共 API 测试
 
-`falcon_expand_privkey()` 从编码私钥生成整数基，再构造持久展开私钥。整数工作区与输出展开私钥是不同的调用者参数。
+[test_falcon.c](../falcon/test_falcon.c) 的 test_external_API_inner 为生成、公钥重新计算、动态签名、验签等操作分别分配工作区。
 
-`falcon_sign_tree()` 经 `falcon_sign_tree_finish()` 使用展开私钥，不再解码原始整数私钥，也不要求此前的整数工作区继续存在。故“正常签名一定用整数”只适用于动态路径，不适用于两条路径的合称。
+当前主窗口是 logn=9 第一轮的首次 COMPRESSED 动态签名及正向验签。该窗口包括原版 keygen 后的 make_public 对照和 get_logn 检查；没有插入展开步骤。
 
-## 3. 返回后不自动失效，也不自动完整保留
+expkey 已被分配但尚未初始化；后续轮次可能还保留旧密钥展开内容，所以不把后续轮次的对象状态混入第一轮。当前需要审计的是本轮整数与本轮动态浮点内容的有效性。
 
-官方 [falcon.h](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/falcon.h) 的临时区约定明确：
+原测试的 PRNG 由固定测试种子初始化，完整执行先经过低维测试；独立的 512 驱动不能被称为相同随机轨迹。详细说明见 [caller_policy.md](caller_policy.md)。
 
-- 由调用者分配临时区；
-- 清理责任属于调用者；
-- 同一个临时区可以用于不同操作。
+## 不同调用者不能混用
 
-因此，应区分“内容已变化”“对象生命周期已结束”“没有检查”。不能把函数返回等同于调用者工作区被释放，也不能把没有显式清零等同于没有被其他正常计算覆盖。
+[speed.c](../falcon/speed.c) 的测速上下文使用跨操作共享工作区。这与当前公共 API 测试的独立工作区策略不同。
 
-“签名刚返回”与“验签返回”必须分开，后者可能发生工作区复用。
+二者均为原发行包程序，但不能由其中一个程序的行为推出所有 Falcon 调用者的行为。公共 API 也不规定独立展开密钥与工作区之间的固定距离。
 
-## 4. 原版测速程序的调用者行为
+## 构建状态
 
-[speed.c](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/speed.c) 的 `test_speed_falcon()` 为编码私钥、展开私钥和工作区分别分配缓冲区，并将同一工作区用于生成、展开、两类签名与验签，最后释放。
+[Makefile](../falcon/Makefile) 默认 Clang、O3；[config.h](../falcon/config.h) 支持多种后端。后续基线须记录实际编译器和实际生效的浮点后端，不能仅凭被条件编译包围的宏文本作判断。
 
-这说明：
-
-1. 原版示例存在跨操作复用；
-2. 指针同属一个上下文结构，不代表它们所指向的数组也内嵌于同一结构；
-3. 独立分配对象之间没有由 Falcon API 规定的固定距离；
-4. 测速循环并不是一次独立业务签名，后续观察驱动必须标明自己保留了哪些原始调用策略。
-
-尚未动态测量该程序签名返回时的内容，也未推断独立缓冲区的相对地址。
-
-## 5. 构建须进一步确认
-
-[README.txt](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/README.txt) 和 [config.h](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/config.h) 支持原生浮点与模拟浮点等配置。后续基线必须记录实际生效的后端及类型大小，不能从配置文件中某一处被条件编译包围的宏文本直接判断当前后端。
-
-[Makefile](https://github.com/endofinca-svg/Antrag_cba/blob/e9efeb390b8d73161b3359664e5f958b93ce19b9/falcon_512/vendor/falcon/Makefile) 默认使用 Clang 和 O3。本轮环境检查发现 GCC 与 Make 可用，Clang 不在 PATH 中。本轮未编译；后续若使用 GCC，必须在基线中记录这一选择，不能称为未改动编译器配置的 Clang 基线。
-
-## 6. 对论文模型的影响
-
-若运行检查证实，在指定调用者策略下，两种表示于签名返回后同时完整保留，可以支持“该实现及调用策略下的联合存储”结论。
-
-如果整数和展开私钥分属独立缓冲区，完整获得并识别它们仍是额外观测假设；知道展开私钥的位置不会自动给出另一缓冲区的位置。
-
-若正常复用使整数或所需浮点表示不完整，应如实记录否定结果。这同样完成审计，不能通过额外保留副本制造肯定结论。
+本轮未编译、未执行功能或保留实验。

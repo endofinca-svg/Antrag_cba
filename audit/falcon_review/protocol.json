@@ -1,23 +1,15 @@
 {
-  "schema_version": 1,
-  "status": "planned_not_executed",
+  "schema_version": 2,
+  "status": "stage0_complete_runtime_not_executed",
   "degree": 512,
-  "source_commit": "e9efeb390b8d73161b3359664e5f958b93ce19b9",
   "primary_endpoint": "Immediately after the public signing API returns successfully, before verification or caller workspace reuse.",
   "paths": [
     {
       "id": "dyn",
       "api": "falcon_sign_dyn",
-      "integer_origin": "Private-key decoding and completion during this signing operation",
-      "expanded_key_object": "Not an output of this path",
-      "caller_policy": "Preserve the selected caller's original allocation and workspace reuse policy"
-    },
-    {
-      "id": "tree",
-      "api": "falcon_sign_tree",
-      "integer_origin": "Potentially retained from prior key expansion; not a required input of tree signing",
-      "expanded_key_object": "Produced by falcon_expand_privkey",
-      "caller_policy": "Preserve the selected caller's original allocation and workspace reuse policy"
+      "integer_origin": "Decoding and completion within the original dynamic signing operation",
+      "expanded_key_object": "Not initialized for the current key in the selected first-iteration window",
+      "caller_policy": "Original test_external_API_inner separate workspaces; do not substitute speed.c shared workspace policy"
     }
   ],
   "representations": [
@@ -32,10 +24,6 @@
       "meaning": "Key generation returned; do not assume all four decoded integer polynomials exist"
     },
     {
-      "id": "E",
-      "meaning": "Key expansion returned; tree path only"
-    },
-    {
       "id": "B",
       "meaning": "Immediately before signing"
     },
@@ -45,7 +33,7 @@
     },
     {
       "id": "V",
-      "meaning": "Verification returned; distinct endpoint that may reuse workspace"
+      "meaning": "Immediate positive verification returned; this original caller uses a separate verification workspace"
     }
   ],
   "integrity_reference": "First complete initialization of the existing representation by the original operation. Store internal per-representation fingerprints only; do not create or retain an extra private-key copy.",
@@ -77,15 +65,17 @@
     "memory_search_or_location_rules"
   ],
   "pilot": {
-    "keys_per_path": 1,
-    "signatures_per_key": 1,
+    "keys": 1,
+    "signatures": 1,
+    "path": "dyn",
     "status": "not_run"
   },
   "confirmation": {
-    "keys_per_path": 10,
+    "keys": 10,
     "signatures_per_key": 3,
+    "path": "dyn",
     "status": "not_run",
-    "purpose": "Optional small cohort after a valid pilot; not a recovery-rate estimate or proof of physical residency"
+    "purpose": "Optional small-cohort consistency check after pilot; not a physical recovery-rate estimate"
   },
   "non_interference": [
     "No additional integer-key copy or re-decoding solely to populate the observed state",
@@ -94,5 +84,39 @@
     "Do not combine integer evidence from dynamic signing with expanded-key evidence from a different tree-signing execution",
     "Do not equate missing explicit clearing with complete retention",
     "Do not treat observer-build observations as per-instruction physical residency evidence"
-  ]
+  ],
+  "previous_protocol_commit": "fc8a9827ad1279d2c522249803b34275ed0cd844",
+  "source_directory": "audit/falcon",
+  "source_identity": {
+    "git_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c",
+    "archive_sha256": "d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595"
+  },
+  "deferred_paths": [
+    "falcon_sign_tree",
+    "speed.c shared-workspace caller"
+  ],
+  "caller": {
+    "file": "audit/falcon/test_falcon.c",
+    "function": "test_external_API_inner",
+    "logn": 9,
+    "iteration": 0,
+    "signature_type": "FALCON_SIG_COMPRESSED",
+    "sequence": [
+      "falcon_keygen_make",
+      "falcon_make_public and output comparison",
+      "falcon_get_logn check",
+      "falcon_sign_dyn",
+      "falcon_verify with correct message"
+    ],
+    "workspace_sharing_between_operations": false,
+    "workspace_reuse_in_later_iterations": true,
+    "randomness": "Original deterministic external-API test PRNG; do not claim statistical independence or the same transcript after extracting a 512-only driver",
+    "workspace_reuse_later_in_same_iteration": true
+  },
+  "frozentrurelation": {
+    "paper": "FrozenTRU: Cold Boot Attacks on NTRU-Based Hash-and-Sign Signatures",
+    "page": 21,
+    "statement": "The authors explicitly state that sign_dyn is not vulnerable to their expanded-key attack.",
+    "current_work": "Source provenance and caller-policy audit only; no recovery result"
+  }
 }

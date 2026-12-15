@@ -13,9 +13,10 @@
 
 ## Falcon-512
 
-[`falcon_review/`](falcon_review/) 已登记经典参考实现的固定源码预审和分阶段实验协议。两条签名路径、四类私钥表示及调用者工作区复用已分别说明；尚未执行新的构建、生命周期实验或地址观测。详细状态和未完成事项见其 README 与 PLAN。
+- [`falcon/`](falcon/)：官方 Falcon-impl-20211101 的全部 18 个原始文件，已作为普通源码直接跟踪；压缩包及逐文件身份已重新核验。
+- [`falcon_review/`](falcon_review/)：阶段 0 的来源、调用者策略及验收记录。当前主路径为原始密钥生成、动态签名和验签；新的构建及保留实验尚未执行。
 
-该预审使用主仓库 `falcon_512/vendor/falcon/` 的固定快照。`audit/falcon` 仍保留原有 gitlink，其来源及与所选快照的身份关系尚未确认，不能视为已在本目录物化的完整源码。
+原先的孤立 gitlink 已被上述官方快照替换。旧提交的来源仍未解决，不宣称它与新快照相同；旧 SHA 和替换依据保存在 [SOURCE.json](falcon_review/SOURCE.json)。
 
 ## Mitaka
 

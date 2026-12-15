@@ -1,37 +1,57 @@
-# Falcon-512：分阶段生命周期审计
+# Falcon-512：阶段 0 已完成，主路径为动态签名
 
-本轮先完成固定源码预审和实验协议登记。**尚未执行新的构建、签名保留实验或地址观测。** 这里的计划不预设最终一定能够观察到整数与浮点同时保留。
+本轮将 `audit/falcon` 的失效 gitlink 替换为主仓库直接跟踪的 **18 个未经修改的官方经典 Falcon 源文件**，完成来源、逐文件身份、公开入口和调用者策略登记。尚未编译或运行新的签名、生命周期或地址实验。
 
-## 审计对象
+## 源码来源与旧链接
 
-使用主仓库固定提交 `e9efeb390b8d73161b3359664e5f958b93ce19b9` 中的经典 Falcon C 参考实现：[`falcon_512/vendor/falcon`](../../falcon_512/vendor/falcon/)。现有 `UPSTREAM.json` 指向官方 `Falcon-impl-20211101.zip`；源码 README 的内部版本标记为 `2020-09-30`。本轮没有重新下载并验证上游 ZIP。
+- 官方压缩包：[Falcon-impl-20211101.zip](https://falcon-sign.info/Falcon-impl-20211101.zip)。
+- 本轮实际下载并计算的 SHA-256：`d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595`。
+- 官方归档、既有 `falcon_512/vendor/falcon` 的 18 个原始文件、本地 `audit/falcon` 逐字节一致。
+- 源码 Git tree：`9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c`。
+- 原 gitlink `96dd66301a5f6befc2840cb6c73fc2ba9fe47361` 缺少上游 URL，来源仍未解决。本轮是以经过独立核验的官方快照替换孤立链接，**没有宣称恢复了这个旧提交的相同内容**。
 
-`audit/falcon` 当前仍为孤立 gitlink。其来源及其与上述快照是否相同尚未确认；本轮没有替换它，也没有把它计为已经物化的源码。后续实验须明确沿用此处固定的参考实现，不能混用两份版本。
+完整来源和文件清单见 [SOURCE.json](SOURCE.json)，归档比对见 [archive_verification.json](stage0/archive_verification.json)，旧链接信息见 [gitlink_replacement.json](stage0/gitlink_replacement.json)。
 
-## 本轮已有结论
+## 当前固定的主路径
 
-- 动态签名会解码并补全整数私钥；树签名使用展开私钥，不要求本次签名重新生成原始整数。
-- 编码私钥、解码整数基、持久展开私钥、动态浮点工作区必须分开记录。
-- 公开 API 的临时工作区由调用者分配和清理，可在操作之间复用。签名返回不自动等于其生命周期结束。
-- 原版测速调用者分别分配编码私钥、展开私钥和工作区；API 没有规定独立缓冲区之间的固定距离。
-- 动态签名复用浮点工作区，因此它不是始终保持完整的持久展开私钥。
+采用 [test_falcon.c](../falcon/test_falcon.c) 的原版公共 API 测试：`test_external_API_inner(logn=9, rng)` 第一轮中的首次 COMPRESSED 动态签名和紧随的正向验签。
 
-这些是源码级结论，不是运行时保留结果。依据和限定见 [source_review.md](source_review.md)。
+实际顺序为：
 
-## 阶段及状态
+1. 原始 `falcon_keygen_make()`；
+2. `falcon_make_public()` 与公钥对照；
+3. `falcon_get_logn()` 参数检查；
+4. `falcon_sign_dyn()`；
+5. `falcon_verify()` 的正向检查。
 
-| 阶段 | 目标 | 当前状态 |
-|---|---|---|
-| 0 | 版本、输入表示及调用者预审 | 固定快照和源码预审已登记；原始 gitlink 来源未解决 |
-| 1 | 未插桩构建与两条 API 功能基线 | 未执行 |
-| 2 | 观察设计与单次生命周期预检 | 协议已登记；未执行 |
-| 3 | 签名返回后的联合完整性复核 | 未执行 |
-| 4 | 缓冲区归属结论与论文模型 | 已有接口级分类；最终结论待运行证据 |
+该调用者原本就为生成、公钥重新计算、动态签名和验签分别分配工作区。本轮保留该策略。原版测速程序 `speed.c` 的共享工作区方式作为不同调用者背景，不并入这条路径。
 
-详细步骤见 [PLAN.md](PLAN.md)，机器可读协议见 [protocol.json](protocol.json)，版本清单见 [SOURCE.json](SOURCE.json)。
+持久展开密钥缓冲区虽然已分配，但在第一轮主窗口尚未初始化。本轮关注当前整数表示与动态浮点工作区，不能把未初始化或上一把密钥的展开内容当作当前密钥的有效表示。树签名审计暂缓。
 
-## 主验收点
+## 与 FrozenTRU 的关系
 
-**成功的公共签名 API 刚返回，调用者还没有验签、复用、清理或释放工作区。** 验签完成后的状态另行记录。只在合法存活且已经初始化的原有对象上做完整性检查。
+用户提供的《FrozenTRU: Cold Boot Attacks on NTRU-Based Hash-and-Sign Signatures》第 21 页明确表示：其 Falcon 攻击针对包含树的展开私钥，并认为 `sign_dyn` 不受该文攻击影响。本轮据此优先审计动态路径；尚未得出该路径可恢复或被攻击成功的结论。详细原文与限定见 [caller_policy.md](caller_policy.md)。
 
-本审计报告布尔结果、生命周期状态和缓冲区归属，不生成从展开私钥位置定位其他秘密缓冲区的地址、偏移或扫描规则。
+## 阶段状态
+
+| 阶段 | 状态 |
+|---|---|
+| 0：源码物化、来源核验、路径和调用者策略 | 已完成；旧 gitlink 原始身份仍明确标为 unresolved |
+| 1：未插桩构建及当前动态路径功能基线 | 未执行 |
+| 2：单次生命周期预检 | 协议已登记；未执行 |
+| 3：签名返回后整数与动态浮点表示复核 | 未执行 |
+| 4：归属与论文模型结论 | 待运行证据 |
+
+阶段 0 的六项验收见 [stage0_report.md](stage0_report.md)，当前计划见 [PLAN.md](PLAN.md)，机器可读协议见 [protocol.json](protocol.json)。
+
+## 复核源码
+
+在项目根目录执行：
+
+```bash
+python audit/falcon_review/verify_source.py --git-ref HEAD
+```
+
+该命令只检查公开源码的文件集、长度、Git blob、SHA-256 和普通源码树身份，不生成密钥或读取秘密内存。新检出无需初始化 Falcon 子模块。源目录由 `audit/.gitattributes` 保持原始字节和换行。
+
+已保存的源码检查结果见 [source_verification.json](stage0/source_verification.json)。
