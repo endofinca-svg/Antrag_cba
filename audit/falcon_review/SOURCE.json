@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "recorded_date": "2026-12-15",
+  "repository": "endofinca-svg/Antrag_cba",
+  "repository_commit": "e9efeb390b8d73161b3359664e5f958b93ce19b9",
+  "source_directory": "falcon_512/vendor/falcon",
+  "source_tree_sha": "f3a5e6bee60902893e1a5bca1f5a20c9d5c6958a",
+  "implementation": "Classic Falcon reference C implementation; not PQClean",
+  "readme_version": "2020-09-30",
+  "upstream_archive": {
+    "url": "https://falcon-sign.info/Falcon-impl-20211101.zip",
+    "sha256_reported_in_existing_manifest": "d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595",
+    "independently_downloaded_and_reverified_this_phase": false
+  },
+  "existing_audit_gitlink": {
+    "path": "audit/falcon",
+    "mode": "160000",
+    "commit": "96dd66301a5f6befc2840cb6c73fc2ba9fe47361",
+    "origin_resolved": false,
+    "identity_with_selected_snapshot_proven": false,
+    "modified": false
+  },
+  "scope": "Source pre-review and prospective lifecycle protocol. No new build, signature, runtime retention or memory-address measurement in this phase.",
+  "files": [
+    {
+      "path": "falcon_512/vendor/falcon/Makefile",
+      "git_blob_sha": "238f5df7f7131e79612c51c109ee8dfe1486a6fa",
+      "size_bytes": 3553
+    },
+    {
+      "path": "falcon_512/vendor/falcon/README.txt",
+      "git_blob_sha": "ae4c65164234bff910b37f29c49f001792c50cf5",
+      "size_bytes": 5311
+    },
+    {
+      "path": "falcon_512/vendor/falcon/UPSTREAM.json",
+      "git_blob_sha": "8b9da43c171067c1e5bed74cca79656362db152d",
+      "size_bytes": 436
+    },
+    {
+      "path": "falcon_512/vendor/falcon/codec.c",
+      "git_blob_sha": "bfd8b3cb8d4fa046da5b3137b98fd22fe401c273",
+      "size_bytes": 12077
+    },
+    {
+      "path": "falcon_512/vendor/falcon/common.c",
+      "git_blob_sha": "d0c1a40a09d7c0c819ce6e5bcbcc223c56a0fdae",
+      "size_bytes": 7620
+    },
+    {
+      "path": "falcon_512/vendor/falcon/config.h",
+      "git_blob_sha": "8fc0eb2ed604406df5ddc2f76bb20e59e53b85b2",
+      "size_bytes": 8239
+    },
+    {
+      "path": "falcon_512/vendor/falcon/falcon.c",
+      "git_blob_sha": "4c38130945c57c789858a797dd7e70bca6e44858",
+      "size_bytes": 19803
+    },
+    {
+      "path": "falcon_512/vendor/falcon/falcon.h",
+      "git_blob_sha": "de984d015ed59e2b2bf21d6d451642c688d1a8dd",
+      "size_bytes": 32163
+    },
+    {
+      "path": "falcon_512/vendor/falcon/fft.c",
+      "git_blob_sha": "b1904b24cf1d9d955e7ba77fe0498bcc0460a1f8",
+      "size_bytes": 35299
+    },
+    {
+      "path": "falcon_512/vendor/falcon/fpr.c",
+      "git_blob_sha": "eb23a44b04865f382c5683d6e393d877cb5cf7fa",
+      "size_bytes": 159352
+    },
+    {
+      "path": "falcon_512/vendor/falcon/fpr.h",
+      "git_blob_sha": "c55b9563c6344b4ec7ee7ef3d800748b59a3f12f",
+      "size_bytes": 27569
+    },
+    {
+      "path": "falcon_512/vendor/falcon/inner.h",
+      "git_blob_sha": "88a84487d6f6e8f37912d2d1e37ff5f60a449928",
+      "size_bytes": 37073
+    },
+    {
+      "path": "falcon_512/vendor/falcon/keygen.c",
+      "git_blob_sha": "cf7de008cde2887abc81a6dd14afb86a093f3da0",
+      "size_bytes": 123292
+    },
+    {
+      "path": "falcon_512/vendor/falcon/rng.c",
+      "git_blob_sha": "d2ecb7af7e5689bb509737338555506e3245ba68",
+      "size_bytes": 9321
+    },
+    {
+      "path": "falcon_512/vendor/falcon/shake.c",
+      "git_blob_sha": "cfddc818c05cab75615fbc08c186b05b35fa6d00",
+      "size_bytes": 29103
+    },
+    {
+      "path": "falcon_512/vendor/falcon/sign.c",
+      "git_blob_sha": "24fa8d677f749aa194d994a393a2539e68025b13",
+      "size_bytes": 40910
+    },
+    {
+      "path": "falcon_512/vendor/falcon/speed.c",
+      "git_blob_sha": "7b7f28ab25557b395650957f79a59ca78f0be032",
+      "size_bytes": 8723
+    },
+    {
+      "path": "falcon_512/vendor/falcon/test_falcon.c",
+      "git_blob_sha": "2af88bfd19c5c90aac8c59adca883f50f06f9882",
+      "size_bytes": 194522
+    },
+    {
+      "path": "falcon_512/vendor/falcon/vrfy.c",
+      "git_blob_sha": "c74a3dd3b9ca829d055a9ce4b922bf9ad9a6e117",
+      "size_bytes": 27953
+    }
+  ]
+}

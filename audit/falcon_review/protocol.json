@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "status": "planned_not_executed",
+  "degree": 512,
+  "source_commit": "e9efeb390b8d73161b3359664e5f958b93ce19b9",
+  "primary_endpoint": "Immediately after the public signing API returns successfully, before verification or caller workspace reuse.",
+  "paths": [
+    {
+      "id": "dyn",
+      "api": "falcon_sign_dyn",
+      "integer_origin": "Private-key decoding and completion during this signing operation",
+      "expanded_key_object": "Not an output of this path",
+      "caller_policy": "Preserve the selected caller's original allocation and workspace reuse policy"
+    },
+    {
+      "id": "tree",
+      "api": "falcon_sign_tree",
+      "integer_origin": "Potentially retained from prior key expansion; not a required input of tree signing",
+      "expanded_key_object": "Produced by falcon_expand_privkey",
+      "caller_policy": "Preserve the selected caller's original allocation and workspace reuse policy"
+    }
+  ],
+  "representations": [
+    "encoded_private_key",
+    "decoded_integer_basis",
+    "persistent_expanded_key",
+    "dynamic_float_workspace"
+  ],
+  "observation_points": [
+    {
+      "id": "K",
+      "meaning": "Key generation returned; do not assume all four decoded integer polynomials exist"
+    },
+    {
+      "id": "E",
+      "meaning": "Key expansion returned; tree path only"
+    },
+    {
+      "id": "B",
+      "meaning": "Immediately before signing"
+    },
+    {
+      "id": "S",
+      "meaning": "Successful public signing API return; primary endpoint"
+    },
+    {
+      "id": "V",
+      "meaning": "Verification returned; distinct endpoint that may reuse workspace"
+    }
+  ],
+  "integrity_reference": "First complete initialization of the existing representation by the original operation. Store internal per-representation fingerprints only; do not create or retain an extra private-key copy.",
+  "statuses": [
+    "live_unchanged",
+    "live_changed",
+    "explicitly_cleared",
+    "lifetime_ended",
+    "not_yet_initialized",
+    "not_applicable",
+    "not_checked"
+  ],
+  "reporting": [
+    "path",
+    "public_operation_succeeded",
+    "signature_verified",
+    "representation_status",
+    "same_key_joint_presence_status",
+    "buffer_ownership_class",
+    "caller_reuse_policy",
+    "observation_build_or_original_source_evidence"
+  ],
+  "excluded_outputs": [
+    "private_key_values",
+    "private_key_fingerprints",
+    "memory_images",
+    "secret_buffer_addresses",
+    "secret_buffer_relative_offset_maps",
+    "memory_search_or_location_rules"
+  ],
+  "pilot": {
+    "keys_per_path": 1,
+    "signatures_per_key": 1,
+    "status": "not_run"
+  },
+  "confirmation": {
+    "keys_per_path": 10,
+    "signatures_per_key": 3,
+    "status": "not_run",
+    "purpose": "Optional small cohort after a valid pilot; not a recovery-rate estimate or proof of physical residency"
+  },
+  "non_interference": [
+    "No additional integer-key copy or re-decoding solely to populate the observed state",
+    "No alteration of caller allocation, workspace reuse or cleanup solely to preserve a representation",
+    "No reads after object lifetime ends",
+    "Do not combine integer evidence from dynamic signing with expanded-key evidence from a different tree-signing execution",
+    "Do not equate missing explicit clearing with complete retention",
+    "Do not treat observer-build observations as per-instruction physical residency evidence"
+  ]
+}

@@ -11,6 +11,12 @@
 
 从主仓库取得 Antrag 源码不需要初始化子模块。来源和逐文件哈希见 [`SOURCE.json`](antrag_review/SOURCE.json)。本目录的 `.gitattributes` 使该源码快照保留上游字节与换行格式。
 
-## 其他方案
+## Falcon-512
 
-本目录当前的步骤 0–4 只覆盖 Antrag。`falcon` 和 `mitaka` 保留原有 gitlink；它们尚不能被视为已在本目录收录完整普通源码或完成本轮基线。
+[`falcon_review/`](falcon_review/) 已登记经典参考实现的固定源码预审和分阶段实验协议。两条签名路径、四类私钥表示及调用者工作区复用已分别说明；尚未执行新的构建、生命周期实验或地址观测。详细状态和未完成事项见其 README 与 PLAN。
+
+该预审使用主仓库 `falcon_512/vendor/falcon/` 的固定快照。`audit/falcon` 仍保留原有 gitlink，其来源及与所选快照的身份关系尚未确认，不能视为已在本目录物化的完整源码。
+
+## Mitaka
+
+`audit/mitaka` 保留原有 gitlink，尚未完成本轮源码物化和基线。
