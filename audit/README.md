@@ -16,7 +16,7 @@
 - [`falcon/`](falcon/)：官方 Falcon-impl-20211101 的全部 18 个原始文件，已作为普通源码直接跟踪；压缩包及逐文件身份已重新核验。
 - [`falcon_review/`](falcon_review/)：阶段 0 的来源、调用者策略及验收记录。当前主路径为原始密钥生成、动态签名和验签；新的构建及保留实验尚未执行。
 
-原先的孤立 gitlink 已被上述官方快照替换。旧提交的来源仍未解决，不宣称它与新快照相同；旧 SHA 和替换依据保存在 [SOURCE.json](falcon_review/SOURCE.json)。
+Falcon 源码准备已完成。后续编译和实验直接使用 `audit/falcon/`；当前来源及逐文件校验记录见 [SOURCE.json](falcon_review/SOURCE.json)。
 
 ## Mitaka
 

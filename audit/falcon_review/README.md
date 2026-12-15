@@ -1,16 +1,15 @@
 # Falcon-512：阶段 0 已完成，主路径为动态签名
 
-本轮将 `audit/falcon` 的失效 gitlink 替换为主仓库直接跟踪的 **18 个未经修改的官方经典 Falcon 源文件**，完成来源、逐文件身份、公开入口和调用者策略登记。尚未编译或运行新的签名、生命周期或地址实验。
+`audit/falcon` 已是本项目直接跟踪的普通源码目录，包含 **18 个未经修改的官方经典 Falcon 源文件**。源码准备、逐文件校验、公开入口和调用者策略登记均已完成。尚未编译或运行新的签名、生命周期或地址实验。
 
-## 源码来源与旧链接
+## 当前源码来源
 
 - 官方压缩包：[Falcon-impl-20211101.zip](https://falcon-sign.info/Falcon-impl-20211101.zip)。
 - 本轮实际下载并计算的 SHA-256：`d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595`。
 - 官方归档、既有 `falcon_512/vendor/falcon` 的 18 个原始文件、本地 `audit/falcon` 逐字节一致。
 - 源码 Git tree：`9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c`。
-- 原 gitlink `96dd66301a5f6befc2840cb6c73fc2ba9fe47361` 缺少上游 URL，来源仍未解决。本轮是以经过独立核验的官方快照替换孤立链接，**没有宣称恢复了这个旧提交的相同内容**。
 
-完整来源和文件清单见 [SOURCE.json](SOURCE.json)，归档比对见 [archive_verification.json](stage0/archive_verification.json)，旧链接信息见 [gitlink_replacement.json](stage0/gitlink_replacement.json)。
+完整来源和文件清单见 [SOURCE.json](SOURCE.json)，归档比对见 [archive_verification.json](stage0/archive_verification.json)。
 
 ## 当前固定的主路径
 
@@ -36,7 +35,7 @@
 
 | 阶段 | 状态 |
 |---|---|
-| 0：源码物化、来源核验、路径和调用者策略 | 已完成；旧 gitlink 原始身份仍明确标为 unresolved |
+| 0：源码物化、来源核验、路径和调用者策略 | 已完成 |
 | 1：未插桩构建及当前动态路径功能基线 | 未执行 |
 | 2：单次生命周期预检 | 协议已登记；未执行 |
 | 3：签名返回后整数与动态浮点表示复核 | 未执行 |

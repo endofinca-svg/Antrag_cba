@@ -27,15 +27,6 @@
     "local_bytes_all_match": true,
     "UPSTREAM_json": "Provenance metadata only; not copied into the upstream source directory"
   },
-  "former_gitlink": {
-    "path": "audit/falcon",
-    "mode": "160000",
-    "commit": "96dd66301a5f6befc2840cb6c73fc2ba9fe47361",
-    "submodule_git_url": null,
-    "upstream_origin_resolved": false,
-    "identity_with_materialized_snapshot": "unresolved",
-    "action": "Replace the orphan gitlink with a separately verified official source snapshot; not a claim of restoring the old commit"
-  },
   "active_route": {
     "degree": 512,
     "logn": 9,

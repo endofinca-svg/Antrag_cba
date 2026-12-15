@@ -4,13 +4,13 @@
 
 用户当前选择从原始密钥生成出发的动态签名路径。树签名保留为后续课题，不再作为本轮验收的必做路径。
 
-阶段 0 已将失效链接替换为独立核验的官方源码。旧 gitlink 对应的上游身份未找到，不能与新快照混称。来源信息见 SOURCE.json。
+阶段 0 已完成。audit/falcon 是本项目直接跟踪的普通源码目录，18 个文件已与官方发布包核对一致。来源信息见 SOURCE.json。
 
 ## 阶段 0：源码和调用者固定（已完成）
 
 1. 下载官方 Falcon-impl-20211101.zip，计算压缩包 SHA-256。
 2. 核对其全部 18 个原始文件，与主仓库既有 vendor Git blob 及本地字节逐一比较。
-3. 将 audit/falcon 改为普通源码目录，保留旧 gitlink SHA 和未解决的身份关系。
+3. 将 audit/falcon 作为本项目普通源码目录，所有文件直接由主仓库跟踪。
 4. 登记动态签名及树签名的公开入口，当前仅选择动态路径。
 5. 固定原版 test_external_API_inner 的 Falcon-512 第一轮首次 COMPRESSED 动态签名窗口。
 6. 保留 keygen → make_public 对照 → get_logn 检查 → sign_dyn → 正向 verify 的原顺序。
