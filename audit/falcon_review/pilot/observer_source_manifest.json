@@ -1,0 +1,128 @@
+{
+  "scope": "17 unchanged upstream files, one patched test caller, two observer files",
+  "materialized_snapshot": {
+    "git_tree_sha": "f8133bc5c91a72d8386ca823f6c12626f05a31eb"
+  },
+  "files": [
+    {
+      "filename": "Makefile",
+      "size_bytes": 3553,
+      "sha256": "4440d82fe2b4607754bc176aedd76de0c361ec151bf7316422c15111a2d4f1b0",
+      "git_blob_sha": "238f5df7f7131e79612c51c109ee8dfe1486a6fa"
+    },
+    {
+      "filename": "README.txt",
+      "size_bytes": 5311,
+      "sha256": "60e6a228ef813a943d7fe24ccc169ee1029819bf9ae18d199978f94d3be231c8",
+      "git_blob_sha": "ae4c65164234bff910b37f29c49f001792c50cf5"
+    },
+    {
+      "filename": "codec.c",
+      "size_bytes": 12077,
+      "sha256": "01c33a46d0b53bbc532a052ca243e9d995cae88a358b9c9b88917f2a863c8f2c",
+      "git_blob_sha": "bfd8b3cb8d4fa046da5b3137b98fd22fe401c273"
+    },
+    {
+      "filename": "common.c",
+      "size_bytes": 7620,
+      "sha256": "5e0bd5caa0e4029c3d154ac816e03a12ad61910baa4ddc999d6f9f63507f17fa",
+      "git_blob_sha": "d0c1a40a09d7c0c819ce6e5bcbcc223c56a0fdae"
+    },
+    {
+      "filename": "config.h",
+      "size_bytes": 8239,
+      "sha256": "2d0a02fe1727b4cf36347b85cd06554c8418fa287ca6568a325cc5a173958c72",
+      "git_blob_sha": "8fc0eb2ed604406df5ddc2f76bb20e59e53b85b2"
+    },
+    {
+      "filename": "falcon.c",
+      "size_bytes": 19803,
+      "sha256": "71963824bb7ffe12dd24c2477f3a7b5bd6bb7c54637a975ab31eab7da082a0fd",
+      "git_blob_sha": "4c38130945c57c789858a797dd7e70bca6e44858"
+    },
+    {
+      "filename": "falcon.h",
+      "size_bytes": 32163,
+      "sha256": "dad8ed7c0dd2a69128d3f70df6fdd1775e89199de3f1f5dc972fbab5954d35f1",
+      "git_blob_sha": "de984d015ed59e2b2bf21d6d451642c688d1a8dd"
+    },
+    {
+      "filename": "fft.c",
+      "size_bytes": 35299,
+      "sha256": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a",
+      "git_blob_sha": "b1904b24cf1d9d955e7ba77fe0498bcc0460a1f8"
+    },
+    {
+      "filename": "fpr.c",
+      "size_bytes": 159352,
+      "sha256": "6b9cd10b6a849ecc4cfc1f2f159d147fc94df4545f571618f7ef8e78a2d26c48",
+      "git_blob_sha": "eb23a44b04865f382c5683d6e393d877cb5cf7fa"
+    },
+    {
+      "filename": "fpr.h",
+      "size_bytes": 27569,
+      "sha256": "f1d04e17b8c99ae6c649406d0379721b24db428d047c9bea3b26686806deca72",
+      "git_blob_sha": "c55b9563c6344b4ec7ee7ef3d800748b59a3f12f"
+    },
+    {
+      "filename": "inner.h",
+      "size_bytes": 37073,
+      "sha256": "ca4787ce08073ba3724515e0b856960c9abde5aec76fee0de1b862aa474e71c9",
+      "git_blob_sha": "88a84487d6f6e8f37912d2d1e37ff5f60a449928"
+    },
+    {
+      "filename": "keygen.c",
+      "size_bytes": 123292,
+      "sha256": "1a172953aef52c8dbdc24d1cf96b5f39a4771d10fe38e4aaa04d2721fa2172c9",
+      "git_blob_sha": "cf7de008cde2887abc81a6dd14afb86a093f3da0"
+    },
+    {
+      "filename": "lifecycle_probe.c",
+      "size_bytes": 2815,
+      "sha256": "90aade02d781fccaad9f1e779b4a02298ffde3e58dc75e5bcf509b7beb005c6c",
+      "git_blob_sha": "50d4cc0124290430c060120eac6a6bca1866a26f"
+    },
+    {
+      "filename": "lifecycle_probe.h",
+      "size_bytes": 454,
+      "sha256": "ea14f1cdc7f93bcafbc76b560e90da568d4da5c99ef429f1dbc6b9f938123e98",
+      "git_blob_sha": "fe6c07932be3adbc36e4feb87959290bdca5f421"
+    },
+    {
+      "filename": "rng.c",
+      "size_bytes": 9321,
+      "sha256": "7968e4049a747cea06f3fca468894a6d3066681c347ee2b2921c211576e76c08",
+      "git_blob_sha": "d2ecb7af7e5689bb509737338555506e3245ba68"
+    },
+    {
+      "filename": "shake.c",
+      "size_bytes": 29103,
+      "sha256": "3c7201d3ec42d37a2c5c3ef12994b8f88067d1038ee2a99fc40e616c58e1c6ad",
+      "git_blob_sha": "cfddc818c05cab75615fbc08c186b05b35fa6d00"
+    },
+    {
+      "filename": "sign.c",
+      "size_bytes": 40910,
+      "sha256": "79ed0e185b757459ffc8292aed1e79d71efd6a082600d8ba0984850eb039ed9a",
+      "git_blob_sha": "24fa8d677f749aa194d994a393a2539e68025b13"
+    },
+    {
+      "filename": "speed.c",
+      "size_bytes": 8723,
+      "sha256": "fa569072177a021951b3e38e2ae4ab862e17fed1d841bdcea0b5a167986e1605",
+      "git_blob_sha": "7b7f28ab25557b395650957f79a59ca78f0be032"
+    },
+    {
+      "filename": "test_falcon.c",
+      "size_bytes": 194804,
+      "sha256": "0cf2c2fa4801b314618fe55a420dc2e6e06bdba16f038b35914b25955387e5d7",
+      "git_blob_sha": "c093a43fa32371f8b7a3d7351c3dbee2a519fa3c"
+    },
+    {
+      "filename": "vrfy.c",
+      "size_bytes": 27953,
+      "sha256": "a7232f888c87f21a26ea612abc7c86a09236d28f148c9e8caa6c5f9a5744a77a",
+      "git_blob_sha": "c74a3dd3b9ca829d055a9ce4b922bf9ad9a6e117"
+    }
+  ]
+}

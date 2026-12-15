@@ -1,6 +1,6 @@
-# Falcon-512：阶段 1 功能基线已完成
+# Falcon-512：阶段 1 完成，阶段 2 部分完成
 
-`audit/falcon` 是本项目直接跟踪的普通源码目录，包含 **18 个未经修改的官方经典 Falcon 源文件**。阶段 0 的源码与调用者登记、阶段 1 的原版功能基线均已完成。完整原版测试已通过，整数生命周期及签名返回后的保留情况尚未测量。
+`audit/falcon` 是本项目直接跟踪的普通源码目录，包含 **18 个未经修改的官方经典 Falcon 源文件**。阶段 0、阶段 1 已完成。阶段 2 已完成源码语义审查和指定窗口的公开 API 事件检查；私钥与浮点内容完整性检查尚未执行，因此整个阶段 2 仍为 **部分完成**。
 
 ## 当前源码来源
 
@@ -41,17 +41,37 @@
 
 详见 [baseline_report.md](baseline_report.md)、[result.json](baseline/result.json)、[完整运行日志](baseline/run.log) 和 [独立证据复核](baseline_review.json)。
 
+## 阶段 2 已取得的事件证据
+
+[representation_inventory.json](representation_inventory.json) 区分六类表示及其来源、调用者所有权和正常工作区复用，[lifecycle_source_review.md](lifecycle_source_review.md) 给出源码依据。
+
+在独立观察副本中，仅为 `test_falcon.c` 增加公开事件记录。指定 `logn=9`、第 0 轮首次 COMPRESSED 动态签名的事件顺序为 **K → B → S → V**，相应公开返回值为 **0、9、0、0**；B 记录的是成功的 `falcon_get_logn()` 返回值。窗口内只保存四条固定大小元数据，全部原测试结束后才输出事件。
+
+观察构建完整执行原测试序列一次，13 项测试和两组 NIST KAT 通过；原测试输出与阶段 1 逐字一致。原目录的 18 个上游文件不变；临时观察副本包含 17 个未改上游文件、1 个按补丁修改的测试调用者及 2 个观察模块文件。
+
+结果见 [pilot_report.md](pilot_report.md)、[pilot/result.json](pilot/result.json)、[events.jsonl](pilot/events.jsonl) 和 [独立复核](pilot_review.json)。`public_event_check=passed` 只表示公开事件检查通过；`stage2_complete=false`，六类表示在四个边界的 24 项内容完整性均为 `not_checked`。观察器不读取、摘要、复制或定位秘密内容，事件成功不等于整数或 FFT 完整保留。
+
 ## 阶段状态
 
 | 阶段 | 状态 |
 |---|---|
 | 0：源码物化、来源核验、路径和调用者策略 | 已完成 |
 | 1：未插桩构建及当前动态路径功能基线 | 已完成；原版 13 项测试通过 |
-| 2：单次生命周期预检 | 协议已登记；未执行 |
+| 2：单次生命周期预检 | 部分完成：源码与公开事件已检查；内容完整性未检查 |
 | 3：签名返回后整数与动态浮点表示复核 | 未执行 |
 | 4：归属与论文模型结论 | 待运行证据 |
 
-阶段 0 的六项验收见 [stage0_report.md](stage0_report.md)，当前计划见 [PLAN.md](PLAN.md)。功能基线协议见 [baseline_protocol.json](baseline_protocol.json)，后续生命周期协议见 [protocol.json](protocol.json)。
+阶段 0 的六项验收见 [stage0_report.md](stage0_report.md)，当前计划见 [PLAN.md](PLAN.md)。功能基线协议见 [baseline_protocol.json](baseline_protocol.json)，整体研究协议见 [protocol.json](protocol.json)，本轮公开事件协议见 [lifecycle_protocol.json](lifecycle_protocol.json)。
+
+## 复跑公开 API 事件检查
+
+在项目根目录执行：
+
+```bash
+python3 audit/falcon_review/run_lifecycle.py
+```
+
+默认在 `results/` 下创建新的事件记录目录，也可用 `--output <新目录>` 指定。已有目录不会被覆盖。脚本运行完整测试流程，只观察一个选定窗口；该命令不执行私钥内容一致性或残留检查。事件检查成功时程序退出码为 0，但结构化阶段状态仍为 `partial`。
 
 ## 复跑功能基线
 

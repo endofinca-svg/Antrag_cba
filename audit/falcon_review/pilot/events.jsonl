@@ -1,0 +1,4 @@
+{"phase":"K","logn":9,"iteration":0,"preceding_operation":"falcon_keygen_make","public_result":0,"public_check_passed":true,"content_observation":"not_checked"}
+{"phase":"B","logn":9,"iteration":0,"preceding_operation":"falcon_get_logn","public_result":9,"public_check_passed":true,"content_observation":"not_checked"}
+{"phase":"S","logn":9,"iteration":0,"preceding_operation":"falcon_sign_dyn","public_result":0,"public_check_passed":true,"content_observation":"not_checked"}
+{"phase":"V","logn":9,"iteration":0,"preceding_operation":"falcon_verify","public_result":0,"public_check_passed":true,"content_observation":"not_checked"}

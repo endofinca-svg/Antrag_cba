@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "status": "source_inventory_complete_runtime_integrity_not_checked",
+  "reviewed_at_utc": "2026-12-15T03:59:42.631450+00:00",
+  "scope": "Source semantics, caller ownership, and normal workspace reuse only; no secret-content or memory-location observation",
+  "source_identity": {
+    "baseline_commit": "1d885d0b2b7c905ac941982f28c4f9c9b68b0355",
+    "source_directory": "audit/falcon",
+    "source_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c",
+    "manifest": "audit/falcon_review/SOURCE.json",
+    "inspected_source_files": [
+      {
+        "file": "audit/falcon/falcon.c",
+        "sha256": "71963824bb7ffe12dd24c2477f3a7b5bd6bb7c54637a975ab31eab7da082a0fd",
+        "size_bytes": 19803,
+        "matches_source_manifest": true
+      },
+      {
+        "file": "audit/falcon/falcon.h",
+        "sha256": "dad8ed7c0dd2a69128d3f70df6fdd1775e89199de3f1f5dc972fbab5954d35f1",
+        "size_bytes": 32163,
+        "matches_source_manifest": true
+      },
+      {
+        "file": "audit/falcon/sign.c",
+        "sha256": "79ed0e185b757459ffc8292aed1e79d71efd6a082600d8ba0984850eb039ed9a",
+        "size_bytes": 40910,
+        "matches_source_manifest": true
+      },
+      {
+        "file": "audit/falcon/test_falcon.c",
+        "sha256": "a1c5772cc6a6227c37f385313e020bc296243295e24a57f7b35e7b3241c64bdd",
+        "size_bytes": 194522,
+        "matches_source_manifest": true
+      }
+    ]
+  },
+  "selected_window": {
+    "caller": "test_external_API_inner",
+    "logn": 9,
+    "iteration": 0,
+    "signature_type": "FALCON_SIG_COMPRESSED",
+    "signature_occurrence": "first dynamic signature in current iteration",
+    "end": "immediate positive verification return",
+    "observation_count_interpretation": "One selected window within the complete original test process; not a one-signature process"
+  },
+  "boundaries": [
+    {
+      "id": "K",
+      "meaning": "Public key generation returned successfully"
+    },
+    {
+      "id": "B",
+      "meaning": "Public-key comparison and parameter check completed, before selected dynamic signature"
+    },
+    {
+      "id": "S",
+      "meaning": "Public dynamic signing API returned successfully, before immediate positive verification"
+    },
+    {
+      "id": "V",
+      "meaning": "Immediate positive verification returned successfully"
+    }
+  ],
+  "evidence_separation": {
+    "source_control_flow_expectations": "Static statements derived from the pinned original program, conditional on reaching the described successful path",
+    "runtime_integrity": "All entries are not_checked; no private values or private fingerprints were read or compared",
+    "public_api_events": "Reaching an API boundary can validate control flow but does not attest memory contents",
+    "allocation_vs_contents": "A caller-owned allocation remaining live does not establish historical representation integrity"
+  },
+  "representations": [
+    {
+      "id": "encoded_private_key",
+      "label_zh": "编码私钥",
+      "ownership_class": "caller_owned_key_output_and_signing_input",
+      "logical_members": [
+        "encoded f",
+        "encoded g",
+        "encoded F"
+      ],
+      "source_creation_operation": "falcon_keygen_make",
+      "source_semantics_zh": "公共生成成功路径产生编码私钥，动态签名将其作为输入；编码格式与四个完整解码整数数组不同。",
+      "normal_reuse_semantics_zh": "原测试在后续迭代生成新密钥时重新使用编码输出对象。",
+      "source_control_flow_expectations": {
+        "K": "initialized_by_successful_key_generation",
+        "B": "input_to_selected_dynamic_signature",
+        "S": "caller_owned_storage_not_released_in_selected_window",
+        "V": "caller_owned_storage_not_released_in_selected_window"
+      },
+      "runtime_integrity": {
+        "K": "not_checked",
+        "B": "not_checked",
+        "S": "not_checked",
+        "V": "not_checked"
+      },
+      "runtime_content_access_performed": false,
+      "source_references": [
+        {
+          "file": "audit/falcon/falcon.c",
+          "functions": [
+            "falcon_keygen_make",
+            "falcon_sign_dyn_finish"
+          ]
+        },
+        {
+          "file": "audit/falcon/test_falcon.c",
+          "functions": [
+            "test_external_API_inner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keygen_integer_intermediates",
+      "label_zh": "密钥生成整数中间量",
+      "ownership_class": "caller_owned_keygen_workspace",
+      "logical_members": [
+        "f",
+        "g",
+        "F"
+      ],
+      "source_creation_operation": "falcon_keygen_make",
+      "source_semantics_zh": "生成包装请求 f/g/F 输出并序列化；没有请求将 G 作为包装输出返回。内部可能形成的其他中间量不等于公共返回时的完整输出对象。",
+      "normal_reuse_semantics_zh": "当前调用还输出公钥，生成工作区在序列化私钥之后继续参与公钥计算和编码；不能视作内部所有整数表示的冻结快照。",
+      "source_control_flow_expectations": {
+        "K": "keygen_completed_and_workspace_normally_reused",
+        "B": "generation_operation_already_completed",
+        "S": "generation_operation_already_completed",
+        "V": "generation_operation_already_completed"
+      },
+      "runtime_integrity": {
+        "K": "not_checked",
+        "B": "not_checked",
+        "S": "not_checked",
+        "V": "not_checked"
+      },
+      "runtime_content_access_performed": false,
+      "source_references": [
+        {
+          "file": "audit/falcon/falcon.c",
+          "functions": [
+            "falcon_keygen_make"
+          ]
+        },
+        {
+          "file": "audit/falcon/test_falcon.c",
+          "functions": [
+            "test_external_API_inner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "make_public_integer_intermediates",
+      "label_zh": "公钥重新计算的整数中间量",
+      "ownership_class": "caller_owned_make_public_workspace",
+      "logical_members": [
+        "f",
+        "g"
+      ],
+      "source_creation_operation": "falcon_make_public",
+      "source_semantics_zh": "原版公钥对照会在该操作自己的工作区内形成所需整数中间表示；这不是动态签名的同一个存储实例。",
+      "normal_reuse_semantics_zh": "其内容属于公钥重新计算操作的内部工作状态，不能由操作成功推出返回后的内容完整性。",
+      "source_control_flow_expectations": {
+        "K": "make_public_not_yet_called_in_current_iteration",
+        "B": "make_public_and_public_key_comparison_completed",
+        "S": "make_public_operation_already_completed",
+        "V": "make_public_operation_already_completed"
+      },
+      "runtime_integrity": {
+        "K": "not_checked",
+        "B": "not_checked",
+        "S": "not_checked",
+        "V": "not_checked"
+      },
+      "runtime_content_access_performed": false,
+      "source_references": [
+        {
+          "file": "audit/falcon/falcon.c",
+          "functions": [
+            "falcon_make_public"
+          ]
+        },
+        {
+          "file": "audit/falcon/test_falcon.c",
+          "functions": [
+            "test_external_API_inner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dynamic_integer_basis",
+      "label_zh": "动态签名整数基",
+      "ownership_class": "caller_owned_dynamic_signing_workspace",
+      "logical_members": [
+        "f",
+        "g",
+        "F",
+        "G"
+      ],
+      "source_creation_operation": "falcon_sign_dyn_finish",
+      "source_semantics_zh": "动态签名的成功路径解码所需整数并补全完整整数基，然后用于签名计算。此结论描述成功路径的逻辑计算要求。",
+      "normal_reuse_semantics_zh": "下层签名通过只读整数参数使用该基；const、工作区仍被分配及未见显式清零均不单独证明 S/V 时点的原始内容完整。",
+      "source_control_flow_expectations": {
+        "K": "selected_dynamic_signature_not_started",
+        "B": "selected_dynamic_signature_not_started",
+        "S": "successful_api_path_requires_decoding_completion_and_use",
+        "V": "selected_dynamic_signature_and_positive_verification_completed"
+      },
+      "runtime_integrity": {
+        "K": "not_checked",
+        "B": "not_checked",
+        "S": "not_checked",
+        "V": "not_checked"
+      },
+      "runtime_content_access_performed": false,
+      "source_references": [
+        {
+          "file": "audit/falcon/falcon.c",
+          "functions": [
+            "falcon_sign_dyn",
+            "falcon_sign_dyn_finish"
+          ]
+        },
+        {
+          "file": "audit/falcon/sign.c",
+          "functions": [
+            "Zf(sign_dyn)",
+            "do_sign_dyn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dynamic_float_representations",
+      "label_zh": "动态浮点工作表示",
+      "ownership_class": "caller_owned_dynamic_signing_workspace",
+      "logical_members": [
+        "phase-dependent floating-point representations"
+      ],
+      "source_creation_operation": "do_sign_dyn",
+      "source_semantics_zh": "动态签名形成 FFT 表示，随后用于 Gram 矩阵、目标向量、采样及输出相关运算；不同阶段的表示含义不同。",
+      "normal_reuse_semantics_zh": "原程序执行原地改写、工作区复用和后续重算；不存在本清单已验证的全调用期间不变浮点缓存结论。",
+      "source_control_flow_expectations": {
+        "K": "selected_dynamic_signature_not_started",
+        "B": "selected_dynamic_signature_not_started",
+        "S": "dynamic_computation_completed_with_normal_workspace_reuse",
+        "V": "selected_dynamic_signature_and_positive_verification_completed"
+      },
+      "runtime_integrity": {
+        "K": "not_checked",
+        "B": "not_checked",
+        "S": "not_checked",
+        "V": "not_checked"
+      },
+      "runtime_content_access_performed": false,
+      "source_references": [
+        {
+          "file": "audit/falcon/sign.c",
+          "functions": [
+            "do_sign_dyn",
+            "Zf(sign_dyn)"
+          ]
+        },
+        {
+          "file": "audit/falcon/falcon.c",
+          "functions": [
+            "falcon_sign_dyn_finish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persistent_expanded_key",
+      "label_zh": "持久展开私钥",
+      "ownership_class": "caller_owned_expanded_key_buffer",
+      "logical_members": [
+        "expanded signing representation"
+      ],
+      "source_creation_operation": "falcon_expand_privkey",
+      "source_semantics_zh": "原版调用者预先分配对象；当前第一轮的展开调用发生在所选动态签名与正向验签窗口之后。",
+      "normal_reuse_semantics_zh": "同轮后续树签名使用展开对象；后续迭代不能将前一轮内容当作当前新密钥的展开表示。",
+      "source_control_flow_expectations": {
+        "K": "allocated_but_not_initialized_for_current_key_in_selected_window",
+        "B": "allocated_but_not_initialized_for_current_key_in_selected_window",
+        "S": "allocated_but_not_initialized_for_current_key_in_selected_window",
+        "V": "allocated_but_not_initialized_for_current_key_in_selected_window"
+      },
+      "runtime_integrity": {
+        "K": "not_checked",
+        "B": "not_checked",
+        "S": "not_checked",
+        "V": "not_checked"
+      },
+      "runtime_content_access_performed": false,
+      "source_references": [
+        {
+          "file": "audit/falcon/test_falcon.c",
+          "functions": [
+            "test_external_API_inner"
+          ]
+        },
+        {
+          "file": "audit/falcon/falcon.h",
+          "sections": [
+            "Encoded and expanded private keys"
+          ]
+        }
+      ]
+    }
+  ],
+  "caller_contract": {
+    "allocation_responsibility": "caller",
+    "clearing_responsibility": "caller, when relevant to application context",
+    "workspace_reuse_allowed_by_api": true,
+    "selected_original_caller_uses_separate_operation_workspaces": true,
+    "source_releases_after_test_loop": true,
+    "public_return_does_not_itself_release_caller_storage": true,
+    "source_references": [
+      {
+        "file": "audit/falcon/falcon.h",
+        "section": "TEMPORARY BUFFERS"
+      },
+      {
+        "file": "audit/falcon/test_falcon.c",
+        "function": "test_external_API_inner"
+      }
+    ]
+  },
+  "unmeasured_claims": [
+    "encoded_private_key_content_integrity_at_K_B_S_V",
+    "dynamic_integer_basis_content_integrity_at_S_V",
+    "specific_dynamic_float_representation_integrity_at_S_V",
+    "same_time_complete_integer_float_joint_presence",
+    "continuous_physical_residency",
+    "cold_boot_acquisition_or_recovery_success"
+  ],
+  "review_actions": {
+    "upstream_files_modified": 0,
+    "crypto_tests_executed": 0,
+    "builds_executed": 0,
+    "secret_values_or_fingerprints_read": false,
+    "addresses_offsets_or_retained_fragment_maps_produced": false
+  },
+  "companion_report": "lifecycle_source_review.md"
+}

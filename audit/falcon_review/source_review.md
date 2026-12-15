@@ -45,8 +45,8 @@ expkey 已被分配但尚未初始化；后续轮次可能还保留旧密钥展�
 
 二者均为原发行包程序，但不能由其中一个程序的行为推出所有 Falcon 调用者的行为。公共 API 也不规定独立展开密钥与工作区之间的固定距离。
 
-## 构建状态
+## 本文与后续执行记录
 
-[Makefile](../falcon/Makefile) 默认 Clang、O3；[config.h](../falcon/config.h) 支持多种后端。后续基线须记录实际编译器和实际生效的浮点后端，不能仅凭被条件编译包围的宏文本作判断。
+[Makefile](../falcon/Makefile) 默认 Clang、O3；[config.h](../falcon/config.h) 支持多种后端。阶段 1 已记录 GCC 14.2.0 和实际原生浮点配置，并完成原版功能基线，见 [baseline_report.md](baseline_report.md)。
 
-本轮未编译、未执行功能或保留实验。
+本文最初形成于源码预审阶段。后续已完成更细的 [表示与生命周期源码审查](lifecycle_source_review.md)，以及 [K/B/S/V 公开事件检查](pilot_report.md)。这些事件只记录公开返回值，没有读取或比较秘密内容；签名返回后的整数及浮点完整性仍未测量。

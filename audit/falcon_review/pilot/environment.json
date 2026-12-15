@@ -1,0 +1,92 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "libc": [
+    "glibc",
+    "2.41"
+  ],
+  "compiler_path": "/usr/bin/gcc",
+  "child_environment_policy": {
+    "locale": "C",
+    "removed_variable_names": [
+      "MAKEFLAGS",
+      "MFLAGS",
+      "GNUMAKEFLAGS",
+      "MAKEOVERRIDES",
+      "MAKEFILES",
+      "CC",
+      "CFLAGS",
+      "CPPFLAGS",
+      "LD",
+      "LDFLAGS",
+      "LIBS",
+      "CPATH",
+      "C_INCLUDE_PATH",
+      "CPLUS_INCLUDE_PATH",
+      "OBJC_INCLUDE_PATH",
+      "LIBRARY_PATH",
+      "COMPILER_PATH",
+      "GCC_EXEC_PREFIX",
+      "LD_PRELOAD",
+      "LD_LIBRARY_PATH",
+      "DEPENDENCIES_OUTPUT",
+      "SUNPRO_DEPENDENCIES"
+    ]
+  },
+  "tools": {
+    "compiler": {
+      "command": [
+        "gcc",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "gcc (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+    },
+    "compiler_target": {
+      "command": [
+        "gcc",
+        "-dumpmachine"
+      ],
+      "returncode": 0,
+      "output": "x86_64-linux-gnu"
+    },
+    "make": {
+      "command": [
+        "make",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "GNU Make 4.4.1\nBuilt for x86_64-pc-linux-gnu\nCopyright (C) 1988-2023 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law."
+    },
+    "linker": {
+      "command": [
+        "ld",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "GNU ld (GNU Binutils for Debian) 2.44\nCopyright (C) 2025 Free Software Foundation, Inc.\nThis program is free software; you may redistribute it under the terms of\nthe GNU General Public License version 3 or (at your option) a later version.\nThis program has absolutely no warranty."
+    },
+    "patch": {
+      "command": [
+        "patch",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "GNU patch 2.8\nCopyright 1989-2025 Free Software Foundation, Inc.\nCopyright 1984-1988 Larry Wall\n\nLicense GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\n\nWritten by Larry Wall and Paul Eggert"
+    }
+  },
+  "effective_macros": {
+    "DO_NIST_TESTS": "1",
+    "FALCON_AVX2": "0",
+    "FALCON_FMA": "0",
+    "FALCON_FPEMU": "0",
+    "FALCON_FPNATIVE": "1",
+    "FALCON_KG_CHACHA20": "0",
+    "FALCON_LE": "1",
+    "FALCON_UNALIGNED": "1",
+    "__DBL_MANT_DIG__": "53",
+    "__DBL_MAX_EXP__": "1024",
+    "__SIZEOF_DOUBLE__": "8"
+  }
+}

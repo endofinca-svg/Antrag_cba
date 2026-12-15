@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scope": "Public API control-flow events and defensive source review only; no cryptographic-content observation",
+  "requested_stage_completion": "partial: integer/float content integrity and retention not checked",
+  "source_directory": "audit/falcon",
+  "source_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c",
+  "baseline_protocol": "baseline_protocol.json",
+  "baseline_result": "baseline/result.json",
+  "observation_window": {
+    "caller": "test_external_API_inner",
+    "logn": 9,
+    "iteration": 0,
+    "signature_type": "FALCON_SIG_COMPRESSED",
+    "selection": "first dynamic signature and immediate positive verification",
+    "observed_keys": 1,
+    "observed_signatures": 1,
+    "whole_program_still_runs_original_full_test_suite": true,
+    "stop_observing_after": "V"
+  },
+  "original_source_files_modified": 0,
+  "temporary_copy_patch": {
+    "file": "lifecycle_observer.patch",
+    "only_original_file_changed": "test_falcon.c",
+    "expected_patched_sha256": "0cf2c2fa4801b314618fe55a420dc2e6e06bdba16f038b35914b25955387e5d7",
+    "original_api_calls_and_test_sequence_preserved": true
+  },
+  "observer": {
+    "files": [
+      "lifecycle_probe.h",
+      "lifecycle_probe.c"
+    ],
+    "extra_object": "lifecycle_probe.o",
+    "capacity": 4,
+    "accepted_inputs": [
+      "phase enum",
+      "public logn",
+      "public iteration number",
+      "public return value"
+    ],
+    "secret_or_workspace_pointer_arguments": false,
+    "crypto_content_reads": false,
+    "crypto_content_hashes": false,
+    "crypto_content_copies": false,
+    "addresses_or_offsets": false,
+    "random_generator_calls": false,
+    "file_io_inside_observation_window": false,
+    "events_written_after_full_test_suite": true
+  },
+  "expected_events": [
+    {
+      "phase": "K",
+      "logn": 9,
+      "iteration": 0,
+      "preceding_operation": "falcon_keygen_make",
+      "public_result": 0,
+      "public_check_passed": true,
+      "content_observation": "not_checked"
+    },
+    {
+      "phase": "B",
+      "logn": 9,
+      "iteration": 0,
+      "preceding_operation": "falcon_get_logn",
+      "public_result": 9,
+      "public_check_passed": true,
+      "content_observation": "not_checked"
+    },
+    {
+      "phase": "S",
+      "logn": 9,
+      "iteration": 0,
+      "preceding_operation": "falcon_sign_dyn",
+      "public_result": 0,
+      "public_check_passed": true,
+      "content_observation": "not_checked"
+    },
+    {
+      "phase": "V",
+      "logn": 9,
+      "iteration": 0,
+      "preceding_operation": "falcon_verify",
+      "public_result": 0,
+      "public_check_passed": true,
+      "content_observation": "not_checked"
+    }
+  ],
+  "representation_status": "All K/B/S/V cryptographic-content integrity entries remain not_checked; initialization and ownership statements from source are labeled source-derived",
+  "acceptance": [
+    "Original 18 source files unchanged before and after",
+    "Only the registered temporary test caller patch is applied; remaining 17 upstream files unchanged",
+    "Observer inputs and patched source unchanged across build/run",
+    "Same baseline compiler flags and effective cryptographic macros",
+    "Exactly K/B/S/V for the selected window, public results 0/9/0/0",
+    "Whole test exits zero and retains all 13 suite completions and both NIST KAT matches",
+    "Original test stdout matches the saved stage 1 output",
+    "No claim of completed content-integrity or retention pilot"
+  ]
+}

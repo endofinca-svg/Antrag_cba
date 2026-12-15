@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "stage1_functional_baseline_complete_lifecycle_not_executed",
+  "status": "stage2_partial_public_api_events_passed_content_not_checked",
   "degree": 512,
   "primary_endpoint": "Immediately after the public signing API returns successfully, before verification or caller workspace reuse.",
   "paths": [
@@ -68,7 +68,8 @@
     "keys": 1,
     "signatures": 1,
     "path": "dyn",
-    "status": "not_run"
+    "status": "content_integrity_not_run",
+    "count_semantics": "One selected observation window within the complete original test process"
   },
   "confirmation": {
     "keys": 10,
@@ -117,7 +118,7 @@
     "paper": "FrozenTRU: Cold Boot Attacks on NTRU-Based Hash-and-Sign Signatures",
     "page": 21,
     "statement": "The authors explicitly state that sign_dyn is not vulnerable to their expanded-key attack.",
-    "current_work": "Fixed-source and caller-policy audit plus completed original functional baseline; no lifecycle, memory or recovery result"
+    "current_work": "Fixed-source and caller-policy audit, original functional baseline, source lifecycle review and public API event checks; no secret-content integrity, retention or recovery result"
   },
   "functional_baseline": {
     "status": "passed",
@@ -129,5 +130,38 @@
     "complete_original_test_executions": 1,
     "selected_dynamic_route_functional_completion": true,
     "retention_observation": "not_run"
+  },
+  "integrity_reference_status": "Planned content-integrity method; not implemented by the public-event observer",
+  "public_event_pilot": {
+    "status": "passed",
+    "stage2_complete": false,
+    "protocol": "lifecycle_protocol.json",
+    "runner": "run_lifecycle.py",
+    "result": "pilot/result.json",
+    "report": "pilot_report.md",
+    "review": "pilot_review.json",
+    "observed_windows": 1,
+    "complete_test_program_executions": 1,
+    "event_order": [
+      "K",
+      "B",
+      "S",
+      "V"
+    ],
+    "public_results": [
+      0,
+      9,
+      0,
+      0
+    ],
+    "secret_content_access": false,
+    "content_integrity": "not_checked",
+    "joint_presence": "not_checked"
+  },
+  "source_lifecycle_review": {
+    "status": "complete",
+    "inventory": "representation_inventory.json",
+    "report": "lifecycle_source_review.md",
+    "evidence_type": "source_semantics_not_content_measurement"
   }
 }

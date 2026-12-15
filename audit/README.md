@@ -14,9 +14,11 @@
 ## Falcon-512
 
 - [`falcon/`](falcon/)：官方 Falcon-impl-20211101 的全部 18 个原始文件，已作为普通源码直接跟踪；压缩包及逐文件身份已重新核验。
-- [`falcon_review/`](falcon_review/)：阶段 0 的来源、调用者策略及阶段 1 的原版功能基线。当前主路径为原始密钥生成、动态签名和验签。
+- [`falcon_review/`](falcon_review/)：阶段 0 的来源、调用者策略，阶段 1 的原版功能基线，以及阶段 2 的源码生命周期审查和公开 API 事件检查。当前主路径为原始密钥生成、动态签名和验签。
 
-Falcon 阶段 1 已完成：在独立构建副本中完整运行原版 `test_falcon` 一次，13 项测试通过，包括 Falcon-512 和 Falcon-1024 两组 NIST KAT；18 个源码文件运行前后保持一致。完整结果见 [baseline_report.md](falcon_review/baseline_report.md)，当前来源见 [SOURCE.json](falcon_review/SOURCE.json)。整数生命周期和签名返回后的保留情况尚未测量。
+Falcon 阶段 1 已完成：在独立构建副本中完整运行原版 `test_falcon` 一次，13 项测试通过，包括 Falcon-512 和 Falcon-1024 两组 NIST KAT；18 个源码文件运行前后保持一致。完整结果见 [baseline_report.md](falcon_review/baseline_report.md)，当前来源见 [SOURCE.json](falcon_review/SOURCE.json)。
+
+阶段 2 **部分完成**：表示与生命周期源码清单已建立，指定动态签名窗口的 K/B/S/V 公开事件检查通过，观察构建的原测试输出与阶段 1 一致。观察器未读取私钥或浮点工作区内容；所有内容完整性和签名返回后的保留结论仍为 `not_checked`。实际执行与未完成项见 [pilot_report.md](falcon_review/pilot_report.md)。
 
 ## Mitaka
 
