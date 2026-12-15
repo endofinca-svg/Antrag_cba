@@ -1,0 +1,4 @@
+p01,p10,pairs,mean_fg_flipped_bits,observed_fg_bit_error_fraction,mean_fg_changed_coefficients,raw_exact_pairs,joint_exact_pairs,public_exact_four
+0.001,0.01,100,42.69,0.00521118164062,41.78,0,100,100
+0.001,0.05,100,194.96,0.023798828125,171.81,0,100,100
+0.001,0.1,100,384.09,0.0468859863281,300.9,0,100,100
