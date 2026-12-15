@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "runs": 3,
+ "iterations_per_run": 12,
+ "checks": {
+  "source_tree_matches_expected": true,
+  "patches_applied": true,
+  "probe_compiled": true,
+  "build_succeeded": true,
+  "all_runs_exit_zero_and_output_matches_baseline": true,
+  "entries_per_run": [
+   48
+  ],
+  "phases_present": [
+   "B",
+   "K",
+   "S",
+   "V"
+  ],
+  "stage_invariance_within_iteration": true,
+  "iteration_invariance_within_process": true,
+  "representative_sample_count": 3,
+  "source_tree_unchanged_after": true
+ },
+ "per_buffer": {
+  "privkey": {
+   "len": [
+    1281
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992583712,
+   "addr_max": 93824992583712,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    32
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 0,
+   "delta_max": 0,
+   "delta_values": [
+    0
+   ]
+  },
+  "pubkey": {
+   "len": [
+    897
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992581888,
+   "addr_max": 93824992581888,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    2304
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": -1824,
+   "delta_max": -1824,
+   "delta_values": [
+    -1824
+   ]
+  },
+  "sig": {
+   "len": [
+    651
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992585008,
+   "addr_max": 93824992585008,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    1328
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 1296,
+   "delta_max": 1296,
+   "delta_values": [
+    1296
+   ]
+  },
+  "expkey": {
+   "len": [
+    57352
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992613968,
+   "addr_max": 93824992613968,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    1616
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 30256,
+   "delta_max": 30256,
+   "delta_values": [
+    30256
+   ]
+  },
+  "tmpkg": {
+   "len": [
+    15879
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992596512,
+   "addr_max": 93824992596512,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    544
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 12800,
+   "delta_max": 12800,
+   "delta_values": [
+    12800
+   ]
+  },
+  "tmpmp": {
+   "len": [
+    3073
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992591968,
+   "addr_max": 93824992591968,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    96
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 8256,
+   "delta_max": 8256,
+   "delta_values": [
+    8256
+   ]
+  },
+  "tmpsd": {
+   "len": [
+    39943
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992671328,
+   "addr_max": 93824992671328,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    1632
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 87616,
+   "delta_max": 87616,
+   "delta_values": [
+    87616
+   ]
+  },
+  "tmpst": {
+   "len": [
+    25607
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992711280,
+   "addr_max": 93824992711280,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    624
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 127568,
+   "delta_max": 127568,
+   "delta_values": [
+    127568
+   ]
+  },
+  "tmpvv": {
+   "len": [
+    4097
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992736896,
+   "addr_max": 93824992736896,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    1664
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 153184,
+   "delta_max": 153184,
+   "delta_values": [
+    153184
+   ]
+  },
+  "tmpek": {
+   "len": [
+    26631
+   ],
+   "distinct_addr": 1,
+   "addr_min": 93824992741008,
+   "addr_max": 93824992741008,
+   "addr_range_kb": 0.0,
+   "distinct_page_off": 1,
+   "page_off": [
+    1680
+   ],
+   "distinct_delta_from_privkey": 1,
+   "delta_min": 157296,
+   "delta_max": 157296,
+   "delta_values": [
+    157296
+   ]
+  }
+ },
+ "inner_offsets": {
+  "tmpsd_float_ws_offset": {
+   "distinct": 1,
+   "values": [
+    3072
+   ]
+  },
+  "tmpsd_workspace_len": {
+   "distinct": 1,
+   "values": [
+    39943
+   ]
+  },
+  "expkey_body_offset": {
+   "distinct": 1,
+   "values": [
+    8
+   ]
+  },
+  "int_slot_step": {
+   "distinct": 1,
+   "values": [
+    512
+   ]
+  },
+  "stack_minus_heap": {
+   "distinct": 1,
+   "values": [
+    46912495764900
+   ]
+  }
+ },
+ "adjacent_gaps": {
+  "pubkey->privkey": {
+   "distinct": 1,
+   "values": [
+    927
+   ]
+  },
+  "privkey->sig": {
+   "distinct": 1,
+   "values": [
+    15
+   ]
+  },
+  "sig->tmpmp": {
+   "distinct": 1,
+   "values": [
+    6309
+   ]
+  },
+  "tmpmp->tmpkg": {
+   "distinct": 1,
+   "values": [
+    1471
+   ]
+  },
+  "tmpkg->expkey": {
+   "distinct": 1,
+   "values": [
+    1577
+   ]
+  },
+  "expkey->tmpsd": {
+   "distinct": 1,
+   "values": [
+    8
+   ]
+  },
+  "tmpsd->tmpst": {
+   "distinct": 1,
+   "values": [
+    9
+   ]
+  },
+  "tmpst->tmpvv": {
+   "distinct": 1,
+   "values": [
+    9
+   ]
+  },
+  "tmpvv->tmpek": {
+   "distinct": 1,
+   "values": [
+    15
+   ]
+  }
+ },
+ "representative_iteration0_phaseS": [
+  {
+   "run": 1,
+   "privkey": 93824992583712,
+   "tmpsd": 93824992671328,
+   "expkey": 93824992613968,
+   "float_ws": 93824992674400,
+   "float_ws_offset": 3072,
+   "tmpsd_page_off": 1632,
+   "expkey_page_off": 1616,
+   "stack_anchor": 140737488348612
+  },
+  {
+   "run": 2,
+   "privkey": 93824992583712,
+   "tmpsd": 93824992671328,
+   "expkey": 93824992613968,
+   "float_ws": 93824992674400,
+   "float_ws_offset": 3072,
+   "tmpsd_page_off": 1632,
+   "expkey_page_off": 1616,
+   "stack_anchor": 140737488348612
+  },
+  {
+   "run": 3,
+   "privkey": 93824992583712,
+   "tmpsd": 93824992671328,
+   "expkey": 93824992613968,
+   "float_ws": 93824992674400,
+   "float_ws_offset": 3072,
+   "tmpsd_page_off": 1632,
+   "expkey_page_off": 1616,
+   "stack_anchor": 140737488348612
+  }
+ ],
+ "per_run_buffer_map": [
+  {
+   "privkey": {
+    "addr": 93824992583712,
+    "delta_from_privkey": 0
+   },
+   "pubkey": {
+    "addr": 93824992581888,
+    "delta_from_privkey": -1824
+   },
+   "sig": {
+    "addr": 93824992585008,
+    "delta_from_privkey": 1296
+   },
+   "expkey": {
+    "addr": 93824992613968,
+    "delta_from_privkey": 30256
+   },
+   "tmpkg": {
+    "addr": 93824992596512,
+    "delta_from_privkey": 12800
+   },
+   "tmpmp": {
+    "addr": 93824992591968,
+    "delta_from_privkey": 8256
+   },
+   "tmpsd": {
+    "addr": 93824992671328,
+    "delta_from_privkey": 87616
+   },
+   "tmpst": {
+    "addr": 93824992711280,
+    "delta_from_privkey": 127568
+   },
+   "tmpvv": {
+    "addr": 93824992736896,
+    "delta_from_privkey": 153184
+   },
+   "tmpek": {
+    "addr": 93824992741008,
+    "delta_from_privkey": 157296
+   }
+  },
+  {
+   "privkey": {
+    "addr": 93824992583712,
+    "delta_from_privkey": 0
+   },
+   "pubkey": {
+    "addr": 93824992581888,
+    "delta_from_privkey": -1824
+   },
+   "sig": {
+    "addr": 93824992585008,
+    "delta_from_privkey": 1296
+   },
+   "expkey": {
+    "addr": 93824992613968,
+    "delta_from_privkey": 30256
+   },
+   "tmpkg": {
+    "addr": 93824992596512,
+    "delta_from_privkey": 12800
+   },
+   "tmpmp": {
+    "addr": 93824992591968,
+    "delta_from_privkey": 8256
+   },
+   "tmpsd": {
+    "addr": 93824992671328,
+    "delta_from_privkey": 87616
+   },
+   "tmpst": {
+    "addr": 93824992711280,
+    "delta_from_privkey": 127568
+   },
+   "tmpvv": {
+    "addr": 93824992736896,
+    "delta_from_privkey": 153184
+   },
+   "tmpek": {
+    "addr": 93824992741008,
+    "delta_from_privkey": 157296
+   }
+  },
+  {
+   "privkey": {
+    "addr": 93824992583712,
+    "delta_from_privkey": 0
+   },
+   "pubkey": {
+    "addr": 93824992581888,
+    "delta_from_privkey": -1824
+   },
+   "sig": {
+    "addr": 93824992585008,
+    "delta_from_privkey": 1296
+   },
+   "expkey": {
+    "addr": 93824992613968,
+    "delta_from_privkey": 30256
+   },
+   "tmpkg": {
+    "addr": 93824992596512,
+    "delta_from_privkey": 12800
+   },
+   "tmpmp": {
+    "addr": 93824992591968,
+    "delta_from_privkey": 8256
+   },
+   "tmpsd": {
+    "addr": 93824992671328,
+    "delta_from_privkey": 87616
+   },
+   "tmpst": {
+    "addr": 93824992711280,
+    "delta_from_privkey": 127568
+   },
+   "tmpvv": {
+    "addr": 93824992736896,
+    "delta_from_privkey": 153184
+   },
+   "tmpek": {
+    "addr": 93824992741008,
+    "delta_from_privkey": 157296
+   }
+  }
+ ]
+}

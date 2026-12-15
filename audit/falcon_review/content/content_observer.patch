@@ -1,0 +1,57 @@
+--- /tmp/falcon-content-bzbaf5ed/test_falcon.c.orig	2026-12-15 14:58:43.138085743 +0800
++++ test_falcon.c	2026-12-15 14:58:43.136085804 +0800
+@@ -37,6 +37,7 @@
+ 
+ #include "inner.h"
+ #include "falcon.h"
++#include "content_probe.h"
+ 
+ /*
+  * If using ChaCha20 during keygen, then we don't generate the same
+@@ -3836,6 +3837,7 @@
+ 	sigpad = xmalloc(sig_len);
+ 	sigct = xmalloc(sigct_len);
+ 	expkey = xmalloc(expkey_len);
++	cp_arm(expkey, expkey_len, (logn == 9));
+ 
+ 	tmpkg_len = FALCON_TMPSIZE_KEYGEN(logn);
+ 	tmpmp_len = FALCON_TMPSIZE_MAKEPUB(logn);
+@@ -3862,6 +3864,9 @@
+ 			fprintf(stderr, "keygen failed: %d\n", r);
+ 			exit(EXIT_FAILURE);
+ 		}
++		cp_mark(CP_K, logn, i, privkey, privkey_len,
++			tmpkg, tmpkg_len, NULL, 0, NULL, 0,
++			pubkey, pubkey_len, expkey, expkey_len);
+ 		memset(pubkey2, 0xFF, pubkey_len);
+ 		r = falcon_make_public(pubkey2, pubkey_len,
+ 			privkey, privkey_len, tmpmp, tmpmp_len);
+@@ -3876,6 +3881,9 @@
+ 			fprintf(stderr, "get_logn failed: %d\n", r);
+ 			exit(EXIT_FAILURE);
+ 		}
++		cp_mark(CP_B, logn, i, privkey, privkey_len,
++			NULL, 0, tmpmp, tmpmp_len, NULL, 0,
++			pubkey, pubkey_len, expkey, expkey_len);
+ 
+ 		sig_len = FALCON_SIG_COMPRESSED_MAXSIZE(logn);
+ 		memset(sig, 0, sig_len);
+@@ -3886,12 +3894,18 @@
+ 			fprintf(stderr, "sign_dyn failed: %d\n", r);
+ 			exit(EXIT_FAILURE);
+ 		}
++		cp_mark(CP_S, logn, i, privkey, privkey_len,
++			NULL, 0, NULL, 0, tmpsd, tmpsd_len,
++			pubkey, pubkey_len, expkey, expkey_len);
+ 		r = falcon_verify(sig, sig_len, FALCON_SIG_COMPRESSED,
+ 			pubkey, pubkey_len, "data1", 5, tmpvv, tmpvv_len);
+ 		if (r != 0) {
+ 			fprintf(stderr, "verify failed: %d\n", r);
+ 			exit(EXIT_FAILURE);
+ 		}
++		cp_mark(CP_V, logn, i, privkey, privkey_len,
++			NULL, 0, NULL, 0, tmpsd, tmpsd_len,
++			pubkey, pubkey_len, expkey, expkey_len);
+ 		if (logn >= 5) {
+ 			/*
+ 			 * At very low degrees, it may happen that the

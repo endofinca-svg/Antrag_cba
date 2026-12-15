@@ -1,0 +1,12 @@
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o test_falcon.o test_falcon.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o codec.o codec.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o common.o common.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o falcon.o falcon.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o fft.o fft.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o fpr.o fpr.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o keygen.o keygen.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o rng.o rng.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o shake.o shake.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o sign.o sign.c
+gcc -Wall -Wextra -Wshadow -Wundef -O3  -c -o vrfy.o vrfy.c
+gcc  -o test_falcon test_falcon.o codec.o common.o falcon.o fft.o fpr.o keygen.o rng.o shake.o sign.o vrfy.o address_probe.o -lm

@@ -51,6 +51,27 @@
 
 结果见 [pilot_report.md](pilot_report.md)、[pilot/result.json](pilot/result.json)、[events.jsonl](pilot/events.jsonl) 和 [独立复核](pilot_review.json)。`public_event_check=passed` 只表示公开事件检查通过；`stage2_complete=false`，六类表示在四个边界的 24 项内容完整性均为 `not_checked`。观察器不读取、摘要、复制或定位秘密内容，事件成功不等于整数或 FFT 完整保留。
 
+## 阶段 3 内容测量结果（本轮新增）
+
+在独立副本中仅对 `test_falcon.c` 增加四个边界的测量调用，新增 `content_probe.c/.h` 读取调用者缓冲并与同一把密钥的独立解码结果比较。测量窗口为 `logn=9` 第 0 轮首次 COMPRESSED 动态签名及紧随的正向验签，1 把密钥、1 次签名。原版 13 组测试与两组 NIST KAT 输出与阶段 1 逐字节一致，18 个上游文件运行前后不变，17 项验收全部通过。
+
+| 观测项 | 实测值 |
+|---|---|
+| 编码私钥（1281 B） | K/B/S/V 完全一致 |
+| 动态整数基 `f,g,F,G`（S 与 V） | 4 × 512/512 逐字节一致 |
+| 动态浮点四槽位（S 与 V） | 三个 4096/4096 完整；`FFT(g)` 槽位 3075/4096，1021 B 被 `s1` 覆盖 |
+| 整数与浮点联合存在 | `integer_full_float_partial`（整数全项 + 3/4 浮点槽位） |
+| 持久展开缓冲（57352 B） | 窗口内未初始化，且在四点均不等于当前密钥的展开结果 |
+| 密钥生成工作区（K） | `f,g` 完好；`F` 槽位已被公钥系数占用（1024/1024 与 h 相同） |
+
+24 项内容完整性中 14 项取得测值、5 项 not_applicable、5 项 not_sampled；后两者都不读作“完好”。复跑：`python3 audit/falcon_review/run_content_check.py --output <新目录>`。完整记录见 [content_report.md](content_report.md) 与 [content/result.json](content/result.json)；只读证据复核见 [evidence_review.md](evidence_review.md)。
+
+### 地址与间隔观测（同窗口）
+
+10 个独立进程 × 每进程 12 轮 × K/B/S/V 边界，共 480 个采样、4800 条地址记录。十块缓冲在同一进程内始终位于一段 **181.4 KB 连续堆区**；K/B/S/V 四个边界与 12 轮迭代的地址完全不变（一次分配、循环复用）。跨进程绝对地址 10/10 不同，跨度 14.0 TiB；但**页内偏移与相邻间隔 10/10 完全相同**，`tmpsd` 内浮点工作区恒在 `+3072`、整数槽位步长恒为 512、展开体恒在 `expkey+8`。关闭 ASLR（`setarch x86_64 -R`）后 3 次运行地址完全一致，说明变化唯一来源是内核随机化。
+
+结论：绝对地址不可预测，块内几何完全确定。详见 [address_report.md](address_report.md)、[address/analysis.json](address/analysis.json)。
+
 ## 阶段状态
 
 | 阶段 | 状态 |
@@ -58,7 +79,7 @@
 | 0：源码物化、来源核验、路径和调用者策略 | 已完成 |
 | 1：未插桩构建及当前动态路径功能基线 | 已完成；原版 13 项测试通过 |
 | 2：单次生命周期预检 | 部分完成：源码与公开事件已检查；内容完整性未检查 |
-| 3：签名返回后整数与动态浮点表示复核 | 未执行 |
+| 3：签名返回后整数与动态浮点表示复核 | 已完成单窗口内容测量（1 把密钥 × 1 次签名）；10 把 × 3 次队列未执行 |
 | 4：归属与论文模型结论 | 待运行证据 |
 
 阶段 0 的六项验收见 [stage0_report.md](stage0_report.md)，当前计划见 [PLAN.md](PLAN.md)。功能基线协议见 [baseline_protocol.json](baseline_protocol.json)，整体研究协议见 [protocol.json](protocol.json)，本轮公开事件协议见 [lifecycle_protocol.json](lifecycle_protocol.json)。

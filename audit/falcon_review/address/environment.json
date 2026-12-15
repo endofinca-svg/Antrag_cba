@@ -1,0 +1,20 @@
+{
+ "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+ "machine": "x86_64",
+ "gcc": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+ "cflags": [
+  "-Wall",
+  "-Wextra",
+  "-Wshadow",
+  "-Wundef",
+  "-O3"
+ ],
+ "runs": 10,
+ "run_prefix": "",
+ "randomize_va_space": "2",
+ "iterations_per_run": 12,
+ "scope": "logn=9 external API section, 12 keys per process, K/B/S/V boundaries",
+ "probe_reads_memory_content": false,
+ "probe_reads_pointer_values": true,
+ "aslr_note": "每个 run 是独立的 exec，堆基址由内核随机化"
+}

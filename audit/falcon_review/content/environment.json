@@ -1,0 +1,21 @@
+{
+ "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+ "machine": "x86_64",
+ "python": "3.10.12",
+ "tools": {
+  "gcc": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "make": "GNU Make 4.3"
+ },
+ "cflags": [
+  "-Wall",
+  "-Wextra",
+  "-Wshadow",
+  "-Wundef",
+  "-O3"
+ ],
+ "obj_list": "codec.o common.o falcon.o fft.o fpr.o keygen.o rng.o shake.o sign.o vrfy.o content_probe.o",
+ "probe_scope": "logn=9, iteration=0, first COMPRESSED dyn sign, immediate positive verify",
+ "probe_reads_secret_content": true,
+ "probe_modifies_observed_buffers": false,
+ "probe_writes_canary_into_expanded_key_buffer": true
+}

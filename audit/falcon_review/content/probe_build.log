@@ -1,0 +1,4 @@
+content_probe.c: In function ‘cp_mark’:
+content_probe.c:226:41: warning: unused parameter ‘makepub_tmp_len’ [-Wunused-parameter]
+  226 |         const void *makepub_tmp, size_t makepub_tmp_len,
+      |                                  ~~~~~~~^~~~~~~~~~~~~~~
