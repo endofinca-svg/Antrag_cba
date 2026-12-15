@@ -43,7 +43,7 @@
     ],
     "workspace_policy": "Separate original caller workspaces for generation, make-public, dynamic signing and verification",
     "expanded_key_state_in_selected_window": "Allocated by caller but not yet initialized for the current key",
-    "runtime_status": "not_run"
+    "stage0_runtime_status": "not_run"
   },
   "files": [
     {

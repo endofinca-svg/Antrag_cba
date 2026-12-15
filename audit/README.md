@@ -14,9 +14,9 @@
 ## Falcon-512
 
 - [`falcon/`](falcon/)：官方 Falcon-impl-20211101 的全部 18 个原始文件，已作为普通源码直接跟踪；压缩包及逐文件身份已重新核验。
-- [`falcon_review/`](falcon_review/)：阶段 0 的来源、调用者策略及验收记录。当前主路径为原始密钥生成、动态签名和验签；新的构建及保留实验尚未执行。
+- [`falcon_review/`](falcon_review/)：阶段 0 的来源、调用者策略及阶段 1 的原版功能基线。当前主路径为原始密钥生成、动态签名和验签。
 
-Falcon 源码准备已完成。后续编译和实验直接使用 `audit/falcon/`；当前来源及逐文件校验记录见 [SOURCE.json](falcon_review/SOURCE.json)。
+Falcon 阶段 1 已完成：在独立构建副本中完整运行原版 `test_falcon` 一次，13 项测试通过，包括 Falcon-512 和 Falcon-1024 两组 NIST KAT；18 个源码文件运行前后保持一致。完整结果见 [baseline_report.md](falcon_review/baseline_report.md)，当前来源见 [SOURCE.json](falcon_review/SOURCE.json)。整数生命周期和签名返回后的保留情况尚未测量。
 
 ## Mitaka
 

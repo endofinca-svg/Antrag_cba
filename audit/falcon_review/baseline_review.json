@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "review_type": "Independent read-only source and saved-evidence review",
+  "reviewer": "falcon_baseline_review peer agent",
+  "reviewed_at_utc": "2026-12-15T03:18:39.577346+00:00",
+  "status": "passed",
+  "scope": "Stage 1 unchanged original Falcon functional baseline only",
+  "review_actions": {
+    "crypto_tests_executed": 0,
+    "builds_executed": 0,
+    "upstream_files_modified": 0,
+    "runner_imported_or_executed": false,
+    "only_file_written": "audit/falcon_review/baseline_review.json"
+  },
+  "checks": [
+    {
+      "name": "input_hashes_match_current_files",
+      "passed": true,
+      "detail": {
+        "audit/falcon_review/run_baseline.py": true,
+        "audit/falcon_review/baseline_protocol.json": true,
+        "audit/falcon_review/SOURCE.json": true
+      }
+    },
+    {
+      "name": "evidence_hashes_match_current_files",
+      "passed": true,
+      "detail": {
+        "build.log": true,
+        "compiler_macros.log": true,
+        "environment.json": true,
+        "run.log": true
+      }
+    },
+    {
+      "name": "recorded_result_passed",
+      "passed": true,
+      "detail": "No recorded failed gate; all 14 recorded gates are true."
+    },
+    {
+      "name": "fixed_source_identity_recorded",
+      "passed": true,
+      "detail": {
+        "baseline_commit": "14a537bcfd92121b466d7e2465f5eb2c27e97656",
+        "source_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c"
+      }
+    },
+    {
+      "name": "process_exit_records",
+      "passed": true,
+      "detail": {
+        "preprocess": true,
+        "build": true,
+        "run": true
+      }
+    },
+    {
+      "name": "one_test_process_recorded",
+      "passed": true,
+      "detail": "The reviewed runner obtains exit codes from Popen.wait; the execution counter callback occurs only after successful Popen."
+    },
+    {
+      "name": "runner_syntax_and_start_counter_reviewed",
+      "passed": true,
+      "detail": "Read-only syntax parse succeeded; Popen-before-callback ordering inspected."
+    },
+    {
+      "name": "all_13_output_lines_match_original_source",
+      "passed": true,
+      "detail": {
+        "line_count": 13,
+        "lines": [
+          {
+            "label": "Test SHAKE256:",
+            "exact_match": true
+          },
+          {
+            "label": "Test encode/decode:",
+            "exact_match": true
+          },
+          {
+            "label": "Test verify:",
+            "exact_match": true
+          },
+          {
+            "label": "Test RNG:",
+            "exact_match": true
+          },
+          {
+            "label": "Test floating-point (block):",
+            "exact_match": true
+          },
+          {
+            "label": "Test polynomials:",
+            "exact_match": true
+          },
+          {
+            "label": "Test half-Gaussian sampler:",
+            "exact_match": true
+          },
+          {
+            "label": "Test sampler:",
+            "exact_match": true
+          },
+          {
+            "label": "Test sign:",
+            "exact_match": true
+          },
+          {
+            "label": "Test keygen:",
+            "exact_match": true
+          },
+          {
+            "label": "Test external API:",
+            "exact_match": true
+          },
+          {
+            "label": "Test NIST KAT (512):",
+            "exact_match": true
+          },
+          {
+            "label": "Test NIST KAT (1024):",
+            "exact_match": true
+          }
+        ],
+        "expectations_derived_from": "Pinned original test_falcon.c, independently of runner.assess_output"
+      }
+    },
+    {
+      "name": "external_api_exact_completion",
+      "passed": true,
+      "detail": "All logn values 1 through 10 have exactly 12 completion dots, followed by done."
+    },
+    {
+      "name": "nist_kats_exact_completion",
+      "passed": true,
+      "detail": {
+        "512": "a57400cbaee7109358859a56c735a3cf048a9da2",
+        "1024": "affdeb3aa83bf9a2039fa9c17d65fd3e3b9828e2",
+        "rounds_each": 100
+      }
+    },
+    {
+      "name": "all_11_compile_and_link_commands_match",
+      "passed": true,
+      "detail": {
+        "compile_count": 11,
+        "link_count": 1,
+        "speed_target_built": false
+      }
+    },
+    {
+      "name": "effective_macros_independently_parsed",
+      "passed": true,
+      "detail": {
+        "FALCON_FPNATIVE": "1",
+        "FALCON_FPEMU": "0",
+        "FALCON_AVX2": "0",
+        "FALCON_FMA": "0",
+        "FALCON_KG_CHACHA20": "0",
+        "DO_NIST_TESTS": "1",
+        "__SIZEOF_DOUBLE__": "8",
+        "__DBL_MANT_DIG__": "53",
+        "__DBL_MAX_EXP__": "1024"
+      }
+    },
+    {
+      "name": "current_source_rehashed_independently",
+      "passed": true,
+      "detail": {
+        "file_count": 18,
+        "source_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c"
+      }
+    },
+    {
+      "name": "all_four_before_after_source_records_match",
+      "passed": true,
+      "detail": {
+        "original_before": true,
+        "build_copy_before": true,
+        "original_after": true,
+        "build_copy_after": true
+      }
+    },
+    {
+      "name": "all_12_build_artifact_identities_recorded",
+      "passed": true,
+      "detail": {
+        "objects": 11,
+        "executables": 1,
+        "executable_sha256": "53bb646ab5f2f2067ae48204779389a684f171f0ce031bce77237f3d0a9eff5a",
+        "validation_level": "Recorded identity completeness; artifact bytes are no longer present after runner cleanup."
+      }
+    },
+    {
+      "name": "functional_scope_does_not_claim_retention",
+      "passed": true,
+      "detail": "No memory, lifetime, cold-boot, address or recovery experiment was executed or inferred by this review."
+    }
+  ],
+  "examined_file_identities": {
+    "audit/falcon_review/baseline/result.json": {
+      "size_bytes": 32989,
+      "sha256": "654d4d6450fd32178fd1ae830b187fa864c4b45c62081d773944f85edec05956"
+    },
+    "audit/falcon_review/baseline/environment.json": {
+      "size_bytes": 2687,
+      "sha256": "de026ec11bcfc73178c92c32b98736ab27fb0678b09c3c624fb79c9c9b85a0cc"
+    },
+    "audit/falcon_review/baseline/build.log": {
+      "size_bytes": 797,
+      "sha256": "96d527a5575080e80a59ccde1d60bb891372e4e51575fb927f319cb3302faec6"
+    },
+    "audit/falcon_review/baseline/run.log": {
+      "size_bytes": 1808,
+      "sha256": "5482aa842daef163a9a98c5a7e65170832f61011fa68fb581ffe44f750e66690"
+    },
+    "audit/falcon_review/baseline/compiler_macros.log": {
+      "size_bytes": 84738,
+      "sha256": "284e7c8c71543c3edab0f5b9c391696df7c301dd14590ab6156f865e433885ee"
+    },
+    "audit/falcon_review/run_baseline.py": {
+      "size_bytes": 15789,
+      "sha256": "e5d251c77b9e61bd5b219b002efdf0acf9d3b2019ee530b2635cc1e8bf04ca99"
+    },
+    "audit/falcon_review/baseline_protocol.json": {
+      "size_bytes": 2939,
+      "sha256": "6c1cf589f4830b1895dc9f2dfdc5299979cd4fd05d3b2514681d76fd18bbc2a2"
+    },
+    "audit/falcon_review/SOURCE.json": {
+      "size_bytes": 6798,
+      "sha256": "5a0cafc85baf23d4a7d04c5598d6100f48febef3995a5599d57bc3dbcc419bb4"
+    },
+    "audit/falcon/Makefile": {
+      "size_bytes": 3553,
+      "sha256": "4440d82fe2b4607754bc176aedd76de0c361ec151bf7316422c15111a2d4f1b0"
+    },
+    "audit/falcon/README.txt": {
+      "size_bytes": 5311,
+      "sha256": "60e6a228ef813a943d7fe24ccc169ee1029819bf9ae18d199978f94d3be231c8"
+    },
+    "audit/falcon/codec.c": {
+      "size_bytes": 12077,
+      "sha256": "01c33a46d0b53bbc532a052ca243e9d995cae88a358b9c9b88917f2a863c8f2c"
+    },
+    "audit/falcon/common.c": {
+      "size_bytes": 7620,
+      "sha256": "5e0bd5caa0e4029c3d154ac816e03a12ad61910baa4ddc999d6f9f63507f17fa"
+    },
+    "audit/falcon/config.h": {
+      "size_bytes": 8239,
+      "sha256": "2d0a02fe1727b4cf36347b85cd06554c8418fa287ca6568a325cc5a173958c72"
+    },
+    "audit/falcon/falcon.c": {
+      "size_bytes": 19803,
+      "sha256": "71963824bb7ffe12dd24c2477f3a7b5bd6bb7c54637a975ab31eab7da082a0fd"
+    },
+    "audit/falcon/falcon.h": {
+      "size_bytes": 32163,
+      "sha256": "dad8ed7c0dd2a69128d3f70df6fdd1775e89199de3f1f5dc972fbab5954d35f1"
+    },
+    "audit/falcon/fft.c": {
+      "size_bytes": 35299,
+      "sha256": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a"
+    },
+    "audit/falcon/fpr.c": {
+      "size_bytes": 159352,
+      "sha256": "6b9cd10b6a849ecc4cfc1f2f159d147fc94df4545f571618f7ef8e78a2d26c48"
+    },
+    "audit/falcon/fpr.h": {
+      "size_bytes": 27569,
+      "sha256": "f1d04e17b8c99ae6c649406d0379721b24db428d047c9bea3b26686806deca72"
+    },
+    "audit/falcon/inner.h": {
+      "size_bytes": 37073,
+      "sha256": "ca4787ce08073ba3724515e0b856960c9abde5aec76fee0de1b862aa474e71c9"
+    },
+    "audit/falcon/keygen.c": {
+      "size_bytes": 123292,
+      "sha256": "1a172953aef52c8dbdc24d1cf96b5f39a4771d10fe38e4aaa04d2721fa2172c9"
+    },
+    "audit/falcon/rng.c": {
+      "size_bytes": 9321,
+      "sha256": "7968e4049a747cea06f3fca468894a6d3066681c347ee2b2921c211576e76c08"
+    },
+    "audit/falcon/shake.c": {
+      "size_bytes": 29103,
+      "sha256": "3c7201d3ec42d37a2c5c3ef12994b8f88067d1038ee2a99fc40e616c58e1c6ad"
+    },
+    "audit/falcon/sign.c": {
+      "size_bytes": 40910,
+      "sha256": "79ed0e185b757459ffc8292aed1e79d71efd6a082600d8ba0984850eb039ed9a"
+    },
+    "audit/falcon/speed.c": {
+      "size_bytes": 8723,
+      "sha256": "fa569072177a021951b3e38e2ae4ab862e17fed1d841bdcea0b5a167986e1605"
+    },
+    "audit/falcon/test_falcon.c": {
+      "size_bytes": 194522,
+      "sha256": "a1c5772cc6a6227c37f385313e020bc296243295e24a57f7b35e7b3241c64bdd"
+    },
+    "audit/falcon/vrfy.c": {
+      "size_bytes": 27953,
+      "sha256": "a7232f888c87f21a26ea612abc7c86a09236d28f148c9e8caa6c5f9a5744a77a"
+    }
+  },
+  "independently_rehashed_source_files": [
+    {
+      "filename": "Makefile",
+      "size_bytes": 3553,
+      "sha256": "4440d82fe2b4607754bc176aedd76de0c361ec151bf7316422c15111a2d4f1b0",
+      "git_blob_sha": "238f5df7f7131e79612c51c109ee8dfe1486a6fa",
+      "matches_manifest": true
+    },
+    {
+      "filename": "README.txt",
+      "size_bytes": 5311,
+      "sha256": "60e6a228ef813a943d7fe24ccc169ee1029819bf9ae18d199978f94d3be231c8",
+      "git_blob_sha": "ae4c65164234bff910b37f29c49f001792c50cf5",
+      "matches_manifest": true
+    },
+    {
+      "filename": "codec.c",
+      "size_bytes": 12077,
+      "sha256": "01c33a46d0b53bbc532a052ca243e9d995cae88a358b9c9b88917f2a863c8f2c",
+      "git_blob_sha": "bfd8b3cb8d4fa046da5b3137b98fd22fe401c273",
+      "matches_manifest": true
+    },
+    {
+      "filename": "common.c",
+      "size_bytes": 7620,
+      "sha256": "5e0bd5caa0e4029c3d154ac816e03a12ad61910baa4ddc999d6f9f63507f17fa",
+      "git_blob_sha": "d0c1a40a09d7c0c819ce6e5bcbcc223c56a0fdae",
+      "matches_manifest": true
+    },
+    {
+      "filename": "config.h",
+      "size_bytes": 8239,
+      "sha256": "2d0a02fe1727b4cf36347b85cd06554c8418fa287ca6568a325cc5a173958c72",
+      "git_blob_sha": "8fc0eb2ed604406df5ddc2f76bb20e59e53b85b2",
+      "matches_manifest": true
+    },
+    {
+      "filename": "falcon.c",
+      "size_bytes": 19803,
+      "sha256": "71963824bb7ffe12dd24c2477f3a7b5bd6bb7c54637a975ab31eab7da082a0fd",
+      "git_blob_sha": "4c38130945c57c789858a797dd7e70bca6e44858",
+      "matches_manifest": true
+    },
+    {
+      "filename": "falcon.h",
+      "size_bytes": 32163,
+      "sha256": "dad8ed7c0dd2a69128d3f70df6fdd1775e89199de3f1f5dc972fbab5954d35f1",
+      "git_blob_sha": "de984d015ed59e2b2bf21d6d451642c688d1a8dd",
+      "matches_manifest": true
+    },
+    {
+      "filename": "fft.c",
+      "size_bytes": 35299,
+      "sha256": "e61a5af0b998f9701e5de783899eb2dffb0169fc78ce38574f1a9975bf15ad0a",
+      "git_blob_sha": "b1904b24cf1d9d955e7ba77fe0498bcc0460a1f8",
+      "matches_manifest": true
+    },
+    {
+      "filename": "fpr.c",
+      "size_bytes": 159352,
+      "sha256": "6b9cd10b6a849ecc4cfc1f2f159d147fc94df4545f571618f7ef8e78a2d26c48",
+      "git_blob_sha": "eb23a44b04865f382c5683d6e393d877cb5cf7fa",
+      "matches_manifest": true
+    },
+    {
+      "filename": "fpr.h",
+      "size_bytes": 27569,
+      "sha256": "f1d04e17b8c99ae6c649406d0379721b24db428d047c9bea3b26686806deca72",
+      "git_blob_sha": "c55b9563c6344b4ec7ee7ef3d800748b59a3f12f",
+      "matches_manifest": true
+    },
+    {
+      "filename": "inner.h",
+      "size_bytes": 37073,
+      "sha256": "ca4787ce08073ba3724515e0b856960c9abde5aec76fee0de1b862aa474e71c9",
+      "git_blob_sha": "88a84487d6f6e8f37912d2d1e37ff5f60a449928",
+      "matches_manifest": true
+    },
+    {
+      "filename": "keygen.c",
+      "size_bytes": 123292,
+      "sha256": "1a172953aef52c8dbdc24d1cf96b5f39a4771d10fe38e4aaa04d2721fa2172c9",
+      "git_blob_sha": "cf7de008cde2887abc81a6dd14afb86a093f3da0",
+      "matches_manifest": true
+    },
+    {
+      "filename": "rng.c",
+      "size_bytes": 9321,
+      "sha256": "7968e4049a747cea06f3fca468894a6d3066681c347ee2b2921c211576e76c08",
+      "git_blob_sha": "d2ecb7af7e5689bb509737338555506e3245ba68",
+      "matches_manifest": true
+    },
+    {
+      "filename": "shake.c",
+      "size_bytes": 29103,
+      "sha256": "3c7201d3ec42d37a2c5c3ef12994b8f88067d1038ee2a99fc40e616c58e1c6ad",
+      "git_blob_sha": "cfddc818c05cab75615fbc08c186b05b35fa6d00",
+      "matches_manifest": true
+    },
+    {
+      "filename": "sign.c",
+      "size_bytes": 40910,
+      "sha256": "79ed0e185b757459ffc8292aed1e79d71efd6a082600d8ba0984850eb039ed9a",
+      "git_blob_sha": "24fa8d677f749aa194d994a393a2539e68025b13",
+      "matches_manifest": true
+    },
+    {
+      "filename": "speed.c",
+      "size_bytes": 8723,
+      "sha256": "fa569072177a021951b3e38e2ae4ab862e17fed1d841bdcea0b5a167986e1605",
+      "git_blob_sha": "7b7f28ab25557b395650957f79a59ca78f0be032",
+      "matches_manifest": true
+    },
+    {
+      "filename": "test_falcon.c",
+      "size_bytes": 194522,
+      "sha256": "a1c5772cc6a6227c37f385313e020bc296243295e24a57f7b35e7b3241c64bdd",
+      "git_blob_sha": "2af88bfd19c5c90aac8c59adca883f50f06f9882",
+      "matches_manifest": true
+    },
+    {
+      "filename": "vrfy.c",
+      "size_bytes": 27953,
+      "sha256": "a7232f888c87f21a26ea612abc7c86a09236d28f148c9e8caa6c5f9a5744a77a",
+      "git_blob_sha": "c74a3dd3b9ca829d055a9ce4b922bf9ad9a6e117",
+      "matches_manifest": true
+    }
+  ],
+  "recorded_build_artifact_identities": {
+    "test_falcon.o": {
+      "size_bytes": 175896,
+      "sha256": "f4d30f8e3a33049d02bdf487e2953a556e45373f912787c9ee96898ba3c8cf75"
+    },
+    "codec.o": {
+      "size_bytes": 4104,
+      "sha256": "bddd3d1fa2851414a6893de278dbfa2e461b30225a6aa80bf15102fdd687db0f"
+    },
+    "common.o": {
+      "size_bytes": 3352,
+      "sha256": "eac5bb48a93a683b1c0496f58cf9340682bfc80dc3b1fc2d77662ccf714486a9"
+    },
+    "falcon.o": {
+      "size_bytes": 15384,
+      "sha256": "a88d06a7740cc4af2267af0135b2328b3ba635f13af2727a89ffeb895f3ace1c"
+    },
+    "fft.o": {
+      "size_bytes": 13664,
+      "sha256": "7301da5b65c7103bcdcf04dd3394f190e0b0b4e830fb8b7650ab8e83c797939f"
+    },
+    "fpr.o": {
+      "size_bytes": 17448,
+      "sha256": "efa68abcaabe2c5fd2076eaf4d93e6a793e3aa900fcb65e03c00395b204b1278"
+    },
+    "keygen.o": {
+      "size_bytes": 73872,
+      "sha256": "480f6e70f26e7a6ed10fb5099334d1135e4df43ccb5af3db20e343b02d238a19"
+    },
+    "rng.o": {
+      "size_bytes": 3456,
+      "sha256": "18dca96c0e125cca38375dcf36bd5b1d863d3056b15b6ea6a7df0f522faa489e"
+    },
+    "shake.o": {
+      "size_bytes": 5872,
+      "sha256": "961d0142df292a3a50c9a3cfeb75c8fcd30497f9baab9f9a5c85d8c47ad4a9b0"
+    },
+    "sign.o": {
+      "size_bytes": 29768,
+      "sha256": "2e31d0abf10a30ecd24fb560e6d7d22a0f852c585881be46d96c8e34b88d81d3"
+    },
+    "vrfy.o": {
+      "size_bytes": 34032,
+      "sha256": "2deb534dc45caeaa17b596661c20252a8123cdedf7c973ce3c3073141f5c92af"
+    },
+    "test_falcon": {
+      "size_bytes": 327688,
+      "sha256": "53bb646ab5f2f2067ae48204779389a684f171f0ce031bce77237f3d0a9eff5a"
+    }
+  },
+  "falcon_512_external_api_counts": {
+    "completed_rounds": 12,
+    "keygen_api_calls": 12,
+    "dynamic_sign_api_calls": 36,
+    "tree_sign_api_calls": 36,
+    "count_basis": "Fixed source control flow plus exact completed public-API output and successful process exit; not independent statistical samples."
+  },
+  "limitations": [
+    "This is an independent review of saved process records and their producing runner, not a second execution or external runtime attestation.",
+    "The runner removed its temporary build directory. The executable and 11 objects were hashed during the recorded run; this review checks the identity records but cannot rehash those removed artifacts.",
+    "Current original source bytes were independently rehashed. Historical temporary-copy bytes before and after execution are supported by the runner records and reviewed implementation, not by retained build-copy files.",
+    "No inference is made about integer-key lifetime, memory residency, address relationships, post-signature remnants, cold-boot acquisition, or recovery success.",
+    "The original suite uses deterministic test seeds; the Falcon-512 counts are API-call coverage, not independent sampling or performance measurements."
+  ]
+}

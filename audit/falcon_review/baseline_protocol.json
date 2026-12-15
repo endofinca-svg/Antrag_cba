@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "scope": "Uninstrumented original Falcon functional baseline; no lifecycle or memory observation",
+  "source_directory": "audit/falcon",
+  "source_manifest": "audit/falcon_review/SOURCE.json",
+  "source_tree_sha": "9470c307c3d8320f7e4dc670c8d1cf19a7f6f85c",
+  "build": {
+    "command": ["make", "CC=gcc", "LD=gcc", "LIBS=-lm", "test_falcon"],
+    "compiler": "gcc",
+    "cflags": ["-Wall", "-Wextra", "-Wshadow", "-Wundef", "-O3"],
+    "ldflags": [],
+    "libs": ["-lm"],
+    "object_stems": ["test_falcon", "codec", "common", "falcon", "fft", "fpr", "keygen", "rng", "shake", "sign", "vrfy"],
+    "timeout_seconds": 300,
+    "temporary_copy": true,
+    "upstream_source_changes": false
+  },
+  "expected_effective_macros": {
+    "FALCON_FPNATIVE": "1",
+    "FALCON_FPEMU": "0",
+    "FALCON_AVX2": "0",
+    "FALCON_FMA": "0",
+    "FALCON_KG_CHACHA20": "0",
+    "DO_NIST_TESTS": "1",
+    "__SIZEOF_DOUBLE__": "8",
+    "__DBL_MANT_DIG__": "53",
+    "__DBL_MAX_EXP__": "1024"
+  },
+  "run": {
+    "command": ["./test_falcon"],
+    "timeout_seconds": 1800,
+    "executions": 1,
+    "speed_program": false,
+    "new_signing_driver": false,
+    "suite_labels": [
+      "Test SHAKE256:",
+      "Test encode/decode:",
+      "Test verify:",
+      "Test RNG:",
+      "Test floating-point (block):",
+      "Test polynomials:",
+      "Test half-Gaussian sampler:",
+      "Test sampler:",
+      "Test sign:",
+      "Test keygen:",
+      "Test external API:",
+      "Test NIST KAT (512):",
+      "Test NIST KAT (1024):"
+    ],
+    "floating_point_block_digest": "77cea0ea343b8c1c578af7c9fa3267b6",
+    "external_api_logn_values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "external_api_rounds_per_logn": 12,
+    "kat_rounds_per_degree": 100,
+    "kat_expected_digests": {
+      "512": "a57400cbaee7109358859a56c735a3cf048a9da2",
+      "1024": "affdeb3aa83bf9a2039fa9c17d65fd3e3b9828e2"
+    }
+  },
+  "primary_route": {
+    "caller": "test_external_API_inner",
+    "logn": 9,
+    "iteration": 0,
+    "sequence": ["falcon_keygen_make", "falcon_make_public and comparison", "falcon_get_logn check", "first COMPRESSED falcon_sign_dyn", "immediate positive falcon_verify"],
+    "evidence": "Successful completion of the unchanged original external API test and real process exit zero",
+    "randomness": "Original deterministic test PRNG; no claim of statistically independent samples"
+  },
+  "acceptance": [
+    "Original and build-copy sources match the fixed manifest before and after execution",
+    "Git HEAD records the expected ordinary source tree",
+    "Actual compile and link commands match this protocol",
+    "Effective macros match the recorded native binary64 profile and enable NIST tests",
+    "Build and complete original test each exit zero without timeout or signal",
+    "All 13 original test suites complete; external API and both KAT lines match",
+    "Record executable and all 11 object-file SHA-256 hashes"
+  ]
+}

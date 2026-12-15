@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "stage0_complete_runtime_not_executed",
+  "status": "stage1_functional_baseline_complete_lifecycle_not_executed",
   "degree": 512,
   "primary_endpoint": "Immediately after the public signing API returns successfully, before verification or caller workspace reuse.",
   "paths": [
@@ -117,6 +117,17 @@
     "paper": "FrozenTRU: Cold Boot Attacks on NTRU-Based Hash-and-Sign Signatures",
     "page": 21,
     "statement": "The authors explicitly state that sign_dyn is not vulnerable to their expanded-key attack.",
-    "current_work": "Source provenance and caller-policy audit only; no recovery result"
+    "current_work": "Fixed-source and caller-policy audit plus completed original functional baseline; no lifecycle, memory or recovery result"
+  },
+  "functional_baseline": {
+    "status": "passed",
+    "protocol": "baseline_protocol.json",
+    "runner": "run_baseline.py",
+    "result": "baseline/result.json",
+    "report": "baseline_report.md",
+    "independent_evidence_review": "baseline_review.json",
+    "complete_original_test_executions": 1,
+    "selected_dynamic_route_functional_completion": true,
+    "retention_observation": "not_run"
   }
 }
