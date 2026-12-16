@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "analysis_type": "scalar_metrics_only",
+  "status": "incomplete",
+  "comparison_complete": false,
+  "new_recovery_experiments_run_by_this_tool": false,
+  "expected_records": 600,
+  "provided_records": 0,
+  "measured_records": 0,
+  "not_run_records": 0,
+  "missing_rows": 600,
+  "measurement_context": null,
+  "groups": [
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "method": "integer_reference",
+      "expected_cases": 100,
+      "provided_cases": 0,
+      "measured_cases": 0,
+      "missing_rows": 100,
+      "not_run": 0,
+      "completed": 0,
+      "wrong_completed": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "observed_successes": 0,
+      "complete": false,
+      "success_rate": null,
+      "all_measured_wall_seconds": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "successful_wall_seconds_conditional": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "trusted_diagnostics": {
+        "rows_with_counts": 0,
+        "nonempty_sets": 0,
+        "empty_sets": 0,
+        "all_correct_nonempty_sets": 0,
+        "all_correct_nonempty_rate": null,
+        "mean_trusted_total": null,
+        "mean_unfixed": null,
+        "observed_wrong_total": null
+      }
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "method": "joint_primary_fft",
+      "expected_cases": 100,
+      "provided_cases": 0,
+      "measured_cases": 0,
+      "missing_rows": 100,
+      "not_run": 0,
+      "completed": 0,
+      "wrong_completed": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "observed_successes": 0,
+      "complete": false,
+      "success_rate": null,
+      "all_measured_wall_seconds": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "successful_wall_seconds_conditional": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "trusted_diagnostics": {
+        "rows_with_counts": 0,
+        "nonempty_sets": 0,
+        "empty_sets": 0,
+        "all_correct_nonempty_sets": 0,
+        "all_correct_nonempty_rate": null,
+        "mean_trusted_total": null,
+        "mean_unfixed": null,
+        "observed_wrong_total": null
+      }
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "method": "integer_reference",
+      "expected_cases": 100,
+      "provided_cases": 0,
+      "measured_cases": 0,
+      "missing_rows": 100,
+      "not_run": 0,
+      "completed": 0,
+      "wrong_completed": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "observed_successes": 0,
+      "complete": false,
+      "success_rate": null,
+      "all_measured_wall_seconds": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "successful_wall_seconds_conditional": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "trusted_diagnostics": {
+        "rows_with_counts": 0,
+        "nonempty_sets": 0,
+        "empty_sets": 0,
+        "all_correct_nonempty_sets": 0,
+        "all_correct_nonempty_rate": null,
+        "mean_trusted_total": null,
+        "mean_unfixed": null,
+        "observed_wrong_total": null
+      }
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "method": "joint_primary_fft",
+      "expected_cases": 100,
+      "provided_cases": 0,
+      "measured_cases": 0,
+      "missing_rows": 100,
+      "not_run": 0,
+      "completed": 0,
+      "wrong_completed": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "observed_successes": 0,
+      "complete": false,
+      "success_rate": null,
+      "all_measured_wall_seconds": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "successful_wall_seconds_conditional": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "trusted_diagnostics": {
+        "rows_with_counts": 0,
+        "nonempty_sets": 0,
+        "empty_sets": 0,
+        "all_correct_nonempty_sets": 0,
+        "all_correct_nonempty_rate": null,
+        "mean_trusted_total": null,
+        "mean_unfixed": null,
+        "observed_wrong_total": null
+      }
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "method": "integer_reference",
+      "expected_cases": 100,
+      "provided_cases": 0,
+      "measured_cases": 0,
+      "missing_rows": 100,
+      "not_run": 0,
+      "completed": 0,
+      "wrong_completed": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "observed_successes": 0,
+      "complete": false,
+      "success_rate": null,
+      "all_measured_wall_seconds": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "successful_wall_seconds_conditional": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "trusted_diagnostics": {
+        "rows_with_counts": 0,
+        "nonempty_sets": 0,
+        "empty_sets": 0,
+        "all_correct_nonempty_sets": 0,
+        "all_correct_nonempty_rate": null,
+        "mean_trusted_total": null,
+        "mean_unfixed": null,
+        "observed_wrong_total": null
+      }
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "method": "joint_primary_fft",
+      "expected_cases": 100,
+      "provided_cases": 0,
+      "measured_cases": 0,
+      "missing_rows": 100,
+      "not_run": 0,
+      "completed": 0,
+      "wrong_completed": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "observed_successes": 0,
+      "complete": false,
+      "success_rate": null,
+      "all_measured_wall_seconds": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "successful_wall_seconds_conditional": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "trusted_diagnostics": {
+        "rows_with_counts": 0,
+        "nonempty_sets": 0,
+        "empty_sets": 0,
+        "all_correct_nonempty_sets": 0,
+        "all_correct_nonempty_rate": null,
+        "mean_trusted_total": null,
+        "mean_unfixed": null,
+        "observed_wrong_total": null
+      }
+    }
+  ],
+  "paired": [
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "expected_pairs": 100,
+      "measured_pairs": 0,
+      "comparison_complete": false,
+      "n11": null,
+      "n10": null,
+      "n01": null,
+      "n00": null,
+      "mcnemar_p_two_sided": null
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "expected_pairs": 100,
+      "measured_pairs": 0,
+      "comparison_complete": false,
+      "n11": null,
+      "n10": null,
+      "n01": null,
+      "n00": null,
+      "mcnemar_p_two_sided": null
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "expected_pairs": 100,
+      "measured_pairs": 0,
+      "comparison_complete": false,
+      "n11": null,
+      "n10": null,
+      "n01": null,
+      "n00": null,
+      "mcnemar_p_two_sided": null
+    }
+  ],
+  "success_by_time": [],
+  "interpretation": {
+    "n10": "integer_reference succeeds; joint_primary_fft does not",
+    "n01": "joint_primary_fft succeeds; integer_reference does not",
+    "missing_results": "Missing and not_run entries are not observed failures; their rates remain null.",
+    "timing": "All measured wall times include errors and timeouts. Successful-only times are conditional diagnostics.",
+    "curve": "Only fully measured pairs at a rate are plotted, with all expected cases in the denominator.",
+    "verification": "Complete means coverage and scalar declaration consistency only. Hashes, information permissions and outcomes are submitted declarations; underlying data and recovery methods are not independently checked.",
+    "independence": "The three rates reuse keys; they are not independent sets of keys."
+  },
+  "input_file": "results_template.csv",
+  "input_sha256": "5a778ed2b2beb342e471944d3c0c80a7a7ad3bb829bd57348112b60b35410a94"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "source_commit": "7a1d53ce492ff9d716971acfd457ae089e876a62",
+  "scope": "scalar archive review and metrics validation only",
+  "python_version": "3.12.16",
+  "archive_validation": {
+    "status": "passed",
+    "source_git_blobs_verified": 5,
+    "historical_polynomial_rows": 120,
+    "historical_main_rows": 300,
+    "original_summaries_matched": 3
+  },
+  "unit_tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 6,
+    "exit_code": 0,
+    "scope": "synthetic scalar fixtures; no recovery execution",
+    "independent_review": "passed"
+  },
+  "empty_template_check": {
+    "command": "python3 compare_metrics.py --input results_template.csv --output-dir results/new_comparison --require-complete",
+    "expected_exit_code": 2,
+    "observed_exit_code": 2,
+    "status": "incomplete",
+    "measured_records": 0,
+    "expected_records": 600,
+    "all_group_success_rates_are_null": true,
+    "success_curve_data_rows": 0
+  },
+  "new_recovery_executions": 0,
+  "comparison_complete": false,
+  "artifact_sha256": {
+    ".gitignore": "6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b",
+    "README.md": "6691f35d536fab562fa7955e835a63b025cdac1f5fd496aac8d7e00357355bca",
+    "case_manifest.csv": "0e2f05561def25626d5c85301abf31005906a1eb3dab06aa1c8e812ddc2f19ea",
+    "compare_metrics.py": "b034831233f3e9761e7e648db0b080db1ff430bc5ed54c0067434b0c3c849f6b",
+    "protocol.json": "8ed4a95cde72ab167a89c3a2d4bcede2b9d40ae4201f4d3d0a601f46966bf7ea",
+    "protocol.md": "b424d3a30c94238ee23ad46af1cddf18ed1aaf616a4445a538eb9a2fa56b93e8",
+    "report.md": "4d01bf1b71285beb31d623b105deea3c2adf63d1c439bd4ee9b096dfb749a385",
+    "results/archived_evidence.json": "1488cb577cee1a2565dba933da7e65b5d5f69c6464bbd4942371873dfbe051f8",
+    "results/historical_main_summary.csv": "1c3b033aef53655ba4ad442c4ab5f85d1ae51ef0b29a17d98ab05b6771f73844",
+    "results/historical_paired_summary.csv": "968637168854f877a14e93f3130d601ba82487cb087da79ed48a84a857f05f52",
+    "results/historical_timing_summary.csv": "b9a59428d5dd218ad153e7ab2b2d33ed5964689ee9a256a37c63ec8da56172d8",
+    "results/new_comparison/paired_summary.csv": "eee98257eb39573a5b45b62a673ebc19541784dc8af6028d1150b10085c6d97d",
+    "results/new_comparison/success_by_time.csv": "67b069a58c6d71fee4c40d70baa83e5305379328b523c9797274a93889beeda4",
+    "results/new_comparison/summary.json": "96bec5dc75f374a4975fdbe11f081caf3810491c9cb74811e7c55947fe61ec69",
+    "results_template.csv": "5a778ed2b2beb342e471944d3c0c80a7a7ad3bb829bd57348112b60b35410a94",
+    "review_archives.py": "bc77338ec5ae9620fc25aa332c657dca642ba8c1c16cdf6a2e714b917cc2d89d",
+    "source_manifest.json": "26bcf562610af23c70f81f12bc4e426bc117a9a158204fd75117b97131e7e0a5",
+    "tests/test_compare_metrics.py": "cac91e714c323c5266b9eba6dd5e3be041e1ce3caf8f547868760af566c44403"
+  }
+}

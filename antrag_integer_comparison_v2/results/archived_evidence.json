@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "status": "historical_scalars_recounted",
+  "comparison_status": "incomplete_no_new_measurements",
+  "new_recovery_executions": 0,
+  "scope": "Recomputed from five scalar CSVs; not an independent validation of private-key outputs or input isolation.",
+  "source_commit": "7a1d53ce492ff9d716971acfd457ae089e876a62",
+  "review_date": "2026-12-16",
+  "source_files": [
+    {
+      "path": "antrag_integer_baseline_review/paired_counts.csv",
+      "git_blob_sha1": "940c77222223471b34560469234eb8da321d7f47",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/paired_counts.csv",
+      "bytes": 4832,
+      "sha256": "666abd986bda03c4cca7fe6a8b8a97ed0135993c01a33610035854cc7d61f5c3",
+      "git_blob_verified": true
+    },
+    {
+      "path": "antrag_integer_baseline_review/main_counts.csv",
+      "git_blob_sha1": "9b8329e27b33ec142d013bc4301c7550f4879268",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/main_counts.csv",
+      "bytes": 12764,
+      "sha256": "29389da11646dcb43bbf0521715aa4a4fc4182db7cb73179d2b0819a2cb1f861",
+      "git_blob_verified": true
+    },
+    {
+      "path": "antrag_integer_baseline_review/comparison.csv",
+      "git_blob_sha1": "6201eeaa3cfdf9c8b8c9593973b509d9e32704e0",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/comparison.csv",
+      "bytes": 603,
+      "sha256": "968637168854f877a14e93f3130d601ba82487cb087da79ed48a84a857f05f52",
+      "git_blob_verified": true
+    },
+    {
+      "path": "antrag_integer_baseline_review/main_summary.csv",
+      "git_blob_sha1": "10eba85b269c85a4a66458e0167bf29bedd6c2cd",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/main_summary.csv",
+      "bytes": 308,
+      "sha256": "1c3b033aef53655ba4ad442c4ab5f85d1ae51ef0b29a17d98ab05b6771f73844",
+      "git_blob_verified": true
+    },
+    {
+      "path": "antrag_integer_baseline_review/times.csv",
+      "git_blob_sha1": "b69990d42a78f28f602e17a5d97589a6e8bd8ca1",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/times.csv",
+      "bytes": 593,
+      "sha256": "b9a59428d5dd218ad153e7ab2b2d33ed5964689ee9a256a37c63ec8da56172d8",
+      "git_blob_verified": true
+    }
+  ],
+  "source_summaries_match": true,
+  "historical_paired": {
+    "polynomial_rows": 120,
+    "cases": 60,
+    "distinct_keys": 20,
+    "rates": 3
+  },
+  "historical_main": {
+    "case_rows": 300,
+    "distinct_keys": 100,
+    "rates": 3
+  },
+  "new_primary_comparison": {
+    "scope": "initial_delivery_snapshot; external comparison metrics are not loaded by this archive reviewer",
+    "expected_cases": 300,
+    "expected_method_records": 600,
+    "measured_integer_reference_records": 0,
+    "measured_joint_end_to_end_records": 0,
+    "success_rate_integer_reference": null,
+    "success_rate_joint_end_to_end": null,
+    "speedup": null
+  },
+  "input_identity": "No per-case observation hashes in the scalar archives; blank manifest hashes are not proof of pairing.",
+  "historical_timing_scope": "Sum of two internal polynomial timers; not end-to-end latency; no cross-cohort speed ratio.",
+  "comparisons": [
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "pairs": 20,
+      "raw_errors_total": 875,
+      "raw_coef_accuracy": 0.957275390625,
+      "raw_exact_pairs": 0,
+      "map_errors_total": 443,
+      "map_coef_accuracy": 0.978369140625,
+      "map_exact_pairs": 0,
+      "joint_errors_total": 0,
+      "joint_coef_accuracy": 1.0,
+      "joint_exact_pairs": 20,
+      "map_errors_min": 16,
+      "map_errors_median": 21.5,
+      "map_errors_mean": 22.15,
+      "map_errors_max": 29,
+      "joint_only_success": 20,
+      "map_only_success": 0,
+      "mcnemar_p_two_sided": 1.9073486328125e-06
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "pairs": 20,
+      "raw_errors_total": 3432,
+      "raw_coef_accuracy": 0.832421875,
+      "raw_exact_pairs": 0,
+      "map_errors_total": 1695,
+      "map_coef_accuracy": 0.917236328125,
+      "map_exact_pairs": 0,
+      "joint_errors_total": 0,
+      "joint_coef_accuracy": 1.0,
+      "joint_exact_pairs": 20,
+      "map_errors_min": 69,
+      "map_errors_median": 85.0,
+      "map_errors_mean": 84.75,
+      "map_errors_max": 100,
+      "joint_only_success": 20,
+      "map_only_success": 0,
+      "mcnemar_p_two_sided": 1.9073486328125e-06
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "pairs": 20,
+      "raw_errors_total": 6053,
+      "raw_coef_accuracy": 0.704443359375,
+      "raw_exact_pairs": 0,
+      "map_errors_total": 3139,
+      "map_coef_accuracy": 0.846728515625,
+      "map_exact_pairs": 0,
+      "joint_errors_total": 0,
+      "joint_coef_accuracy": 1.0,
+      "joint_exact_pairs": 20,
+      "map_errors_min": 139,
+      "map_errors_median": 157.0,
+      "map_errors_mean": 156.95,
+      "map_errors_max": 180,
+      "joint_only_success": 20,
+      "map_only_success": 0,
+      "mcnemar_p_two_sided": 1.9073486328125e-06
+    }
+  ],
+  "main_summary": [
+    {
+      "p01": 0.001,
+      "p10": 0.01,
+      "pairs": 100,
+      "mean_fg_flipped_bits": 42.69,
+      "observed_fg_bit_error_fraction": 0.005211181640625,
+      "mean_fg_changed_coefficients": 41.78,
+      "raw_exact_pairs": 0,
+      "joint_exact_pairs": 100,
+      "public_exact_four": 100
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.05,
+      "pairs": 100,
+      "mean_fg_flipped_bits": 194.96,
+      "observed_fg_bit_error_fraction": 0.023798828125,
+      "mean_fg_changed_coefficients": 171.81,
+      "raw_exact_pairs": 0,
+      "joint_exact_pairs": 100,
+      "public_exact_four": 100
+    },
+    {
+      "p01": 0.001,
+      "p10": 0.1,
+      "pairs": 100,
+      "mean_fg_flipped_bits": 384.09,
+      "observed_fg_bit_error_fraction": 0.046885986328125,
+      "mean_fg_changed_coefficients": 300.9,
+      "raw_exact_pairs": 0,
+      "joint_exact_pairs": 100,
+      "public_exact_four": 100
+    }
+  ],
+  "internal_timing_summary": [
+    {
+      "cohort": "paired20",
+      "p01": 0.001,
+      "p10": 0.01,
+      "pairs": 20,
+      "mean_iterations_per_poly": 4.725,
+      "mean_internal_s_per_poly": 1.8921314963,
+      "mean_sum_s": 3.7842629926,
+      "median_sum_s": 3.5983993190000003,
+      "p95_sum_s": 5.9744173703
+    },
+    {
+      "cohort": "main100",
+      "p01": 0.001,
+      "p10": 0.01,
+      "pairs": 100,
+      "mean_iterations_per_poly": 4.65,
+      "mean_internal_s_per_poly": 2.65540212088,
+      "mean_sum_s": 5.31080424176,
+      "median_sum_s": 4.806108393,
+      "p95_sum_s": 8.493923774450002
+    },
+    {
+      "cohort": "paired20",
+      "p01": 0.001,
+      "p10": 0.05,
+      "pairs": 20,
+      "mean_iterations_per_poly": 5.2,
+      "mean_internal_s_per_poly": 2.065657189025,
+      "mean_sum_s": 4.13131437805,
+      "median_sum_s": 3.8011616265,
+      "p95_sum_s": 6.1340285449
+    },
+    {
+      "cohort": "main100",
+      "p01": 0.001,
+      "p10": 0.05,
+      "pairs": 100,
+      "mean_iterations_per_poly": 5.08,
+      "mean_internal_s_per_poly": 2.98852618031,
+      "mean_sum_s": 5.97705236062,
+      "median_sum_s": 6.2030117795,
+      "p95_sum_s": 7.960215242500001
+    },
+    {
+      "cohort": "paired20",
+      "p01": 0.001,
+      "p10": 0.1,
+      "pairs": 20,
+      "mean_iterations_per_poly": 6.35,
+      "mean_internal_s_per_poly": 2.637202488575,
+      "mean_sum_s": 5.27440497715,
+      "median_sum_s": 4.7060529655000005,
+      "p95_sum_s": 8.0213677786
+    },
+    {
+      "cohort": "main100",
+      "p01": 0.001,
+      "p10": 0.1,
+      "pairs": 100,
+      "mean_iterations_per_poly": 6.195,
+      "mean_internal_s_per_poly": 3.709085946825,
+      "mean_sum_s": 7.41817189365,
+      "median_sum_s": 7.024643365999999,
+      "p95_sum_s": 13.46522066245
+    }
+  ]
+}

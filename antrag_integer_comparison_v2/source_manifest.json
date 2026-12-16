@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "source_commit": "7a1d53ce492ff9d716971acfd457ae089e876a62",
+  "repository": "endofinca-svg/Antrag_cba",
+  "review_date": "2026-12-16",
+  "scope": "Only archived scalar CSV records; no private-key arrays or recovery executions.",
+  "sources": [
+    {
+      "path": "antrag_integer_baseline_review/paired_counts.csv",
+      "git_blob_sha1": "940c77222223471b34560469234eb8da321d7f47",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/paired_counts.csv"
+    },
+    {
+      "path": "antrag_integer_baseline_review/main_counts.csv",
+      "git_blob_sha1": "9b8329e27b33ec142d013bc4301c7550f4879268",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/main_counts.csv"
+    },
+    {
+      "path": "antrag_integer_baseline_review/comparison.csv",
+      "git_blob_sha1": "6201eeaa3cfdf9c8b8c9593973b509d9e32704e0",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/comparison.csv"
+    },
+    {
+      "path": "antrag_integer_baseline_review/main_summary.csv",
+      "git_blob_sha1": "10eba85b269c85a4a66458e0167bf29bedd6c2cd",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/main_summary.csv"
+    },
+    {
+      "path": "antrag_integer_baseline_review/times.csv",
+      "git_blob_sha1": "b69990d42a78f28f602e17a5d97589a6e8bd8ca1",
+      "url": "https://github.com/endofinca-svg/Antrag_cba/blob/7a1d53ce492ff9d716971acfd457ae089e876a62/antrag_integer_baseline_review/times.csv"
+    }
+  ]
+}

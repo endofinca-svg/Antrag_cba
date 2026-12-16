@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "study": "Antrag-512 paired integer-reference and primary-FFT comparison",
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "status": "analysis_only",
+  "comparison_status": "comparison_incomplete",
+  "protocol_status": "draft",
+  "new_recovery_runs_executed": 0,
+  "new_comparison_measurement_rows": 0,
+  "comparison_complete": false,
+  "source": {
+    "repository": "endofinca-svg/Antrag_cba",
+    "commit": "7a1d53ce492ff9d716971acfd457ae089e876a62",
+    "scalar_archive_directory": "../antrag_integer_baseline_review",
+    "scalar_archive_files": [
+      "paired_counts.csv",
+      "main_counts.csv",
+      "comparison.csv",
+      "main_summary.csv",
+      "times.csv"
+    ],
+    "archive_review_scope": "scalar-record consistency only; no independent raw-output verification"
+  },
+  "dataset": {
+    "n": 512,
+    "q": 12289,
+    "key_id_start": 20,
+    "key_id_end_inclusive": 119,
+    "keys_per_rate": 100,
+    "p01": 0.001,
+    "p10_by_setting": [0.01, 0.05, 0.1],
+    "case_id_pattern": "antrag512-k{key_id:03d}-s{setting}",
+    "cases": 300,
+    "expected_method_records": 600,
+    "cohort_status": "previously studied fixed evaluation set",
+    "independent_keys": 100,
+    "historical_cohort_not_included": {
+      "key_id_start": 0,
+      "key_id_end_inclusive": 19
+    }
+  },
+  "methods": [
+    {
+      "id": "integer_reference",
+      "implementation_id": null,
+      "implementation_status": "not_selected",
+      "inputs": ["noisy_f", "noisy_g", "public_key", "shared_prior_and_channel_information"],
+      "extra_observation_required": false
+    },
+    {
+      "id": "joint_primary_fft",
+      "implementation_id": null,
+      "implementation_status": "historical_public_branch_identified_no_new_end_to_end_measurement",
+      "historical_reference": "antrag_512/run_structure.py: public branch",
+      "inputs": ["noisy_f", "noisy_g", "public_key", "shared_prior_and_channel_information", "paired_primary_fft"],
+      "extra_observation_required": true
+    }
+  ],
+  "endpoint": {
+    "name": "exact_fg",
+    "description": "all 1024 original f and g coefficients match exactly",
+    "coefficient_count": 1024,
+    "truth_access": "post-output evaluation only",
+    "public_consistency_is_not_exactness": true
+  },
+  "measurement": {
+    "timing_scope": "end_to_end",
+    "time_limit_seconds": null,
+    "environment_id": null,
+    "model_id": null,
+    "constant_environment_and_model_required": true,
+    "constant_time_limit_required": true,
+    "constant_implementation_per_method_required": true,
+    "pair_integer_and_public_fingerprints_required": true,
+    "fingerprint_verification_scope": "format and declared paired equality; original bytes are not read",
+    "exactness_verification_scope": "submitted scalar declaration; original outputs are not read"
+  },
+  "csv_columns": [
+    "case_id", "key_id", "p01", "p10", "method", "status", "exact_fg",
+    "wall_seconds", "time_limit_seconds", "integer_observation_sha256",
+    "public_key_sha256", "extra_observation_sha256", "model_id", "environment_id",
+    "implementation_id", "timing_scope", "stopping_reason", "trusted_total", "trusted_wrong"
+  ],
+  "allowed_statuses": ["completed", "timeout", "error", "not_run"],
+  "statistics": {
+    "missing_and_not_run_are_failures": false,
+    "incomplete_success_rate": null,
+    "paired_analysis_requires_complete_rate": true,
+    "time_curve_requires_both_methods_complete_at_rate": true,
+    "time_curve_denominator_per_complete_method_rate": 100,
+    "automatic_speedup_claim": false,
+    "asymptotic_complexity_claim": false
+  },
+  "pending_evidence": [
+    "reference implementation and applicability",
+    "fixed resource budget and environment",
+    "actual observation fingerprints",
+    "600 actual paired end-to-end measurement records"
+  ]
+}

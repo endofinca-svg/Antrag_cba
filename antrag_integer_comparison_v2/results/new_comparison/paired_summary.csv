@@ -1,0 +1,4 @@
+p01,p10,expected_pairs,measured_pairs,comparison_complete,n11,n10,n01,n00,mcnemar_p_two_sided
+0.001,0.01,100,0,false,,,,,
+0.001,0.05,100,0,false,,,,,
+0.001,0.1,100,0,false,,,,,

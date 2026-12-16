@@ -1,0 +1,4 @@
+p01,p10,pairs,raw_errors_total,raw_coef_accuracy,raw_exact_pairs,map_errors_total,map_coef_accuracy,map_exact_pairs,joint_errors_total,joint_coef_accuracy,joint_exact_pairs,map_errors_min,map_errors_median,map_errors_mean,map_errors_max,joint_only_success,map_only_success,mcnemar_p_two_sided
+0.001,0.01,20,875,0.957275390625,0,443,0.978369140625,0,0,1,20,16,21.5,22.15,29,20,0,1.90734863281e-06
+0.001,0.05,20,3432,0.832421875,0,1695,0.917236328125,0,0,1,20,69,85,84.75,100,20,0,1.90734863281e-06
+0.001,0.1,20,6053,0.704443359375,0,3139,0.846728515625,0,0,1,20,139,157,156.95,180,20,0,1.90734863281e-06
