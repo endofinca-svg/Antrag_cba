@@ -60,17 +60,17 @@ def main():
     # ---- 图 2：误差（估计值本身）与耗时 ----
     fig, axes = plt.subplots(1, 2, figsize=(12, 4.6), dpi=160)
     ax = axes[0]
-    raw_methods = ['B0_raw', 'B1_marginal_map', 'C1_bayes_coord', 'C2_fft_only_ec', 'C3_expanded_ec', 'E_joint']
+    raw_methods = ['B0_raw', 'B1_marginal_map', 'C1_bayes_coord', 'C2_fft_only_ec', 'C3_expanded_ec']
     for name in raw_methods:
         means = []
         for s in settings:
-            d = per[(per['setting'] == s) & (per['method'] == name)]
-            rf, rg = d['raw_errors_f'], d['raw_errors_g']
-            means.append(float((rf + rg).mean()) if rf.notna().any() else np.nan)
+            row = summ[(summ['setting'] == s) & (summ['method'] == name)]
+            val = row['mean_errors_pair'].iloc[0] if len(row) else np.nan
+            means.append(float(val) if pd.notna(val) and str(val) != '' else np.nan)
         ax.plot(np.arange(len(settings)), means, marker='o', color=COLORS[name], label=SHORT[name])
     ax.set_yscale('log'); ax.set_xticks(np.arange(len(settings))); ax.set_xticklabels(xnames)
-    ax.set_ylabel('Mean wrong coefficients per pair (raw estimate, f+g of 1024)')
-    ax.set_title('Residual errors of raw estimates'); ax.grid(alpha=.3); ax.legend(fontsize=7.5)
+    ax.set_ylabel('Mean wrong coefficients per pair (f+g of 1024, final output)')
+    ax.set_title('Residual errors (E joint: 0 on all 300 cases)'); ax.grid(alpha=.3); ax.legend(fontsize=7.5)
 
     ax = axes[1]
     time_methods = ['B1_marginal_map', 'B2_guess_verify', 'C1_bayes_coord', 'C2_fft_only_ec', 'C3_expanded_ec', 'E_joint']
