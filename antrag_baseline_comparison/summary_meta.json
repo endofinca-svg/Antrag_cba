@@ -1,0 +1,30 @@
+{
+ "generated_at_utc": "2026-12-17T13:37:51Z",
+ "metrics_definition": "per_case.csv 字段定义见 summarize.py 文件头注释",
+ "results_file": "results/three_group_results.json",
+ "results_sha256": "8e8155771b103827706c9edbc711d1e6367e9e2f072f4e500c45d284ca465a89",
+ "script_sha256": {
+  "expanded_baselines.py": "99569d6c4ccba5aaa1f949ade3658bd19300e6eb2d56d11f07f66da6e2eb4482",
+  "integer_baselines.py": "49d124693debcc7fe977c33142d8c7757581e9d8b0312909810d2ae0bbd5d09e",
+  "plot.py": "e1efee6d33d249dc965e9b082bdadef307253e7832400515606e39cfc6c40098",
+  "run_comparison.py": "c427572446290a5bc9dd9221493762f0df9db88ab3da11de9f0d20bfb4763555",
+  "stats_extra.py": "382c749d9c4a96448d5deb4f115659a0b65d7ace9701eb86303945f83eb6e1a1",
+  "summarize.py": "db610f427bce558c3ea49d1ee611e8ab9731b99d8392ec05b476cd40774ea220"
+ },
+ "runtime_source_sha256_in_json": {
+  "expanded_baselines.py": "99569d6c4ccba5aaa1f949ade3658bd19300e6eb2d56d11f07f66da6e2eb4482",
+  "integer_baselines.py": "49d124693debcc7fe977c33142d8c7757581e9d8b0312909810d2ae0bbd5d09e",
+  "run_comparison.py": "c427572446290a5bc9dd9221493762f0df9db88ab3da11de9f0d20bfb4763555",
+  "summarize.py": "4292c551746bf83e59bae741a5868bf542a885662aa135b63352dd0a8584d69e"
+ },
+ "runtime_antrag_source_sha256_in_json": {
+  "experiment.py": "e0dc8ab0edd54b8265201b90fbce98bf5a2882f512cbb23298952bc65f76f93e",
+  "iterative.py": "db4b5315754ed813a3023f3b11b6c114f085210a67535eddf207563a2376042e",
+  "structured_decoder.py": "c6d9a42c280b3b60d9746d8ac0a85a50552c10bee399167ff894d1724a7ac16c",
+  "algebraic_completion.py": "31f5606055f27344baa9138b51a1454120e9252a01bc324286c7b62f56cc24e3",
+  "channel_models.py": "29378ae62550e69f89f776a5c5f58c0ca67e7cd9d45c84fe6f38ccd2793b01ea",
+  "float_posterior.py": "e4fd2f4c6e4fa06a0a6970ac0ae291fbfb45ce6ec50bc3abd0342df65b54d489",
+  "full_key.py": "96d4c4f6dedddca57335998dd68b59428b20c8f4b69411fa248ebb2a95e0bf31"
+ },
+ "note": "results/three_group_results.json 未被修改；其中 source_sha256.summarize.py 是实验启动时(2026-12-17T03:18Z)磁盘上的 summarize.py v1 (4292c551...)。实验结束后 summarize.py 被修订为 v2（本文件），差异为：新建输出目录、per_case 增加 raw_errors/iterations 列(v1.1)与统一指标口径(v2)；实验数据与成功率不受影响，可由 JSON 独立复算。"
+}

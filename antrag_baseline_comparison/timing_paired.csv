@@ -1,0 +1,4 @@
+setting,p10,n,median_c3,median_e,median_ratio_c3_over_e,median_reduction_pct,cases_e_faster,median_paired_diff_c3_minus_e,mean_paired_diff_c3_minus_e
+0,0.01,100,57.87,32.51,1.78,43.82,95,26.56,24.7
+1,0.05,100,51.94,29.02,1.789,44.12,83,24.42,26.17
+2,0.1,100,45.41,32.44,1.4,28.57,60,13.46,25.72

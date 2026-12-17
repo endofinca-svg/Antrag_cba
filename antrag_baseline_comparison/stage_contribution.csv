@@ -1,0 +1,13 @@
+method,setting,p10,n,pre_fg_exact,added_by_completion,final_fg_exact,lost_after_completion,false_accept,share_final_from_completion
+C2_fft_only_ec,0,0.01,100,0,10,10,0,0,1.0
+C2_fft_only_ec,1,0.05,100,0,0,0,0,0,
+C2_fft_only_ec,2,0.1,100,0,0,0,0,0,
+C3_expanded_ec,0,0.01,100,59,36,95,0,0,0.3789
+C3_expanded_ec,1,0.05,100,16,43,59,0,0,0.7288
+C3_expanded_ec,2,0.1,100,1,13,14,0,0,0.9286
+E_joint,0,0.01,100,100,0,100,0,0,0.0
+E_joint,1,0.05,100,100,0,100,0,0,0.0
+E_joint,2,0.1,100,100,0,100,0,0,0.0
+C2_fft_only_ec,all,,300,0,10,10,0,0,1.0
+C3_expanded_ec,all,,300,76,92,168,0,0,0.5476
+E_joint,all,,300,300,0,300,0,0,0.0
